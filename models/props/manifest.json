@@ -1,0 +1,5357 @@
+{
+"props": {
+"sachet_0": {
+"file": "litter.glb",
+"node": "sachet_0",
+"tris": 8,
+"size": [
+0.08,
+0.01,
+0.1
+],
+"min": [
+-0.04,
+0.0,
+-0.05
+],
+"max": [
+0.04,
+0.02,
+0.05
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_1": {
+"file": "litter.glb",
+"node": "sachet_1",
+"tris": 8,
+"size": [
+0.08,
+0.03,
+0.1
+],
+"min": [
+-0.04,
+0.01,
+-0.05
+],
+"max": [
+0.04,
+0.04,
+0.05
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_2": {
+"file": "litter.glb",
+"node": "sachet_2",
+"tris": 8,
+"size": [
+0.08,
+0.05,
+0.1
+],
+"min": [
+-0.04,
+0.01,
+-0.05
+],
+"max": [
+0.04,
+0.07,
+0.05
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_3": {
+"file": "litter.glb",
+"node": "sachet_3",
+"tris": 8,
+"size": [
+0.08,
+0.01,
+0.1
+],
+"min": [
+-0.04,
+0.01,
+-0.05
+],
+"max": [
+0.04,
+0.02,
+0.05
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_4": {
+"file": "litter.glb",
+"node": "sachet_4",
+"tris": 8,
+"size": [
+0.08,
+0.03,
+0.1
+],
+"min": [
+-0.04,
+0.01,
+-0.05
+],
+"max": [
+0.04,
+0.04,
+0.05
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_5": {
+"file": "litter.glb",
+"node": "sachet_5",
+"tris": 8,
+"size": [
+0.08,
+0.06,
+0.1
+],
+"min": [
+-0.04,
+0.0,
+-0.05
+],
+"max": [
+0.04,
+0.07,
+0.05
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_6": {
+"file": "litter.glb",
+"node": "sachet_6",
+"tris": 8,
+"size": [
+0.08,
+0.01,
+0.1
+],
+"min": [
+-0.04,
+0.01,
+-0.05
+],
+"max": [
+0.04,
+0.02,
+0.05
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_7": {
+"file": "litter.glb",
+"node": "sachet_7",
+"tris": 8,
+"size": [
+0.08,
+0.03,
+0.1
+],
+"min": [
+-0.04,
+0.01,
+-0.05
+],
+"max": [
+0.04,
+0.04,
+0.05
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_scatter_0": {
+"file": "litter.glb",
+"node": "sachet_scatter_0",
+"tris": 129,
+"size": [
+1.02,
+0.06,
+1.0
+],
+"min": [
+-0.47,
+0.0,
+-0.52
+],
+"max": [
+0.56,
+0.06,
+0.48
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_scatter_1": {
+"file": "litter.glb",
+"node": "sachet_scatter_1",
+"tris": 72,
+"size": [
+1.13,
+0.01,
+1.28
+],
+"min": [
+-0.59,
+0.0,
+-0.66
+],
+"max": [
+0.54,
+0.02,
+0.62
+],
+"cat": "litter",
+"instanced": true
+},
+"sachet_scatter_2": {
+"file": "litter.glb",
+"node": "sachet_scatter_2",
+"tris": 129,
+"size": [
+0.93,
+0.06,
+0.9
+],
+"min": [
+-0.38,
+0.0,
+-0.55
+],
+"max": [
+0.55,
+0.06,
+0.35
+],
+"cat": "litter",
+"instanced": true
+},
+"gutka_string": {
+"file": "litter.glb",
+"node": "gutka_string",
+"tris": 6,
+"size": [
+0.08,
+0.56,
+0.02
+],
+"min": [
+-0.04,
+-0.56,
+0.01
+],
+"max": [
+0.04,
+0.0,
+0.03
+],
+"cat": "hanging",
+"anchor": "top at y=0"
+},
+"gutka_curtain": {
+"file": "litter.glb",
+"node": "gutka_curtain",
+"tris": 156,
+"size": [
+1.04,
+0.73,
+0.12
+],
+"min": [
+-0.52,
+-0.73,
+-0.02
+],
+"max": [
+0.52,
+0.0,
+0.09
+],
+"cat": "hanging",
+"anchor": "top at y=0, 1 m wide"
+},
+"chips_curtain": {
+"file": "litter.glb",
+"node": "chips_curtain",
+"tris": 36,
+"size": [
+1.04,
+0.7,
+0.07
+],
+"min": [
+-0.52,
+-0.7,
+-0.05
+],
+"max": [
+0.52,
+0.0,
+0.03
+],
+"cat": "hanging",
+"anchor": "top at y=0, 1 m wide"
+},
+"chips_0": {
+"file": "litter.glb",
+"node": "chips_0",
+"tris": 18,
+"size": [
+0.15,
+0.03,
+0.2
+],
+"min": [
+-0.08,
+0.0,
+-0.1
+],
+"max": [
+0.08,
+0.04,
+0.1
+],
+"cat": "litter",
+"instanced": true
+},
+"chips_1": {
+"file": "litter.glb",
+"node": "chips_1",
+"tris": 18,
+"size": [
+0.15,
+0.03,
+0.2
+],
+"min": [
+-0.08,
+0.01,
+-0.1
+],
+"max": [
+0.08,
+0.04,
+0.1
+],
+"cat": "litter",
+"instanced": true
+},
+"chips_2": {
+"file": "litter.glb",
+"node": "chips_2",
+"tris": 18,
+"size": [
+0.15,
+0.03,
+0.2
+],
+"min": [
+-0.08,
+0.01,
+-0.1
+],
+"max": [
+0.08,
+0.04,
+0.1
+],
+"cat": "litter",
+"instanced": true
+},
+"chips_3": {
+"file": "litter.glb",
+"node": "chips_3",
+"tris": 18,
+"size": [
+0.15,
+0.03,
+0.2
+],
+"min": [
+-0.08,
+0.0,
+-0.1
+],
+"max": [
+0.08,
+0.04,
+0.1
+],
+"cat": "litter",
+"instanced": true
+},
+"chips_4": {
+"file": "litter.glb",
+"node": "chips_4",
+"tris": 18,
+"size": [
+0.15,
+0.03,
+0.2
+],
+"min": [
+-0.08,
+0.0,
+-0.1
+],
+"max": [
+0.08,
+0.04,
+0.1
+],
+"cat": "litter",
+"instanced": true
+},
+"chips_5": {
+"file": "litter.glb",
+"node": "chips_5",
+"tris": 18,
+"size": [
+0.15,
+0.03,
+0.2
+],
+"min": [
+-0.08,
+0.01,
+-0.1
+],
+"max": [
+0.08,
+0.03,
+0.1
+],
+"cat": "litter",
+"instanced": true
+},
+"kulhad": {
+"file": "litter.glb",
+"node": "kulhad",
+"tris": 72,
+"size": [
+0.07,
+0.08,
+0.07
+],
+"min": [
+-0.04,
+0.0,
+-0.04
+],
+"max": [
+0.04,
+0.08,
+0.04
+],
+"cat": "litter",
+"instanced": true
+},
+"kulhad_tipped": {
+"file": "litter.glb",
+"node": "kulhad_tipped",
+"tris": 72,
+"size": [
+0.08,
+0.07,
+0.07
+],
+"min": [
+-0.08,
+0.01,
+-0.04
+],
+"max": [
+0.0,
+0.08,
+0.04
+],
+"cat": "litter",
+"instanced": true
+},
+"kulhad_broken": {
+"file": "litter.glb",
+"node": "kulhad_broken",
+"tris": 72,
+"size": [
+0.15,
+0.09,
+0.16
+],
+"min": [
+-0.07,
+-0.01,
+-0.03
+],
+"max": [
+0.08,
+0.08,
+0.12
+],
+"cat": "litter",
+"instanced": true
+},
+"paper_cup": {
+"file": "litter.glb",
+"node": "paper_cup",
+"tris": 49,
+"size": [
+0.07,
+0.06,
+0.06
+],
+"min": [
+-0.07,
+0.0,
+-0.03
+],
+"max": [
+0.0,
+0.06,
+0.03
+],
+"cat": "litter",
+"instanced": true
+},
+"paper_cup_crushed": {
+"file": "litter.glb",
+"node": "paper_cup_crushed",
+"tris": 49,
+"size": [
+0.06,
+0.03,
+0.07
+],
+"min": [
+-0.03,
+0.0,
+-0.0
+],
+"max": [
+0.03,
+0.03,
+0.07
+],
+"cat": "litter",
+"instanced": true
+},
+"polythene_0": {
+"file": "litter.glb",
+"node": "polythene_0",
+"tris": 81,
+"size": [
+0.26,
+0.18,
+0.3
+],
+"min": [
+-0.14,
+-0.01,
+-0.15
+],
+"max": [
+0.12,
+0.17,
+0.15
+],
+"cat": "litter",
+"instanced": true
+},
+"polythene_1": {
+"file": "litter.glb",
+"node": "polythene_1",
+"tris": 81,
+"size": [
+0.32,
+0.19,
+0.25
+],
+"min": [
+-0.15,
+-0.02,
+-0.11
+],
+"max": [
+0.17,
+0.17,
+0.14
+],
+"cat": "litter",
+"instanced": true
+},
+"polythene_2": {
+"file": "litter.glb",
+"node": "polythene_2",
+"tris": 81,
+"size": [
+0.33,
+0.19,
+0.26
+],
+"min": [
+-0.18,
+-0.02,
+-0.13
+],
+"max": [
+0.15,
+0.17,
+0.13
+],
+"cat": "litter",
+"instanced": true
+},
+"polythene_3": {
+"file": "litter.glb",
+"node": "polythene_3",
+"tris": 81,
+"size": [
+0.29,
+0.18,
+0.27
+],
+"min": [
+-0.13,
+-0.01,
+-0.15
+],
+"max": [
+0.16,
+0.17,
+0.12
+],
+"cat": "litter",
+"instanced": true
+},
+"water_pouch": {
+"file": "litter.glb",
+"node": "water_pouch",
+"tris": 8,
+"size": [
+0.1,
+0.03,
+0.12
+],
+"min": [
+-0.05,
+0.01,
+-0.06
+],
+"max": [
+0.05,
+0.04,
+0.06
+],
+"cat": "litter",
+"instanced": true
+},
+"paper_plate": {
+"file": "litter.glb",
+"node": "paper_plate",
+"tris": 100,
+"size": [
+0.17,
+0.02,
+0.18
+],
+"min": [
+-0.09,
+0.0,
+-0.09
+],
+"max": [
+0.09,
+0.02,
+0.09
+],
+"cat": "litter",
+"instanced": true
+},
+"dona_leaf": {
+"file": "litter.glb",
+"node": "dona_leaf",
+"tris": 42,
+"size": [
+0.15,
+0.04,
+0.14
+],
+"min": [
+-0.08,
+0.0,
+-0.07
+],
+"max": [
+0.07,
+0.04,
+0.07
+],
+"cat": "litter",
+"instanced": true
+},
+"coconut_shell": {
+"file": "litter.glb",
+"node": "coconut_shell",
+"tris": 99,
+"size": [
+0.18,
+0.12,
+0.18
+],
+"min": [
+-0.08,
+-0.0,
+-0.1
+],
+"max": [
+0.09,
+0.12,
+0.08
+],
+"cat": "litter",
+"instanced": true
+},
+"coconut_heap": {
+"file": "litter.glb",
+"node": "coconut_heap",
+"tris": 693,
+"size": [
+0.49,
+0.3,
+0.43
+],
+"min": [
+-0.28,
+-0.01,
+-0.28
+],
+"max": [
+0.21,
+0.28,
+0.15
+],
+"cat": "litter",
+"instanced": true
+},
+"bottle_plastic": {
+"file": "litter.glb",
+"node": "bottle_plastic",
+"tris": 88,
+"size": [
+0.23,
+0.06,
+0.06
+],
+"min": [
+-0.23,
+0.0,
+-0.03
+],
+"max": [
+0.0,
+0.07,
+0.03
+],
+"cat": "litter",
+"instanced": true
+},
+"newspaper": {
+"file": "litter.glb",
+"node": "newspaper",
+"tris": 32,
+"size": [
+0.3,
+0.03,
+0.4
+],
+"min": [
+-0.15,
+0.01,
+-0.2
+],
+"max": [
+0.15,
+0.03,
+0.2
+],
+"cat": "litter",
+"instanced": true
+},
+"banana_peel": {
+"file": "litter.glb",
+"node": "banana_peel",
+"tris": 48,
+"size": [
+0.2,
+0.04,
+0.2
+],
+"min": [
+-0.1,
+0.0,
+-0.1
+],
+"max": [
+0.1,
+0.04,
+0.1
+],
+"cat": "litter",
+"instanced": true
+},
+"brick_bits": {
+"file": "litter.glb",
+"node": "brick_bits",
+"tris": 60,
+"size": [
+0.42,
+0.11,
+0.35
+],
+"min": [
+-0.16,
+-0.02,
+-0.19
+],
+"max": [
+0.26,
+0.08,
+0.16
+],
+"cat": "litter",
+"instanced": true
+},
+"kooda_dher_s": {
+"file": "litter.glb",
+"node": "kooda_dher_s",
+"tris": 759,
+"size": [
+1.71,
+0.61,
+1.76
+],
+"min": [
+-0.87,
+-0.07,
+-0.81
+],
+"max": [
+0.85,
+0.54,
+0.96
+],
+"cat": "garbage"
+},
+"kooda_dher_m": {
+"file": "litter.glb",
+"node": "kooda_dher_m",
+"tris": 1316,
+"size": [
+3.97,
+0.92,
+4.33
+],
+"min": [
+-1.99,
+-0.05,
+-2.18
+],
+"max": [
+1.98,
+0.87,
+2.15
+],
+"cat": "garbage"
+},
+"kooda_dher_l": {
+"file": "litter.glb",
+"node": "kooda_dher_l",
+"tris": 2245,
+"size": [
+8.08,
+1.51,
+7.29
+],
+"min": [
+-4.31,
+-0.09,
+-3.44
+],
+"max": [
+3.77,
+1.42,
+3.85
+],
+"cat": "garbage"
+},
+"bin_green": {
+"file": "litter.glb",
+"node": "bin_green",
+"tris": 487,
+"size": [
+1.16,
+1.44,
+1.04
+],
+"min": [
+-0.64,
+-0.02,
+-0.6
+],
+"max": [
+0.51,
+1.42,
+0.44
+],
+"cat": "garbage",
+"note": "geela kachra, overflowing"
+},
+"bin_blue": {
+"file": "litter.glb",
+"node": "bin_blue",
+"tris": 487,
+"size": [
+1.16,
+1.44,
+1.04
+],
+"min": [
+-0.64,
+-0.02,
+-0.6
+],
+"max": [
+0.51,
+1.42,
+0.44
+],
+"cat": "garbage",
+"note": "sookha kachra, overflowing"
+},
+"bin_green_closed": {
+"file": "litter.glb",
+"node": "bin_green_closed",
+"tris": 104,
+"size": [
+0.56,
+0.99,
+0.6
+],
+"min": [
+-0.28,
+0.0,
+-0.3
+],
+"max": [
+0.28,
+0.99,
+0.3
+],
+"cat": "garbage"
+},
+"dumpster_overflow": {
+"file": "litter.glb",
+"node": "dumpster_overflow",
+"tris": 1514,
+"size": [
+3.6,
+1.9,
+2.44
+],
+"min": [
+-2.27,
+-0.09,
+-1.74
+],
+"max": [
+1.32,
+1.81,
+0.7
+],
+"cat": "garbage"
+},
+"pole_concrete": {
+"file": "street.glb",
+"node": "pole_concrete",
+"tris": 500,
+"size": [
+1.6,
+8.2,
+0.33
+],
+"min": [
+-0.8,
+0.0,
+-0.24
+],
+"max": [
+0.8,
+8.2,
+0.09
+],
+"cat": "pole",
+"wire": [
+[
+-0.72,
+7.9,
+-0.12
+],
+[
+0,
+7.9,
+-0.12
+],
+[
+0.72,
+7.9,
+-0.12
+],
+[
+-0.47,
+7.2,
+-0.12
+],
+[
+0.47,
+7.2,
+-0.12
+]
+]
+},
+"pole_steel": {
+"file": "street.glb",
+"node": "pole_steel",
+"tris": 614,
+"size": [
+1.3,
+8.4,
+0.6
+],
+"min": [
+-0.65,
+0.0,
+-0.3
+],
+"max": [
+0.65,
+8.4,
+0.3
+],
+"cat": "pole",
+"wire": [
+[
+-0.57,
+8.1,
+-0.08
+],
+[
+0,
+8.1,
+-0.08
+],
+[
+0.57,
+8.1,
+-0.08
+],
+[
+-0.37,
+7.5,
+-0.08
+],
+[
+0.37,
+7.5,
+-0.08
+]
+]
+},
+"transformer_double_pole": {
+"file": "street.glb",
+"node": "transformer_double_pole",
+"tris": 1328,
+"size": [
+3.0,
+8.6,
+1.08
+],
+"min": [
+-1.5,
+0.0,
+-0.56
+],
+"max": [
+1.5,
+8.6,
+0.52
+],
+"cat": "pole",
+"wire": [
+[
+-1.42,
+8.3,
+-0.13
+],
+[
+0,
+8.3,
+-0.13
+],
+[
+1.42,
+8.3,
+-0.13
+]
+]
+},
+"transformer_fence": {
+"file": "street.glb",
+"node": "transformer_fence",
+"tris": 426,
+"size": [
+3.25,
+1.4,
+2.26
+],
+"min": [
+-1.62,
+0.0,
+-1.13
+],
+"max": [
+1.62,
+1.4,
+1.12
+],
+"cat": "pole"
+},
+"wire_tangle_a": {
+"file": "street.glb",
+"node": "wire_tangle_a",
+"tris": 876,
+"size": [
+0.76,
+1.93,
+0.71
+],
+"min": [
+-0.37,
+-1.46,
+-0.37
+],
+"max": [
+0.38,
+0.47,
+0.34
+],
+"cat": "wires",
+"anchor": "centre on pole at ~5.5 m"
+},
+"wire_tangle_b": {
+"file": "street.glb",
+"node": "wire_tangle_b",
+"tris": 1242,
+"size": [
+0.97,
+2.23,
+0.9
+],
+"min": [
+-0.48,
+-1.41,
+-0.43
+],
+"max": [
+0.48,
+0.82,
+0.47
+],
+"cat": "wires",
+"anchor": "centre on pole at ~5 m"
+},
+"meter_box": {
+"file": "street.glb",
+"node": "meter_box",
+"tris": 86,
+"size": [
+0.91,
+1.91,
+0.13
+],
+"min": [
+-0.4,
+-1.3,
+-0.14
+],
+"max": [
+0.5,
+0.61,
+-0.01
+],
+"cat": "wires",
+"anchor": "wall at z=0, origin 1.8 m up"
+},
+"light_led": {
+"file": "street.glb",
+"node": "light_led",
+"tris": 220,
+"size": [
+0.5,
+8.03,
+2.36
+],
+"min": [
+-0.25,
+0.0,
+-2.11
+],
+"max": [
+0.25,
+8.03,
+0.25
+],
+"cat": "light",
+"lights": [
+{
+"pos": [
+0,
+7.88,
+-1.8
+],
+"color": "#fff1d8",
+"type": "spot"
+}
+],
+"glowNode": "light_led__glow"
+},
+"light_led_double": {
+"file": "street.glb",
+"node": "light_led_double",
+"tris": 284,
+"size": [
+0.5,
+9.03,
+4.22
+],
+"min": [
+-0.25,
+0.0,
+-2.11
+],
+"max": [
+0.25,
+9.03,
+2.11
+],
+"cat": "light",
+"lights": [
+{
+"pos": [
+0,
+8.88,
+-1.8
+],
+"color": "#fff1d8",
+"type": "spot"
+},
+{
+"pos": [
+0,
+8.88,
+1.8
+],
+"color": "#fff1d8",
+"type": "spot"
+}
+],
+"glowNode": "light_led_double__glow"
+},
+"light_sodium": {
+"file": "street.glb",
+"node": "light_sodium",
+"tris": 236,
+"size": [
+0.26,
+8.13,
+2.22
+],
+"min": [
+-0.13,
+0.0,
+-2.12
+],
+"max": [
+0.13,
+8.13,
+0.1
+],
+"cat": "light",
+"lights": [
+{
+"pos": [
+0,
+7.95,
+-1.75
+],
+"color": "#ff9a3c",
+"type": "spot"
+}
+],
+"glowNode": "light_sodium__glow"
+},
+"light_highmast": {
+"file": "street.glb",
+"node": "light_highmast",
+"tris": 818,
+"size": [
+2.92,
+20.0,
+2.92
+],
+"min": [
+-1.46,
+0.0,
+-1.46
+],
+"max": [
+1.46,
+20.0,
+1.46
+],
+"cat": "light",
+"lights": [
+{
+"pos": [
+0,
+19.4,
+0
+],
+"color": "#fff0d2",
+"type": "point",
+"radius": 45
+}
+],
+"glowNode": "light_highmast__glow"
+},
+"light_wall_cfl": {
+"file": "street.glb",
+"node": "light_wall_cfl",
+"tris": 43,
+"size": [
+0.32,
+0.14,
+0.62
+],
+"min": [
+-0.16,
+-0.01,
+-0.61
+],
+"max": [
+0.16,
+0.13,
+0.01
+],
+"cat": "light",
+"anchor": "wall at z=0",
+"lights": [
+{
+"pos": [
+0,
+-0.03,
+-0.45
+],
+"color": "#fff4dc",
+"type": "point"
+}
+],
+"glowNode": "light_wall_cfl__glow"
+},
+"tubelight": {
+"file": "street.glb",
+"node": "tubelight",
+"tris": 20,
+"size": [
+1.25,
+0.05,
+0.06
+],
+"min": [
+-0.62,
+0.0,
+-0.06
+],
+"max": [
+0.62,
+0.05,
+0.0
+],
+"cat": "light",
+"anchor": "wall at z=0",
+"lights": [
+{
+"pos": [
+0,
+-0.03,
+-0.1
+],
+"color": "#eaf4ff",
+"type": "point"
+}
+],
+"glowNode": "tubelight__glow"
+},
+"signal_post": {
+"file": "street.glb",
+"node": "signal_post",
+"tris": 196,
+"size": [
+0.6,
+3.6,
+0.74
+],
+"min": [
+-0.3,
+0.0,
+-0.44
+],
+"max": [
+0.3,
+3.6,
+0.3
+],
+"cat": "signal",
+"lenses": {
+"red": [
+0,
+3.33,
+-0.29
+],
+"amber": [
+0,
+3.01,
+-0.29
+],
+"green": [
+0,
+2.69,
+-0.29
+],
+"radius": 0.11
+},
+"dust": "lens faces -Z"
+},
+"signal_overhead": {
+"file": "street.glb",
+"node": "signal_overhead",
+"tris": 432,
+"size": [
+5.57,
+6.42,
+0.83
+],
+"min": [
+-5.22,
+0.0,
+-0.48
+],
+"max": [
+0.35,
+6.42,
+0.35
+],
+"cat": "signal",
+"lenses": {
+"red": [
+[
+-5,
+6.18,
+-0.27
+],
+[
+-2.4,
+6.08,
+-0.27
+],
+[
+0,
+3.53,
+-0.33
+]
+],
+"amber": [
+[
+-5,
+5.86,
+-0.27
+],
+[
+-2.4,
+5.76,
+-0.27
+],
+[
+0,
+3.21,
+-0.33
+]
+],
+"green": [
+[
+-5,
+5.54,
+-0.27
+],
+[
+-2.4,
+5.44,
+-0.27
+],
+[
+0,
+2.89,
+-0.33
+]
+],
+"radius": 0.11
+}
+},
+"gantry": {
+"file": "street.glb",
+"node": "gantry",
+"tris": 1720,
+"size": [
+13.9,
+7.7,
+1.2
+],
+"min": [
+-6.95,
+0.0,
+-0.6
+],
+"max": [
+6.95,
+7.7,
+0.6
+],
+"cat": "sign",
+"faces": [
+{
+"centre": [
+-3,
+6.7,
+-0.4
+],
+"w": 5.1,
+"h": 1.7
+},
+{
+"centre": [
+3,
+6.7,
+-0.4
+],
+"w": 5.1,
+"h": 1.7
+}
+],
+"note": "blank faces, engine writes text; text runs from +x to -x as seen from the front"
+},
+"sign_cantilever": {
+"file": "street.glb",
+"node": "sign_cantilever",
+"tris": 256,
+"size": [
+3.8,
+6.6,
+0.6
+],
+"min": [
+-3.5,
+0.0,
+-0.3
+],
+"max": [
+0.3,
+6.6,
+0.3
+],
+"cat": "sign",
+"faces": [
+{
+"centre": [
+-2,
+5.75,
+-0.14
+],
+"w": 2.7,
+"h": 1.4
+}
+]
+},
+"sign_road": {
+"file": "street.glb",
+"node": "sign_road",
+"tris": 112,
+"size": [
+1.6,
+2.5,
+0.13
+],
+"min": [
+-0.8,
+0.0,
+-0.09
+],
+"max": [
+0.8,
+2.5,
+0.04
+],
+"cat": "sign",
+"faces": [
+{
+"centre": [
+0,
+2.05,
+-0.1
+],
+"w": 1.4,
+"h": 0.7
+}
+]
+},
+"hoarding": {
+"file": "street.glb",
+"node": "hoarding",
+"tris": 678,
+"size": [
+6.2,
+8.22,
+1.86
+],
+"min": [
+-3.1,
+-0.02,
+-0.03
+],
+"max": [
+3.1,
+8.2,
+1.83
+],
+"cat": "sign",
+"faces": [
+{
+"centre": [
+0,
+6.15,
+-0.03
+],
+"w": 6.2,
+"h": 4.1
+}
+]
+},
+"hoarding_frame": {
+"file": "street.glb",
+"node": "hoarding_frame",
+"tris": 600,
+"size": [
+6.0,
+8.22,
+1.85
+],
+"min": [
+-3.0,
+-0.02,
+-0.02
+],
+"max": [
+3.0,
+8.2,
+1.83
+],
+"cat": "sign"
+},
+"unipole_flexboard": {
+"file": "street.glb",
+"node": "unipole_flexboard",
+"tris": 82,
+"size": [
+2.4,
+3.4,
+0.08
+],
+"min": [
+-1.2,
+0.0,
+-0.05
+],
+"max": [
+1.2,
+3.4,
+0.03
+],
+"cat": "sign",
+"faces": [
+{
+"centre": [
+0,
+2.6,
+-0.06
+],
+"w": 2.4,
+"h": 1.6
+}
+]
+},
+"divider_rail": {
+"file": "street.glb",
+"node": "divider_rail",
+"tris": 258,
+"size": [
+3.01,
+1.18,
+0.42
+],
+"min": [
+-1.51,
+0.0,
+-0.21
+],
+"max": [
+1.5,
+1.18,
+0.21
+],
+"cat": "divider",
+"module": 3.0,
+"axis": "x"
+},
+"divider_kerb": {
+"file": "street.glb",
+"node": "divider_kerb",
+"tris": 48,
+"size": [
+3.0,
+0.37,
+0.42
+],
+"min": [
+-1.5,
+0.0,
+-0.21
+],
+"max": [
+1.5,
+0.37,
+0.21
+],
+"cat": "divider",
+"module": 3.0,
+"axis": "x"
+},
+"divider_jersey": {
+"file": "street.glb",
+"node": "divider_jersey",
+"tris": 36,
+"size": [
+3.0,
+0.85,
+0.6
+],
+"min": [
+-1.5,
+0.0,
+-0.3
+],
+"max": [
+1.5,
+0.85,
+0.3
+],
+"cat": "divider",
+"module": 3.0,
+"axis": "x"
+},
+"barricade_police": {
+"file": "street.glb",
+"node": "barricade_police",
+"tris": 208,
+"size": [
+1.95,
+1.16,
+0.67
+],
+"min": [
+-0.97,
+0.01,
+-0.34
+],
+"max": [
+0.97,
+1.17,
+0.34
+],
+"cat": "barricade"
+},
+"barricade_beam": {
+"file": "street.glb",
+"node": "barricade_beam",
+"tris": 76,
+"size": [
+2.8,
+1.07,
+0.65
+],
+"min": [
+-1.4,
+-0.01,
+-0.32
+],
+"max": [
+1.4,
+1.06,
+0.32
+],
+"cat": "barricade"
+},
+"cone": {
+"file": "street.glb",
+"node": "cone",
+"tris": 93,
+"size": [
+0.36,
+0.7,
+0.36
+],
+"min": [
+-0.18,
+0.0,
+-0.18
+],
+"max": [
+0.18,
+0.7,
+0.18
+],
+"cat": "barricade"
+},
+"hand_pump": {
+"file": "street.glb",
+"node": "hand_pump",
+"tris": 252,
+"size": [
+1.9,
+1.32,
+2.31
+],
+"min": [
+-0.95,
+-0.0,
+-0.95
+],
+"max": [
+0.95,
+1.32,
+1.36
+],
+"cat": "water",
+"note": "India Mark II type"
+},
+"tank_black_1000": {
+"file": "street.glb",
+"node": "tank_black_1000",
+"tris": 826,
+"size": [
+1.01,
+1.4,
+1.04
+],
+"min": [
+-0.51,
+0.0,
+-0.52
+],
+"max": [
+0.51,
+1.4,
+0.52
+],
+"cat": "roof",
+"note": "1000 L"
+},
+"tank_black_500": {
+"file": "street.glb",
+"node": "tank_black_500",
+"tris": 826,
+"size": [
+0.82,
+1.05,
+0.84
+],
+"min": [
+-0.41,
+0.0,
+-0.42
+],
+"max": [
+0.41,
+1.05,
+0.42
+],
+"cat": "roof"
+},
+"tank_white": {
+"file": "street.glb",
+"node": "tank_white",
+"tris": 826,
+"size": [
+0.97,
+1.34,
+1.0
+],
+"min": [
+-0.49,
+0.0,
+-0.5
+],
+"max": [
+0.49,
+1.34,
+0.5
+],
+"cat": "roof"
+},
+"tank_blue": {
+"file": "street.glb",
+"node": "tank_blue",
+"tris": 826,
+"size": [
+0.97,
+1.34,
+1.0
+],
+"min": [
+-0.49,
+0.0,
+-0.5
+],
+"max": [
+0.49,
+1.34,
+0.5
+],
+"cat": "roof"
+},
+"tank_on_stand": {
+"file": "street.glb",
+"node": "tank_on_stand",
+"tris": 910,
+"size": [
+2.25,
+2.68,
+1.3
+],
+"min": [
+-0.65,
+0.0,
+-0.65
+],
+"max": [
+1.6,
+2.68,
+0.65
+],
+"cat": "roof"
+},
+"ac_unit": {
+"file": "street.glb",
+"node": "ac_unit",
+"tris": 52,
+"size": [
+0.88,
+2.0,
+0.55
+],
+"min": [
+-0.41,
+-1.4,
+-0.2
+],
+"max": [
+0.47,
+0.6,
+0.35
+],
+"cat": "roof",
+"anchor": "bracket at y=0"
+},
+"desert_cooler": {
+"file": "street.glb",
+"node": "desert_cooler",
+"tris": 104,
+"size": [
+0.66,
+1.16,
+0.58
+],
+"min": [
+-0.33,
+-0.45,
+-0.27
+],
+"max": [
+0.33,
+0.71,
+0.31
+],
+"cat": "roof",
+"anchor": "box base at y=0"
+},
+"dish": {
+"file": "street.glb",
+"node": "dish",
+"tris": 194,
+"size": [
+0.8,
+1.18,
+0.78
+],
+"min": [
+-0.4,
+0.0,
+-0.6
+],
+"max": [
+0.4,
+1.18,
+0.17
+],
+"cat": "roof"
+},
+"pipes_wall_3m": {
+"file": "street.glb",
+"node": "pipes_wall_3m",
+"tris": 174,
+"size": [
+0.58,
+3.0,
+0.14
+],
+"min": [
+-0.21,
+0.0,
+-0.14
+],
+"max": [
+0.37,
+3.0,
+-0.0
+],
+"cat": "roof",
+"anchor": "wall at z=0, stackable every 3 m"
+},
+"pipes_roof": {
+"file": "street.glb",
+"node": "pipes_roof",
+"tris": 104,
+"size": [
+3.0,
+0.61,
+0.4
+],
+"min": [
+-1.5,
+0.0,
+-0.15
+],
+"max": [
+1.5,
+0.61,
+0.25
+],
+"cat": "roof"
+},
+"clothesline": {
+"file": "street.glb",
+"node": "clothesline",
+"tris": 106,
+"size": [
+3.24,
+1.8,
+0.04
+],
+"min": [
+-1.62,
+0.0,
+-0.02
+],
+"max": [
+1.62,
+1.8,
+0.02
+],
+"cat": "roof"
+},
+"brick_stack": {
+"file": "street.glb",
+"node": "brick_stack",
+"tris": 220,
+"size": [
+2.54,
+0.97,
+1.54
+],
+"min": [
+-1.33,
+-0.01,
+-1.08
+],
+"max": [
+1.21,
+0.96,
+0.46
+],
+"cat": "construction"
+},
+"sand_pile": {
+"file": "street.glb",
+"node": "sand_pile",
+"tris": 144,
+"size": [
+3.03,
+0.77,
+3.27
+],
+"min": [
+-1.61,
+-0.01,
+-1.67
+],
+"max": [
+1.41,
+0.75,
+1.6
+],
+"cat": "construction"
+},
+"gitti_pile": {
+"file": "street.glb",
+"node": "gitti_pile",
+"tris": 98,
+"size": [
+2.92,
+0.67,
+2.53
+],
+"min": [
+-1.51,
+-0.03,
+-1.15
+],
+"max": [
+1.41,
+0.64,
+1.37
+],
+"cat": "construction"
+},
+"cement_bags": {
+"file": "street.glb",
+"node": "cement_bags",
+"tris": 320,
+"size": [
+0.99,
+0.95,
+0.26
+],
+"min": [
+-0.23,
+-0.34,
+-0.23
+],
+"max": [
+0.76,
+0.6,
+0.03
+],
+"cat": "construction"
+},
+"scaffold_bamboo": {
+"file": "street.glb",
+"node": "scaffold_bamboo",
+"tris": 844,
+"size": [
+4.4,
+6.23,
+1.5
+],
+"min": [
+-2.2,
+-0.02,
+-0.8
+],
+"max": [
+2.2,
+6.2,
+0.7
+],
+"cat": "construction",
+"module": 3.6
+},
+"scaffold_net": {
+"file": "street.glb",
+"node": "scaffold_net",
+"tris": 60,
+"size": [
+4.0,
+6.0,
+0.09
+],
+"min": [
+-2.0,
+0.2,
+-0.67
+],
+"max": [
+2.0,
+6.2,
+-0.58
+],
+"cat": "construction"
+},
+"tarp_blue": {
+"file": "street.glb",
+"node": "tarp_blue",
+"tris": 160,
+"size": [
+3.0,
+2.75,
+1.88
+],
+"min": [
+-1.5,
+-2.75,
+-1.88
+],
+"max": [
+1.5,
+-0.0,
+0.0
+],
+"cat": "shade",
+"module": 3.0,
+"anchor": "wall at z=0, y=0 at fixing height (~2.8 m)"
+},
+"tarp_orange": {
+"file": "street.glb",
+"node": "tarp_orange",
+"tris": 160,
+"size": [
+3.0,
+2.75,
+1.88
+],
+"min": [
+-1.5,
+-2.75,
+-1.88
+],
+"max": [
+1.5,
+-0.0,
+0.0
+],
+"cat": "shade",
+"module": 3.0,
+"anchor": "wall at z=0, y=0 at fixing height (~2.8 m)"
+},
+"tarp_green": {
+"file": "street.glb",
+"node": "tarp_green",
+"tris": 160,
+"size": [
+3.0,
+2.75,
+1.88
+],
+"min": [
+-1.5,
+-2.75,
+-1.88
+],
+"max": [
+1.5,
+-0.0,
+0.0
+],
+"cat": "shade",
+"module": 3.0,
+"anchor": "wall at z=0, y=0 at fixing height (~2.8 m)"
+},
+"tarp_grey": {
+"file": "street.glb",
+"node": "tarp_grey",
+"tris": 160,
+"size": [
+3.0,
+2.75,
+1.88
+],
+"min": [
+-1.5,
+-2.75,
+-1.88
+],
+"max": [
+1.5,
+-0.0,
+0.0
+],
+"cat": "shade",
+"module": 3.0,
+"anchor": "wall at z=0, y=0 at fixing height (~2.8 m)"
+},
+"awning_tin": {
+"file": "street.glb",
+"node": "awning_tin",
+"tris": 100,
+"size": [
+3.0,
+1.02,
+1.3
+],
+"min": [
+-1.5,
+-1.02,
+-1.3
+],
+"max": [
+1.5,
+0.0,
+0.0
+],
+"cat": "shade",
+"module": 3.0,
+"anchor": "wall at z=0, y=0 at fixing height (~2.8 m)"
+},
+"awning_striped": {
+"file": "street.glb",
+"node": "awning_striped",
+"tris": 96,
+"size": [
+3.0,
+0.72,
+1.22
+],
+"min": [
+-1.5,
+-0.72,
+-1.22
+],
+"max": [
+1.5,
+0.0,
+0.0
+],
+"cat": "shade",
+"module": 3.0,
+"anchor": "wall at z=0, y=0 at fixing height (~2.8 m)"
+},
+"umbrella_big": {
+"file": "street.glb",
+"node": "umbrella_big",
+"tris": 234,
+"size": [
+2.2,
+2.42,
+2.2
+],
+"min": [
+-1.1,
+0.0,
+-1.1
+],
+"max": [
+1.1,
+2.42,
+1.1
+],
+"cat": "shade"
+},
+"umbrella_blue": {
+"file": "street.glb",
+"node": "umbrella_blue",
+"tris": 234,
+"size": [
+2.4,
+2.47,
+2.4
+],
+"min": [
+-1.2,
+0.0,
+-1.2
+],
+"max": [
+1.2,
+2.47,
+1.2
+],
+"cat": "shade"
+},
+"chair_white": {
+"file": "street.glb",
+"node": "chair_white",
+"tris": 558,
+"size": [
+0.64,
+0.88,
+0.63
+],
+"min": [
+-0.32,
+0.0,
+-0.31
+],
+"max": [
+0.32,
+0.88,
+0.31
+],
+"cat": "seating",
+"instanced": true
+},
+"chair_red": {
+"file": "street.glb",
+"node": "chair_red",
+"tris": 558,
+"size": [
+0.64,
+0.88,
+0.63
+],
+"min": [
+-0.32,
+0.0,
+-0.31
+],
+"max": [
+0.32,
+0.88,
+0.31
+],
+"cat": "seating",
+"instanced": true
+},
+"chair_blue": {
+"file": "street.glb",
+"node": "chair_blue",
+"tris": 558,
+"size": [
+0.64,
+0.88,
+0.63
+],
+"min": [
+-0.32,
+0.0,
+-0.31
+],
+"max": [
+0.32,
+0.88,
+0.31
+],
+"cat": "seating",
+"instanced": true
+},
+"bench_wood": {
+"file": "street.glb",
+"node": "bench_wood",
+"tris": 80,
+"size": [
+1.5,
+0.47,
+0.37
+],
+"min": [
+-0.75,
+-0.0,
+-0.18
+],
+"max": [
+0.75,
+0.46,
+0.18
+],
+"cat": "seating"
+},
+"bench_cement": {
+"file": "street.glb",
+"node": "bench_cement",
+"tris": 48,
+"size": [
+1.5,
+0.92,
+0.49
+],
+"min": [
+-0.75,
+0.0,
+-0.21
+],
+"max": [
+0.75,
+0.92,
+0.28
+],
+"cat": "seating"
+},
+"charpai": {
+"file": "street.glb",
+"node": "charpai",
+"tris": 204,
+"size": [
+1.9,
+0.48,
+0.91
+],
+"min": [
+-0.95,
+0.0,
+-0.45
+],
+"max": [
+0.95,
+0.48,
+0.45
+],
+"cat": "seating"
+},
+"stool_plastic": {
+"file": "street.glb",
+"node": "stool_plastic",
+"tris": 60,
+"size": [
+0.38,
+0.45,
+0.38
+],
+"min": [
+-0.19,
+-0.0,
+-0.19
+],
+"max": [
+0.19,
+0.45,
+0.19
+],
+"cat": "seating",
+"instanced": true
+},
+"nali_3m": {
+"file": "street.glb",
+"node": "nali_3m",
+"tris": 270,
+"size": [
+3.0,
+0.56,
+1.05
+],
+"min": [
+-1.5,
+-0.4,
+-0.63
+],
+"max": [
+1.5,
+0.16,
+0.42
+],
+"cat": "drain",
+"module": 3.0,
+"note": "top flush at y=0.08, channel goes 0.2 m below ground: cut ground or raise 0.2"
+},
+"nali_slab": {
+"file": "street.glb",
+"node": "nali_slab",
+"tris": 12,
+"size": [
+0.55,
+0.08,
+0.72
+],
+"min": [
+-0.28,
+0.0,
+-0.36
+],
+"max": [
+0.28,
+0.08,
+0.36
+],
+"cat": "drain"
+},
+"milestone": {
+"file": "street.glb",
+"node": "milestone",
+"tris": 24,
+"size": [
+0.45,
+0.82,
+0.18
+],
+"min": [
+-0.22,
+0.0,
+-0.09
+],
+"max": [
+0.22,
+0.82,
+0.09
+],
+"cat": "misc",
+"faces": [
+{
+"centre": [
+0,
+0.35,
+-0.095
+],
+"w": 0.4,
+"h": 0.4
+}
+]
+},
+"postbox": {
+"file": "street.glb",
+"node": "postbox",
+"tris": 144,
+"size": [
+0.46,
+1.42,
+0.46
+],
+"min": [
+-0.23,
+0.0,
+-0.23
+],
+"max": [
+0.23,
+1.42,
+0.23
+],
+"cat": "misc"
+},
+"roadside_shrine": {
+"file": "street.glb",
+"node": "roadside_shrine",
+"tris": 278,
+"size": [
+1.5,
+3.6,
+1.3
+],
+"min": [
+-0.75,
+0.0,
+-0.65
+],
+"max": [
+0.75,
+3.6,
+0.65
+],
+"cat": "misc"
+},
+"matka_stand": {
+"file": "street.glb",
+"node": "matka_stand",
+"tris": 444,
+"size": [
+1.2,
+0.9,
+0.5
+],
+"min": [
+-0.6,
+0.0,
+-0.25
+],
+"max": [
+0.6,
+0.9,
+0.25
+],
+"cat": "misc",
+"note": "pyau"
+},
+"utility_box": {
+"file": "street.glb",
+"node": "utility_box",
+"tris": 42,
+"size": [
+0.78,
+1.41,
+0.5
+],
+"min": [
+-0.39,
+0.0,
+-0.25
+],
+"max": [
+0.39,
+1.41,
+0.25
+],
+"cat": "misc"
+},
+"tyre_stack": {
+"file": "street.glb",
+"node": "tyre_stack",
+"tris": 780,
+"size": [
+0.63,
+0.56,
+0.59
+],
+"min": [
+-0.31,
+0.02,
+-0.0
+],
+"max": [
+0.32,
+0.58,
+0.59
+],
+"cat": "misc"
+},
+"stall_chai": {
+"file": "stalls.glb",
+"node": "stall_chai",
+"tris": 2218,
+"size": [
+3.15,
+2.3,
+2.57
+],
+"min": [
+-1.65,
+-0.0,
+-1.62
+],
+"max": [
+1.5,
+2.3,
+0.95
+],
+"cat": "stall",
+"stand": [
+[
+0.6,
+0,
+0.55
+]
+],
+"customers": [
+[
+-0.6,
+0,
+-1.1
+],
+[
+0.5,
+0,
+-1.2
+]
+],
+"lod1": {
+"node": "stall_chai__lod1",
+"tris": 861,
+"fromMetres": 30
+}
+},
+"stall_paan": {
+"file": "stalls.glb",
+"node": "stall_paan",
+"tris": 797,
+"size": [
+2.31,
+2.72,
+2.0
+],
+"min": [
+-1.1,
+0.0,
+-1.12
+],
+"max": [
+1.21,
+2.72,
+0.88
+],
+"cat": "stall",
+"spit": true,
+"stand": [
+[
+0,
+0.8,
+0.1
+]
+],
+"customers": [
+[
+-0.4,
+0,
+-1.1
+],
+[
+0.45,
+0,
+-1.15
+]
+],
+"note": "surround with paan_ground decals and sachet_scatter"
+},
+"stall_fruit": {
+"file": "stalls.glb",
+"node": "stall_fruit",
+"tris": 4565,
+"size": [
+2.47,
+2.35,
+1.52
+],
+"min": [
+-1.32,
+0.0,
+-0.76
+],
+"max": [
+1.15,
+2.35,
+0.76
+],
+"cat": "stall",
+"stand": [
+[
+0,
+0,
+0.95
+]
+],
+"customers": [
+[
+-0.3,
+0,
+-1.1
+]
+],
+"lod1": {
+"node": "stall_fruit__lod1",
+"tris": 1108,
+"fromMetres": 30
+}
+},
+"stall_sabzi": {
+"file": "stalls.glb",
+"node": "stall_sabzi",
+"tris": 3605,
+"size": [
+3.52,
+2.52,
+2.5
+],
+"min": [
+-1.32,
+0.0,
+-0.9
+],
+"max": [
+2.2,
+2.52,
+1.6
+],
+"cat": "stall",
+"stand": [
+[
+0,
+0,
+1.0
+]
+],
+"customers": [
+[
+-0.5,
+0,
+-1.1
+],
+[
+0.5,
+0,
+-1.1
+]
+],
+"lod1": {
+"node": "stall_sabzi__lod1",
+"tris": 1548,
+"fromMetres": 30
+}
+},
+"stall_chaat": {
+"file": "stalls.glb",
+"node": "stall_chaat",
+"tris": 2356,
+"size": [
+2.17,
+2.16,
+1.47
+],
+"min": [
+-1.22,
+0.0,
+-0.74
+],
+"max": [
+0.95,
+2.16,
+0.74
+],
+"cat": "stall",
+"stand": [
+[
+0,
+0,
+0.95
+]
+],
+"customers": [
+[
+-0.5,
+0,
+-1.05
+],
+[
+0.4,
+0,
+-1.1
+]
+],
+"lod1": {
+"node": "stall_chaat__lod1",
+"tris": 944,
+"fromMetres": 30
+}
+},
+"stall_kulfi": {
+"file": "stalls.glb",
+"node": "stall_kulfi",
+"tris": 1734,
+"size": [
+2.37,
+2.52,
+2.1
+],
+"min": [
+-0.97,
+0.0,
+-0.95
+],
+"max": [
+1.4,
+2.52,
+1.15
+],
+"cat": "stall",
+"stand": [
+[
+0,
+0,
+0.8
+]
+],
+"customers": [
+[
+0,
+0,
+-0.9
+]
+]
+},
+"stall_momo": {
+"file": "stalls.glb",
+"node": "stall_momo",
+"tris": 2300,
+"size": [
+2.57,
+2.21,
+1.37
+],
+"min": [
+-1.3,
+0.0,
+-0.69
+],
+"max": [
+1.27,
+2.21,
+0.69
+],
+"cat": "stall",
+"stand": [
+[
+0,
+0,
+0.85
+]
+],
+"customers": [
+[
+-0.4,
+0,
+-1.05
+],
+[
+0.4,
+0,
+-1.05
+]
+],
+"lod1": {
+"node": "stall_momo__lod1",
+"tris": 1309,
+"fromMetres": 30
+}
+},
+"stall_moongfali": {
+"file": "stalls.glb",
+"node": "stall_moongfali",
+"tris": 1336,
+"size": [
+1.83,
+1.76,
+1.37
+],
+"min": [
+-1.07,
+0.0,
+-0.69
+],
+"max": [
+0.76,
+1.76,
+0.69
+],
+"cat": "stall",
+"stand": [
+[
+0,
+0,
+0.8
+]
+],
+"customers": [
+[
+-0.1,
+0,
+-0.95
+]
+],
+"lod1": {
+"node": "stall_moongfali__lod1",
+"tris": 798,
+"fromMetres": 30
+},
+"glowNode": "stall_moongfali__glow"
+},
+"stall_puncture": {
+"file": "stalls.glb",
+"node": "stall_puncture",
+"tris": 2084,
+"size": [
+2.6,
+2.42,
+1.82
+],
+"min": [
+-1.3,
+-0.27,
+-0.95
+],
+"max": [
+1.3,
+2.15,
+0.87
+],
+"cat": "stall",
+"stand": [
+[
+-0.4,
+0,
+0
+]
+],
+"customers": [
+[
+0.6,
+0,
+-1.2
+]
+]
+},
+"stall_juice": {
+"file": "stalls.glb",
+"node": "stall_juice",
+"tris": 2398,
+"size": [
+2.61,
+2.4,
+1.85
+],
+"min": [
+-1.2,
+-0.0,
+-0.95
+],
+"max": [
+1.41,
+2.4,
+0.9
+],
+"cat": "stall",
+"stand": [
+[
+0,
+0,
+0.5
+]
+],
+"customers": [
+[
+-0.4,
+0,
+-1.1
+],
+[
+0.5,
+0,
+-1.1
+]
+],
+"lod1": {
+"node": "stall_juice__lod1",
+"tris": 504,
+"fromMetres": 30
+}
+},
+"stall_newspaper": {
+"file": "stalls.glb",
+"node": "stall_newspaper",
+"tris": 450,
+"size": [
+2.42,
+2.25,
+1.31
+],
+"min": [
+-1.05,
+0.0,
+-0.66
+],
+"max": [
+1.38,
+2.25,
+0.65
+],
+"cat": "stall",
+"stand": [
+[
+1.2,
+0,
+0.4
+]
+],
+"customers": [
+[
+-0.2,
+0,
+-0.9
+]
+]
+},
+"stall_barber": {
+"file": "stalls.glb",
+"node": "stall_barber",
+"tris": 704,
+"size": [
+2.0,
+2.35,
+2.0
+],
+"min": [
+-1.0,
+0.0,
+-0.9
+],
+"max": [
+1.0,
+2.35,
+1.1
+],
+"cat": "stall",
+"stand": [
+[
+-0.6,
+0,
+-0.1
+]
+],
+"sit": [
+[
+0,
+0.52,
+-0.1
+]
+],
+"note": "place under a tree; customer sits facing +Z towards the mirror"
+},
+"stall_snacks": {
+"file": "stalls.glb",
+"node": "stall_snacks",
+"tris": 1858,
+"size": [
+2.72,
+2.42,
+2.2
+],
+"min": [
+-1.07,
+0.0,
+-0.85
+],
+"max": [
+1.65,
+2.42,
+1.35
+],
+"cat": "stall",
+"stand": [
+[
+0,
+0,
+0.8
+]
+],
+"customers": [
+[
+0,
+0,
+-0.9
+]
+]
+},
+"cow_white": {
+"file": "animals.glb",
+"node": "cow_white",
+"cat": "animal",
+"tris": 3272,
+"size": [
+0.65,
+1.57,
+2.35
+],
+"min": [
+-0.33,
+0.0,
+-1.15
+],
+"max": [
+0.33,
+1.57,
+1.2
+],
+"rigged": true,
+"clips": [
+"cow_white|walk",
+"cow_white|idle",
+"cow_white|eat"
+],
+"walkSpeed": 0.56,
+"joints": 14,
+"note": "desi cow with hump",
+"lod1": {
+"node": "cow_white__lod1",
+"tris": 692,
+"fromMetres": 25,
+"static": true
+}
+},
+"cow_white_sitting": {
+"file": "animals.glb",
+"node": "cow_white_sitting",
+"cat": "animal",
+"tris": 3272,
+"size": [
+0.65,
+0.9,
+1.99
+],
+"min": [
+-0.33,
+0.0,
+-1.12
+],
+"max": [
+0.33,
+0.9,
+0.87
+],
+"pose": "sitting, chewing"
+},
+"bull_grey": {
+"file": "animals.glb",
+"node": "bull_grey",
+"cat": "animal",
+"tris": 3272,
+"size": [
+0.65,
+1.57,
+2.35
+],
+"min": [
+-0.33,
+0.0,
+-1.15
+],
+"max": [
+0.33,
+1.57,
+1.2
+],
+"rigged": true,
+"clips": [
+"bull_grey|walk",
+"bull_grey|idle",
+"bull_grey|eat"
+],
+"walkSpeed": 0.56,
+"joints": 14,
+"note": "saand: scale 1.12 for a big one",
+"lod1": {
+"node": "bull_grey__lod1",
+"tris": 692,
+"fromMetres": 25,
+"static": true
+}
+},
+"bull_grey_sitting": {
+"file": "animals.glb",
+"node": "bull_grey_sitting",
+"cat": "animal",
+"tris": 3272,
+"size": [
+0.65,
+0.9,
+1.99
+],
+"min": [
+-0.33,
+0.0,
+-1.12
+],
+"max": [
+0.33,
+0.9,
+0.87
+],
+"pose": "sitting, chewing"
+},
+"cow_brown": {
+"file": "animals.glb",
+"node": "cow_brown",
+"cat": "animal",
+"tris": 3248,
+"size": [
+0.65,
+1.46,
+2.35
+],
+"min": [
+-0.33,
+0.0,
+-1.15
+],
+"max": [
+0.33,
+1.46,
+1.2
+],
+"rigged": true,
+"clips": [
+"cow_brown|walk",
+"cow_brown|idle",
+"cow_brown|eat"
+],
+"walkSpeed": 0.56,
+"joints": 14,
+"lod1": {
+"node": "cow_brown__lod1",
+"tris": 668,
+"fromMetres": 25,
+"static": true
+}
+},
+"cow_tan": {
+"file": "animals.glb",
+"node": "cow_tan",
+"cat": "animal",
+"tris": 3272,
+"size": [
+0.65,
+1.57,
+2.35
+],
+"min": [
+-0.33,
+0.0,
+-1.15
+],
+"max": [
+0.33,
+1.57,
+1.2
+],
+"rigged": true,
+"clips": [
+"cow_tan|walk",
+"cow_tan|idle",
+"cow_tan|eat"
+],
+"walkSpeed": 0.56,
+"joints": 14,
+"lod1": {
+"node": "cow_tan__lod1",
+"tris": 692,
+"fromMetres": 25,
+"static": true
+}
+},
+"cow_tan_sitting": {
+"file": "animals.glb",
+"node": "cow_tan_sitting",
+"cat": "animal",
+"tris": 3272,
+"size": [
+0.65,
+0.9,
+1.99
+],
+"min": [
+-0.33,
+0.0,
+-1.12
+],
+"max": [
+0.33,
+0.9,
+0.87
+],
+"pose": "sitting, chewing"
+},
+"buffalo": {
+"file": "animals.glb",
+"node": "buffalo",
+"cat": "animal",
+"tris": 3296,
+"size": [
+0.76,
+1.28,
+2.38
+],
+"min": [
+-0.38,
+0.0,
+-1.16
+],
+"max": [
+0.38,
+1.29,
+1.21
+],
+"rigged": true,
+"clips": [
+"buffalo|walk",
+"buffalo|idle",
+"buffalo|eat"
+],
+"walkSpeed": 0.52,
+"joints": 14,
+"lod1": {
+"node": "buffalo__lod1",
+"tris": 716,
+"fromMetres": 25,
+"static": true
+}
+},
+"buffalo_sitting": {
+"file": "animals.glb",
+"node": "buffalo_sitting",
+"cat": "animal",
+"tris": 3296,
+"size": [
+0.76,
+0.65,
+2.04
+],
+"min": [
+-0.38,
+0.0,
+-1.14
+],
+"max": [
+0.38,
+0.65,
+0.9
+],
+"pose": "sitting, chewing"
+},
+"goat_brown": {
+"file": "animals.glb",
+"node": "goat_brown",
+"cat": "animal",
+"tris": 4220,
+"size": [
+0.29,
+0.99,
+0.93
+],
+"min": [
+-0.14,
+-0.01,
+-0.56
+],
+"max": [
+0.14,
+0.99,
+0.37
+],
+"rigged": true,
+"clips": [
+"goat_brown|walk",
+"goat_brown|idle",
+"goat_brown|eat"
+],
+"walkSpeed": 0.84,
+"joints": 14,
+"lod1": {
+"node": "goat_brown__lod1",
+"tris": 1656,
+"fromMetres": 25,
+"static": true
+}
+},
+"goat_black": {
+"file": "animals.glb",
+"node": "goat_black",
+"cat": "animal",
+"tris": 4220,
+"size": [
+0.29,
+0.99,
+0.93
+],
+"min": [
+-0.14,
+-0.01,
+-0.56
+],
+"max": [
+0.14,
+0.99,
+0.37
+],
+"rigged": true,
+"clips": [
+"goat_black|walk",
+"goat_black|idle",
+"goat_black|eat"
+],
+"walkSpeed": 0.84,
+"joints": 14,
+"lod1": {
+"node": "goat_black__lod1",
+"tris": 1656,
+"fromMetres": 25,
+"static": true
+}
+},
+"goat_white": {
+"file": "animals.glb",
+"node": "goat_white",
+"cat": "animal",
+"tris": 4220,
+"size": [
+0.29,
+0.99,
+0.93
+],
+"min": [
+-0.14,
+-0.01,
+-0.56
+],
+"max": [
+0.14,
+0.99,
+0.37
+],
+"rigged": true,
+"clips": [
+"goat_white|walk",
+"goat_white|idle",
+"goat_white|eat"
+],
+"walkSpeed": 0.84,
+"joints": 14,
+"lod1": {
+"node": "goat_white__lod1",
+"tris": 1656,
+"fromMetres": 25,
+"static": true
+}
+},
+"dog_tan": {
+"file": "animals.glb",
+"node": "dog_tan",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.24,
+0.64,
+0.77
+],
+"min": [
+-0.12,
+-0.0,
+-0.41
+],
+"max": [
+0.12,
+0.64,
+0.36
+],
+"rigged": true,
+"clips": [
+"dog_tan|walk",
+"dog_tan|idle",
+"dog_tan|eat"
+],
+"walkSpeed": 0.76,
+"joints": 14,
+"lod1": {
+"node": "dog_tan__lod1",
+"tris": 520,
+"fromMetres": 25,
+"static": true
+}
+},
+"dog_tan_sleeping": {
+"file": "animals.glb",
+"node": "dog_tan_sleeping",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.64,
+0.2,
+0.75
+],
+"min": [
+-0.61,
+0.0,
+-0.38
+],
+"max": [
+0.03,
+0.2,
+0.36
+],
+"pose": "lying on its side"
+},
+"dog_tan_sitting": {
+"file": "animals.glb",
+"node": "dog_tan_sitting",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.28,
+0.71,
+0.65
+],
+"min": [
+-0.14,
+0.0,
+-0.28
+],
+"max": [
+0.14,
+0.71,
+0.36
+],
+"pose": "sitting"
+},
+"dog_tan_lying": {
+"file": "animals.glb",
+"node": "dog_tan_lying",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.33,
+0.39,
+0.7
+],
+"min": [
+-0.21,
+0.0,
+-0.34
+],
+"max": [
+0.12,
+0.39,
+0.37
+],
+"pose": "lying on belly, head down"
+},
+"dog_white": {
+"file": "animals.glb",
+"node": "dog_white",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.24,
+0.64,
+0.77
+],
+"min": [
+-0.12,
+-0.0,
+-0.41
+],
+"max": [
+0.12,
+0.64,
+0.36
+],
+"rigged": true,
+"clips": [
+"dog_white|walk",
+"dog_white|idle",
+"dog_white|eat"
+],
+"walkSpeed": 0.76,
+"joints": 14,
+"lod1": {
+"node": "dog_white__lod1",
+"tris": 520,
+"fromMetres": 25,
+"static": true
+}
+},
+"dog_white_sleeping": {
+"file": "animals.glb",
+"node": "dog_white_sleeping",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.64,
+0.2,
+0.75
+],
+"min": [
+-0.61,
+0.0,
+-0.38
+],
+"max": [
+0.03,
+0.2,
+0.36
+],
+"pose": "lying on its side"
+},
+"dog_white_sitting": {
+"file": "animals.glb",
+"node": "dog_white_sitting",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.28,
+0.71,
+0.65
+],
+"min": [
+-0.14,
+0.0,
+-0.28
+],
+"max": [
+0.14,
+0.71,
+0.36
+],
+"pose": "sitting"
+},
+"dog_white_lying": {
+"file": "animals.glb",
+"node": "dog_white_lying",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.33,
+0.39,
+0.7
+],
+"min": [
+-0.21,
+0.0,
+-0.34
+],
+"max": [
+0.12,
+0.39,
+0.37
+],
+"pose": "lying on belly, head down"
+},
+"dog_black": {
+"file": "animals.glb",
+"node": "dog_black",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.24,
+0.64,
+0.77
+],
+"min": [
+-0.12,
+-0.0,
+-0.41
+],
+"max": [
+0.12,
+0.64,
+0.36
+],
+"rigged": true,
+"clips": [
+"dog_black|walk",
+"dog_black|idle",
+"dog_black|eat"
+],
+"walkSpeed": 0.76,
+"joints": 14,
+"lod1": {
+"node": "dog_black__lod1",
+"tris": 520,
+"fromMetres": 25,
+"static": true
+}
+},
+"dog_brown": {
+"file": "animals.glb",
+"node": "dog_brown",
+"cat": "animal",
+"tris": 2599,
+"size": [
+0.24,
+0.64,
+0.77
+],
+"min": [
+-0.12,
+-0.0,
+-0.41
+],
+"max": [
+0.12,
+0.64,
+0.36
+],
+"rigged": true,
+"clips": [
+"dog_brown|walk",
+"dog_brown|idle",
+"dog_brown|eat"
+],
+"walkSpeed": 0.76,
+"joints": 14,
+"lod1": {
+"node": "dog_brown__lod1",
+"tris": 520,
+"fromMetres": 25,
+"static": true
+}
+},
+"pig_black": {
+"file": "animals.glb",
+"node": "pig_black",
+"cat": "animal",
+"tris": 2400,
+"size": [
+0.38,
+0.62,
+0.95
+],
+"min": [
+-0.19,
+0.0,
+-0.53
+],
+"max": [
+0.19,
+0.62,
+0.42
+],
+"rigged": true,
+"clips": [
+"pig_black|walk",
+"pig_black|idle",
+"pig_black|eat"
+],
+"walkSpeed": 0.58,
+"joints": 14,
+"lod1": {
+"node": "pig_black__lod1",
+"tris": 480,
+"fromMetres": 25,
+"static": true
+}
+},
+"pig_pink": {
+"file": "animals.glb",
+"node": "pig_pink",
+"cat": "animal",
+"tris": 2400,
+"size": [
+0.38,
+0.62,
+0.95
+],
+"min": [
+-0.19,
+0.0,
+-0.53
+],
+"max": [
+0.19,
+0.62,
+0.42
+],
+"rigged": true,
+"clips": [
+"pig_pink|walk",
+"pig_pink|idle",
+"pig_pink|eat"
+],
+"walkSpeed": 0.58,
+"joints": 14,
+"lod1": {
+"node": "pig_pink__lod1",
+"tris": 480,
+"fromMetres": 25,
+"static": true
+}
+},
+"monkey": {
+"file": "animals.glb",
+"node": "monkey",
+"cat": "animal",
+"tris": 3804,
+"size": [
+0.25,
+0.54,
+1.06
+],
+"min": [
+-0.13,
+-0.01,
+-0.39
+],
+"max": [
+0.13,
+0.54,
+0.67
+],
+"rigged": true,
+"clips": [
+"monkey|walk",
+"monkey|idle",
+"monkey|eat"
+],
+"walkSpeed": 0.68,
+"joints": 14,
+"note": "rhesus macaque",
+"lod1": {
+"node": "monkey__lod1",
+"tris": 1524,
+"fromMetres": 25,
+"static": true
+}
+},
+"monkey_sitting": {
+"file": "animals.glb",
+"node": "monkey_sitting",
+"cat": "animal",
+"tris": 4124,
+"size": [
+0.42,
+0.58,
+0.78
+],
+"min": [
+-0.21,
+0.0,
+-0.22
+],
+"max": [
+0.21,
+0.58,
+0.56
+],
+"note": "rhesus macaque, for walls and roofs"
+},
+"crow": {
+"file": "animals.glb",
+"node": "crow",
+"cat": "animal",
+"tris": 898,
+"size": [
+0.15,
+0.27,
+0.45
+],
+"min": [
+-0.07,
+0.0,
+-0.22
+],
+"max": [
+0.07,
+0.27,
+0.22
+],
+"note": "house crow, grey neck"
+},
+"pigeon": {
+"file": "animals.glb",
+"node": "pigeon",
+"cat": "animal",
+"tris": 899,
+"size": [
+0.12,
+0.24,
+0.28
+],
+"min": [
+-0.06,
+0.0,
+-0.14
+],
+"max": [
+0.06,
+0.24,
+0.14
+]
+},
+"crow_fly": {
+"file": "animals.glb",
+"node": "crow_fly",
+"cat": "animal",
+"tris": 508,
+"size": [
+0.15,
+0.17,
+0.5
+],
+"min": [
+-0.07,
+-0.13,
+-0.3
+],
+"max": [
+0.07,
+0.04,
+0.2
+],
+"note": "origin at body centre; wings are child nodes",
+"clips": [
+"crow_fly|fly"
+]
+},
+"pigeon_fly": {
+"file": "animals.glb",
+"node": "pigeon_fly",
+"cat": "animal",
+"tris": 489,
+"size": [
+0.12,
+0.17,
+0.32
+],
+"min": [
+-0.06,
+-0.12,
+-0.21
+],
+"max": [
+0.06,
+0.05,
+0.11
+],
+"note": "origin at body centre; wings are child nodes",
+"clips": [
+"pigeon_fly|fly"
+]
+},
+"kite_fly": {
+"file": "animals.glb",
+"node": "kite_fly",
+"cat": "animal",
+"tris": 508,
+"size": [
+0.28,
+0.32,
+0.95
+],
+"min": [
+-0.14,
+-0.25,
+-0.58
+],
+"max": [
+0.14,
+0.07,
+0.37
+],
+"note": "origin at body centre; wings are child nodes",
+"clips": [
+"kite_fly|fly"
+]
+},
+"tree_neem_a": {
+"file": "trees.glb",
+"node": "tree_neem_a",
+"cat": "tree",
+"tris": 2424,
+"size": [
+10.51,
+11.58,
+10.51
+],
+"min": [
+-5.58,
+-0.1,
+-5.22
+],
+"max": [
+4.93,
+11.47,
+5.29
+],
+"species": "neem",
+"lod1": {
+"node": "tree_neem_a__lod1",
+"tris": 958,
+"fromMetres": 35
+}
+},
+"tree_neem_b": {
+"file": "trees.glb",
+"node": "tree_neem_b",
+"cat": "tree",
+"tris": 1884,
+"size": [
+8.62,
+8.9,
+8.89
+],
+"min": [
+-4.47,
+-0.13,
+-4.18
+],
+"max": [
+4.15,
+8.76,
+4.72
+],
+"species": "neem",
+"lod1": {
+"node": "tree_neem_b__lod1",
+"tris": 652,
+"fromMetres": 35
+}
+},
+"tree_peepal": {
+"file": "trees.glb",
+"node": "tree_peepal",
+"cat": "tree",
+"tris": 2944,
+"size": [
+14.23,
+14.19,
+13.8
+],
+"min": [
+-7.28,
+-0.16,
+-6.68
+],
+"max": [
+6.96,
+14.04,
+7.12
+],
+"species": "peepal",
+"lod1": {
+"node": "tree_peepal__lod1",
+"tris": 1308,
+"fromMetres": 35
+}
+},
+"tree_banyan": {
+"file": "trees.glb",
+"node": "tree_banyan",
+"cat": "tree",
+"tris": 3646,
+"size": [
+16.78,
+12.53,
+15.63
+],
+"min": [
+-9.23,
+-0.18,
+-7.94
+],
+"max": [
+7.55,
+12.35,
+7.69
+],
+"species": "banyan",
+"lod1": {
+"node": "tree_banyan__lod1",
+"tris": 2392,
+"fromMetres": 35
+}
+},
+"tree_ashoka": {
+"file": "trees.glb",
+"node": "tree_ashoka",
+"cat": "tree",
+"tris": 1428,
+"size": [
+2.6,
+9.44,
+2.55
+],
+"min": [
+-1.3,
+-0.1,
+-1.26
+],
+"max": [
+1.3,
+9.34,
+1.3
+],
+"species": "ashoka (false ashoka)",
+"lod1": {
+"node": "tree_ashoka__lod1",
+"tris": 468,
+"fromMetres": 35
+}
+},
+"tree_gulmohar": {
+"file": "trees.glb",
+"node": "tree_gulmohar",
+"cat": "tree",
+"tris": 2462,
+"size": [
+11.43,
+9.91,
+11.55
+],
+"min": [
+-5.44,
+-0.11,
+-5.74
+],
+"max": [
+5.99,
+9.8,
+5.81
+],
+"species": "gulmohar",
+"season": "flowers April to June",
+"lod1": {
+"node": "tree_gulmohar__lod1",
+"tris": 976,
+"fromMetres": 35
+}
+},
+"tree_eucalyptus": {
+"file": "trees.glb",
+"node": "tree_eucalyptus",
+"cat": "tree",
+"tris": 2032,
+"size": [
+7.2,
+16.67,
+7.45
+],
+"min": [
+-3.8,
+-0.1,
+-3.81
+],
+"max": [
+3.4,
+16.57,
+3.63
+],
+"species": "eucalyptus",
+"lod1": {
+"node": "tree_eucalyptus__lod1",
+"tris": 848,
+"fromMetres": 35
+}
+},
+"tree_palm": {
+"file": "trees.glb",
+"node": "tree_palm",
+"cat": "tree",
+"tris": 1332,
+"size": [
+5.54,
+10.98,
+5.38
+],
+"min": [
+-2.7,
+-0.11,
+-2.73
+],
+"max": [
+2.84,
+10.87,
+2.66
+],
+"species": "khajur palm",
+"lod1": {
+"node": "tree_palm__lod1",
+"tris": 474,
+"fromMetres": 35
+}
+},
+"bush_green": {
+"file": "plants.glb",
+"node": "bush_green",
+"cat": "plant",
+"tris": 64,
+"size": [
+2.64,
+1.55,
+2.65
+],
+"min": [
+-1.17,
+-0.3,
+-1.24
+],
+"max": [
+1.47,
+1.25,
+1.41
+]
+},
+"bush_large": {
+"file": "plants.glb",
+"node": "bush_large",
+"cat": "plant",
+"tris": 104,
+"size": [
+3.52,
+2.64,
+3.86
+],
+"min": [
+-1.81,
+-0.7,
+-2.1
+],
+"max": [
+1.71,
+1.94,
+1.77
+]
+},
+"bush_bougainvillea": {
+"file": "plants.glb",
+"node": "bush_bougainvillea",
+"cat": "plant",
+"tris": 96,
+"size": [
+3.21,
+2.17,
+2.97
+],
+"min": [
+-1.64,
+-0.43,
+-1.39
+],
+"max": [
+1.57,
+1.74,
+1.59
+],
+"note": "divider planting"
+},
+"shrub_dry": {
+"file": "plants.glb",
+"node": "shrub_dry",
+"cat": "plant",
+"tris": 48,
+"size": [
+2.35,
+1.65,
+2.45
+],
+"min": [
+-1.18,
+-0.34,
+-1.21
+],
+"max": [
+1.17,
+1.32,
+1.24
+]
+},
+"shrub_babool": {
+"file": "plants.glb",
+"node": "shrub_babool",
+"cat": "plant",
+"tris": 88,
+"size": [
+4.34,
+3.26,
+4.7
+],
+"min": [
+-2.1,
+-0.68,
+-2.28
+],
+"max": [
+2.25,
+2.58,
+2.42
+]
+},
+"grass_clump_a": {
+"file": "plants.glb",
+"node": "grass_clump_a",
+"cat": "plant",
+"tris": 20,
+"size": [
+1.1,
+0.69,
+0.8
+],
+"min": [
+-0.54,
+-0.14,
+-0.3
+],
+"max": [
+0.56,
+0.55,
+0.5
+],
+"instanced": true
+},
+"grass_clump_b": {
+"file": "plants.glb",
+"node": "grass_clump_b",
+"cat": "plant",
+"tris": 16,
+"size": [
+0.59,
+0.46,
+0.85
+],
+"min": [
+-0.31,
+-0.11,
+-0.47
+],
+"max": [
+0.29,
+0.35,
+0.38
+],
+"instanced": true
+},
+"grass_tall": {
+"file": "plants.glb",
+"node": "grass_tall",
+"cat": "plant",
+"tris": 32,
+"size": [
+2.67,
+2.05,
+2.67
+],
+"min": [
+-1.49,
+-0.51,
+-1.29
+],
+"max": [
+1.17,
+1.54,
+1.39
+],
+"note": "kaans, river bank",
+"instanced": true
+},
+"pot_croton": {
+"file": "plants.glb",
+"node": "pot_croton",
+"cat": "plant",
+"tris": 134,
+"size": [
+0.99,
+0.89,
+1.02
+],
+"min": [
+-0.5,
+0.0,
+-0.47
+],
+"max": [
+0.49,
+0.89,
+0.55
+]
+},
+"pot_palm": {
+"file": "plants.glb",
+"node": "pot_palm",
+"cat": "plant",
+"tris": 142,
+"size": [
+1.34,
+1.11,
+1.8
+],
+"min": [
+-0.7,
+-0.06,
+-0.8
+],
+"max": [
+0.64,
+1.05,
+1.0
+]
+},
+"pot_tulsi": {
+"file": "plants.glb",
+"node": "pot_tulsi",
+"cat": "plant",
+"tris": 68,
+"size": [
+0.76,
+0.99,
+0.75
+],
+"min": [
+-0.35,
+0.0,
+-0.36
+],
+"max": [
+0.41,
+0.99,
+0.39
+],
+"note": "tulsi chaura"
+},
+"peepal_sapling_wall": {
+"file": "plants.glb",
+"node": "peepal_sapling_wall",
+"cat": "plant",
+"tris": 32,
+"size": [
+1.55,
+1.43,
+0.93
+],
+"min": [
+-0.76,
+-0.6,
+-0.74
+],
+"max": [
+0.79,
+0.82,
+0.19
+],
+"anchor": "wall at z=0: sprouts from cracks"
+},
+"hedge_3m": {
+"file": "plants.glb",
+"node": "hedge_3m",
+"cat": "plant",
+"tris": 80,
+"size": [
+3.61,
+1.06,
+1.02
+],
+"min": [
+-1.81,
+-0.36,
+-0.51
+],
+"max": [
+1.8,
+0.7,
+0.5
+],
+"module": 3.0,
+"note": "divider or park edge"
+},
+"tree_neem_a__card": {
+"file": "trees_billboard.glb",
+"node": "tree_neem_a__card",
+"cat": "tree_lod",
+"tris": 8,
+"size": [
+10.51,
+11.47,
+10.51
+],
+"min": [
+-5.58,
+0.0,
+-5.58
+],
+"max": [
+4.93,
+11.47,
+4.93
+],
+"fromMetres": 90
+},
+"tree_neem_b__card": {
+"file": "trees_billboard.glb",
+"node": "tree_neem_b__card",
+"cat": "tree_lod",
+"tris": 8,
+"size": [
+8.62,
+8.76,
+8.62
+],
+"min": [
+-4.47,
+0.0,
+-4.47
+],
+"max": [
+4.15,
+8.76,
+4.15
+],
+"fromMetres": 90
+},
+"tree_peepal__card": {
+"file": "trees_billboard.glb",
+"node": "tree_peepal__card",
+"cat": "tree_lod",
+"tris": 8,
+"size": [
+14.24,
+14.04,
+14.24
+],
+"min": [
+-7.28,
+0.0,
+-7.28
+],
+"max": [
+6.96,
+14.04,
+6.96
+],
+"fromMetres": 90
+},
+"tree_banyan__card": {
+"file": "trees_billboard.glb",
+"node": "tree_banyan__card",
+"cat": "tree_lod",
+"tris": 8,
+"size": [
+16.78,
+12.35,
+16.78
+],
+"min": [
+-9.23,
+0.0,
+-9.23
+],
+"max": [
+7.55,
+12.35,
+7.55
+],
+"fromMetres": 90
+},
+"tree_ashoka__card": {
+"file": "trees_billboard.glb",
+"node": "tree_ashoka__card",
+"cat": "tree_lod",
+"tris": 8,
+"size": [
+2.6,
+9.34,
+2.6
+],
+"min": [
+-1.3,
+0.0,
+-1.3
+],
+"max": [
+1.3,
+9.34,
+1.3
+],
+"fromMetres": 90
+},
+"tree_gulmohar__card": {
+"file": "trees_billboard.glb",
+"node": "tree_gulmohar__card",
+"cat": "tree_lod",
+"tris": 8,
+"size": [
+11.43,
+9.8,
+11.43
+],
+"min": [
+-5.44,
+0.0,
+-5.44
+],
+"max": [
+5.99,
+9.8,
+5.99
+],
+"fromMetres": 90
+},
+"tree_eucalyptus__card": {
+"file": "trees_billboard.glb",
+"node": "tree_eucalyptus__card",
+"cat": "tree_lod",
+"tris": 8,
+"size": [
+7.2,
+16.57,
+7.2
+],
+"min": [
+-3.8,
+0.0,
+-3.8
+],
+"max": [
+3.4,
+16.57,
+3.4
+],
+"fromMetres": 90
+},
+"tree_palm__card": {
+"file": "trees_billboard.glb",
+"node": "tree_palm__card",
+"cat": "tree_lod",
+"tris": 8,
+"size": [
+5.54,
+10.87,
+5.54
+],
+"min": [
+-2.7,
+0.0,
+-2.7
+],
+"max": [
+2.84,
+10.87,
+2.84
+],
+"fromMetres": 90
+},
+"display_kirana": {
+"file": "displays_a.glb",
+"node": "display_kirana",
+"tris": 1050,
+"size": [
+3.0,
+2.25,
+0.81
+],
+"min": [
+-1.5,
+0.0,
+-0.41
+],
+"max": [
+1.5,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "kirana",
+"sells": [
+"kirana",
+"general store",
+"grocery",
+"supermarket",
+"convenience"
+],
+"module": 3.0
+},
+"display_mithai": {
+"file": "displays_a.glb",
+"node": "display_mithai",
+"tris": 1386,
+"size": [
+3.0,
+2.2,
+0.77
+],
+"min": [
+-1.5,
+0.0,
+-0.38
+],
+"max": [
+1.5,
+2.2,
+0.4
+],
+"cat": "display",
+"trade": "mithai",
+"sells": [
+"sweets",
+"confectionery",
+"bakery",
+"dairy"
+],
+"module": 3.0
+},
+"display_medical": {
+"file": "displays_a.glb",
+"node": "display_medical",
+"tris": 366,
+"size": [
+3.0,
+2.25,
+0.8
+],
+"min": [
+-1.5,
+0.0,
+-0.4
+],
+"max": [
+1.5,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "medical",
+"sells": [
+"pharmacy",
+"chemist",
+"clinic"
+],
+"module": 3.0
+},
+"display_saree": {
+"file": "displays_a.glb",
+"node": "display_saree",
+"tris": 704,
+"size": [
+3.0,
+2.26,
+0.78
+],
+"min": [
+-1.5,
+0.0,
+-0.38
+],
+"max": [
+1.5,
+2.26,
+0.4
+],
+"cat": "display",
+"trade": "saree",
+"sells": [
+"clothes",
+"saree",
+"fabric",
+"boutique",
+"tailor"
+],
+"module": 3.0
+},
+"display_garments": {
+"file": "displays_a.glb",
+"node": "display_garments",
+"tris": 1158,
+"size": [
+3.0,
+2.25,
+0.8
+],
+"min": [
+-1.5,
+0.0,
+-0.4
+],
+"max": [
+1.5,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "garments",
+"sells": [
+"garments",
+"readymade",
+"fashion",
+"school uniform"
+],
+"module": 3.0
+},
+"display_shoes_leather": {
+"file": "displays_a.glb",
+"node": "display_shoes_leather",
+"tris": 1378,
+"size": [
+3.0,
+2.25,
+0.77
+],
+"min": [
+-1.5,
+0.0,
+-0.37
+],
+"max": [
+1.5,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "shoes_leather",
+"sells": [
+"shoes",
+"leather",
+"bags",
+"footwear"
+],
+"module": 3.0,
+"lod1": {
+"node": "display_shoes_leather__lod1",
+"tris": 406,
+"fromMetres": 30
+}
+},
+"display_vegetables": {
+"file": "displays_a.glb",
+"node": "display_vegetables",
+"tris": 802,
+"size": [
+2.91,
+1.03,
+1.08
+],
+"min": [
+-1.45,
+0.0,
+-0.72
+],
+"max": [
+1.46,
+1.03,
+0.36
+],
+"cat": "display",
+"trade": "vegetables",
+"sells": [
+"greengrocer",
+"vegetables",
+"fruit"
+],
+"module": 3.0
+},
+"display_restaurant": {
+"file": "displays_a.glb",
+"node": "display_restaurant",
+"tris": 1298,
+"size": [
+3.0,
+2.15,
+0.86
+],
+"min": [
+-1.5,
+0.0,
+-0.46
+],
+"max": [
+1.5,
+2.15,
+0.4
+],
+"cat": "display",
+"trade": "restaurant",
+"sells": [
+"restaurant",
+"dhaba",
+"fast_food",
+"cafe"
+],
+"module": 3.0,
+"lod1": {
+"node": "display_restaurant__lod1",
+"tris": 566,
+"fromMetres": 30
+}
+},
+"display_mobile": {
+"file": "displays_b.glb",
+"node": "display_mobile",
+"tris": 394,
+"size": [
+3.0,
+2.25,
+0.8
+],
+"min": [
+-1.5,
+0.0,
+-0.4
+],
+"max": [
+1.5,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "mobile",
+"sells": [
+"mobile_phone",
+"electronics",
+"computer",
+"recharge"
+],
+"module": 3.0
+},
+"display_electronics": {
+"file": "displays_b.glb",
+"node": "display_electronics",
+"tris": 539,
+"size": [
+3.0,
+2.25,
+0.88
+],
+"min": [
+-1.5,
+0.0,
+-0.48
+],
+"max": [
+1.5,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "electronics",
+"sells": [
+"electronics",
+"appliances",
+"television",
+"electrical"
+],
+"module": 3.0
+},
+"display_hardware": {
+"file": "displays_b.glb",
+"node": "display_hardware",
+"tris": 1147,
+"size": [
+3.02,
+2.25,
+0.85
+],
+"min": [
+-1.5,
+-0.0,
+-0.45
+],
+"max": [
+1.52,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "hardware",
+"sells": [
+"hardware",
+"paint",
+"sanitary",
+"doityourself"
+],
+"module": 3.0
+},
+"display_books": {
+"file": "displays_b.glb",
+"node": "display_books",
+"tris": 964,
+"size": [
+3.0,
+2.25,
+0.77
+],
+"min": [
+-1.5,
+0.0,
+-0.38
+],
+"max": [
+1.5,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "books",
+"sells": [
+"books",
+"stationery",
+"copyshop",
+"newsagent"
+],
+"module": 3.0,
+"lod1": {
+"node": "display_books__lod1",
+"tris": 340,
+"fromMetres": 30
+}
+},
+"display_jewellery": {
+"file": "displays_b.glb",
+"node": "display_jewellery",
+"tris": 594,
+"size": [
+3.0,
+2.3,
+0.77
+],
+"min": [
+-1.5,
+0.0,
+-0.37
+],
+"max": [
+1.5,
+2.3,
+0.4
+],
+"cat": "display",
+"trade": "jewellery",
+"sells": [
+"jewelry",
+"sarafa",
+"gold"
+],
+"module": 3.0
+},
+"display_bartan": {
+"file": "displays_b.glb",
+"node": "display_bartan",
+"tris": 3264,
+"size": [
+3.14,
+2.2,
+0.74
+],
+"min": [
+-1.5,
+0.0,
+-0.34
+],
+"max": [
+1.64,
+2.2,
+0.4
+],
+"cat": "display",
+"trade": "bartan",
+"sells": [
+"utensils",
+"houseware",
+"kitchen"
+],
+"module": 3.0
+},
+"display_autoparts": {
+"file": "displays_b.glb",
+"node": "display_autoparts",
+"tris": 1378,
+"size": [
+3.0,
+2.25,
+0.84
+],
+"min": [
+-1.5,
+0.0,
+-0.39
+],
+"max": [
+1.5,
+2.25,
+0.45
+],
+"cat": "display",
+"trade": "autoparts",
+"sells": [
+"car_parts",
+"motorcycle",
+"repair",
+"battery"
+],
+"module": 3.0
+},
+"display_salon": {
+"file": "displays_b.glb",
+"node": "display_salon",
+"tris": 672,
+"size": [
+3.0,
+2.15,
+0.98
+],
+"min": [
+-1.5,
+0.0,
+-0.6
+],
+"max": [
+1.5,
+2.15,
+0.38
+],
+"cat": "display",
+"trade": "salon",
+"sells": [
+"hairdresser",
+"beauty",
+"barber"
+],
+"module": 3.0
+},
+"display_generic": {
+"file": "displays_b.glb",
+"node": "display_generic",
+"tris": 246,
+"size": [
+3.0,
+2.25,
+0.83
+],
+"min": [
+-1.5,
+0.0,
+-0.43
+],
+"max": [
+1.5,
+2.25,
+0.4
+],
+"cat": "display",
+"trade": "generic",
+"sells": [
+"default",
+"wholesale",
+"office"
+],
+"module": 3.0
+}
+},
+"notes": {
+"units": "metres, y up, front faces -Z, origin on ground at footprint centre unless \"anchor\" says otherwise",
+"material": "one mesh + one primitive + one shared material per GLB (props_<file>); vertex colours hold tint x baked AO. Keep vertexColors on. Loader needs KHR_mesh_quantization (three GLTFLoader has it).",
+"instancing": "geometry + material of any node can go straight into InstancedMesh; whole file into BatchedMesh since the material is shared",
+"glow": "<node>__glow is a second small mesh for the lamp lens (material props_glow): raise emissiveIntensity at night, hide or 0 by day. \"lights\" gives positions and colour for real lights",
+"anchored": "props with \"anchor\" hang from a wall/pole; \"module\" = repeat length in metres along x",
+"faces": "blank sign faces: centre, width, height, facing -Z; the engine draws text there",
+"wire": "local attachment points for overhead spans",
+"trees": "trees.glb and plants.glb: bark + foliage primitives (2 materials, foliage is alpha MASK, FrontSide, cards already hold both windings). <tree>__lod1 from about 35 m, trees_billboard.glb <tree>__card (crossed quads, 8 tris) from about 90 m. Foliage bases may sit slightly below y=0 on purpose",
+"animals": "animals.glb: one material. Entries with rigged=true are a group node holding a 14 joint skeleton and a SkinnedMesh; use SkeletonUtils.clone. Clips are named <node>|walk, |idle, |eat, all in place (no root motion); walkSpeed = m/s at timeScale 1. <node>__lod1 is a static low mesh for distance or instancing. *_sitting, *_lying, *_sleeping, crow and pigeon are plain static meshes, fit for InstancedMesh. *_fly have wing child nodes and a |fly clip; origin at the body centre"
+}
+}

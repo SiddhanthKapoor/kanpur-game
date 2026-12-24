@@ -1,0 +1,1573 @@
+{
+ "version": 1,
+ "fields": "lat/lon = the place; road_lat/road_lon = nearest drivable road, use for spawns and pickups. coord_src osm = OpenStreetMap, overture = cross-checked Overture point, road = named road midpoint. Descriptions are in-character jokes, not facts.",
+ "places": [
+  {
+   "id": "central",
+   "cat": "transport",
+   "name": {
+    "hi": "कानपुर सेंट्रल",
+    "en": "Kanpur Central"
+   },
+   "lat": 26.4551,
+   "lon": 80.35123,
+   "coord_src": "osm",
+   "road_lat": 26.455157,
+   "road_lon": 80.351319,
+   "desc": {
+    "hi": "लाल गुंबद, लाल कुली, और लाल आँखें। ट्रेन का इंतज़ार यहाँ पीढ़ियों से चल रहा है।",
+    "ro": "Laal gumbad, laal kuli, aur laal aankhein. Train ka intezaar yahaan peedhiyon se chal raha hai."
+   },
+   "fact_src": "central"
+  },
+  {
+   "id": "ghantaghar",
+   "cat": "chauraha",
+   "name": {
+    "hi": "घंटाघर",
+    "en": "Ghantaghar"
+   },
+   "lat": 26.45638,
+   "lon": 80.34994,
+   "coord_src": "overture",
+   "road_lat": 26.456691,
+   "road_lon": 80.349638,
+   "desc": {
+    "hi": "घड़ी सबको दिखती है, टाइम पे कोई नहीं पहुँचता।",
+    "ro": "Ghadi sabko dikhti hai, time pe koi nahin pahunchta."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "collector",
+   "cat": "market",
+   "name": {
+    "hi": "कलट्टरगंज",
+    "en": "Collectorganj"
+   },
+   "lat": 26.45902,
+   "lon": 80.34987,
+   "coord_src": "overture",
+   "road_lat": 26.45902,
+   "road_lon": 80.349889,
+   "desc": {
+    "hi": "झाड़े रहो! गल्ला, बोरे, और कानपुर का सबसे मशहूर नारा।",
+    "ro": "Jhaade raho! Galla, bore, aur Kanpur ka sabse mashhoor naara."
+   },
+   "fact_src": "slang"
+  },
+  {
+   "id": "bada",
+   "cat": "chauraha",
+   "name": {
+    "hi": "बड़ा चौराहा",
+    "en": "Bada Chauraha"
+   },
+   "lat": 26.47269,
+   "lon": 80.3524,
+   "coord_src": "osm",
+   "road_lat": 26.472646,
+   "road_lon": 80.352382,
+   "desc": {
+    "hi": "नाम बड़ा, भीड़ उससे बड़ी, पार्किंग सबसे छोटी।",
+    "ro": "Naam bada, bheed usse badi, parking sabse chhoti."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "zsq",
+   "cat": "mall",
+   "name": {
+    "hi": "ज़ेड स्क्वायर मॉल",
+    "en": "Z Square Mall"
+   },
+   "lat": 26.47338,
+   "lon": 80.35273,
+   "coord_src": "osm",
+   "road_lat": 26.472731,
+   "road_lon": 80.352374,
+   "desc": {
+    "hi": "आधा शहर शॉपिंग करने आता है, पूरा शहर एसी खाने।",
+    "ro": "Aadha shehar shopping karne aata hai, poora shehar AC khaane."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "naveen",
+   "cat": "market",
+   "name": {
+    "hi": "नवीन मार्केट",
+    "en": "Naveen Market"
+   },
+   "lat": 26.47407,
+   "lon": 80.34545,
+   "coord_src": "osm",
+   "road_lat": 26.474072,
+   "road_lon": 80.34545,
+   "desc": {
+    "hi": "'बस देख रहे हैं' की राजधानी।",
+    "ro": "'Bas dekh rahe hain' ki raajdhaani."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "parade",
+   "cat": "market",
+   "name": {
+    "hi": "परेड",
+    "en": "Parade"
+   },
+   "lat": 26.47385,
+   "lon": 80.34634,
+   "coord_src": "overture",
+   "road_lat": 26.47393,
+   "road_lon": 80.346355,
+   "desc": {
+    "hi": "पुरानी किताब, नई जैकेट, और हर चीज़ 'लास्ट पीस'।",
+    "ro": "Puraani kitaab, nayi jacket, aur har cheez 'last piece'."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "ram_leela",
+   "cat": "landmark",
+   "name": {
+    "hi": "परेड रामलीला मैदान",
+    "en": "Parade Ramlila Ground"
+   },
+   "lat": 26.47416,
+   "lon": 80.34525,
+   "coord_src": "overture",
+   "road_lat": 26.474199,
+   "road_lon": 80.345257,
+   "desc": {
+    "hi": "रावण हर साल जलता है, जाम हर शाम।",
+    "ro": "Raavan har saal jalta hai, jaam har shaam."
+   },
+   "fact_src": "parade"
+  },
+  {
+   "id": "green",
+   "cat": "landmark",
+   "name": {
+    "hi": "ग्रीन पार्क",
+    "en": "Green Park"
+   },
+   "lat": 26.48209,
+   "lon": 80.34775,
+   "coord_src": "osm",
+   "road_lat": 26.481246,
+   "road_lon": 80.347354,
+   "desc": {
+    "hi": "टेस्ट क्रिकेट, स्टूडेंट गैलरी, और हर सीट पे एक सिलेक्टर।",
+    "ro": "Test cricket, student gallery, aur har seat pe ek selector."
+   },
+   "fact_src": "greenpark"
+  },
+  {
+   "id": "mcrobert",
+   "cat": "hospital",
+   "name": {
+    "hi": "मैकरॉबर्ट अस्पताल",
+    "en": "McRobert Hospital"
+   },
+   "lat": 26.4812,
+   "lon": 80.3436,
+   "coord_src": "osm",
+   "road_lat": 26.481346,
+   "road_lon": 80.3437,
+   "desc": {
+    "hi": "बॉब वूल्मर यहीं पैदा हुए थे। बाकी सब इलाज कराने आते हैं।",
+    "ro": "Bob Woolmer yahin paida hue the. Baaki sab ilaaj karaane aate hain."
+   },
+   "fact_src": "greenpark"
+  },
+  {
+   "id": "lalimli",
+   "cat": "landmark",
+   "name": {
+    "hi": "लाल इमली मिल",
+    "en": "Lal Imli Mill"
+   },
+   "lat": 26.47698,
+   "lon": 80.33842,
+   "coord_src": "osm",
+   "road_lat": 26.476619,
+   "road_lon": 80.338245,
+   "desc": {
+    "hi": "लाल ईंट, ऊँची घड़ी, और एक कंबल जो दादी अब भी निकालती हैं।",
+    "ro": "Laal eent, oonchi ghadi, aur ek kambal jo daadi ab bhi nikaalti hain."
+   },
+   "fact_src": "lalimli"
+  },
+  {
+   "id": "chunni",
+   "cat": "metro",
+   "name": {
+    "hi": "चुन्नीगंज",
+    "en": "Chunniganj"
+   },
+   "lat": 26.47704,
+   "lon": 80.33707,
+   "coord_src": "osm",
+   "road_lat": 26.477013,
+   "road_lon": 80.337055,
+   "desc": {
+    "hi": "ऊपर पुराना शहर, नीचे नई मेट्रो।",
+    "ro": "Oopar puraana shehar, neeche nayi metro."
+   },
+   "fact_src": "metro"
+  },
+  {
+   "id": "colonel",
+   "cat": "mohalla",
+   "name": {
+    "hi": "कर्नलगंज",
+    "en": "Colonelganj"
+   },
+   "lat": 26.47451,
+   "lon": 80.33563,
+   "coord_src": "osm",
+   "road_lat": 26.474547,
+   "road_lon": 80.335497,
+   "desc": {
+    "hi": "कर्नल साहब गए, बिरयानी की खुशबू रह गई।",
+    "ro": "Colonel saahab gaye, biryani ki khushboo reh gayi."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "chaman",
+   "cat": "mohalla",
+   "name": {
+    "hi": "चमनगंज",
+    "en": "Chamanganj"
+   },
+   "lat": 26.46799,
+   "lon": 80.33501,
+   "coord_src": "overture",
+   "road_lat": 26.467923,
+   "road_lon": 80.334958,
+   "desc": {
+    "hi": "रात को शहर सोता है, चमनगंज खाता है।",
+    "ro": "Raat ko shehar sota hai, Chamanganj khaata hai."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "moolganj",
+   "cat": "chauraha",
+   "name": {
+    "hi": "मूलगंज चौराहा",
+    "en": "Moolganj Chauraha"
+   },
+   "lat": 26.46652,
+   "lon": 80.34726,
+   "coord_src": "osm",
+   "road_lat": 26.466549,
+   "road_lon": 80.347208,
+   "desc": {
+    "hi": "जहाँ सड़कें मिलती हैं और फिर कोई निकल नहीं पाता।",
+    "ro": "Jahaan sadkein milti hain aur phir koi nikal nahin paata."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "meston",
+   "cat": "market",
+   "name": {
+    "hi": "मेस्टन रोड",
+    "en": "Meston Road"
+   },
+   "lat": 26.4697,
+   "lon": 80.34914,
+   "coord_src": "overture",
+   "road_lat": 26.46963,
+   "road_lon": 80.349079,
+   "desc": {
+    "hi": "बेल्ट, जूता, पर्स। और एक लाइटर, असली दिखाने के लिए।",
+    "ro": "Belt, joota, purse. Aur ek lighter, asli dikhaane ke liye."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "halsey",
+   "cat": "market",
+   "name": {
+    "hi": "हालसी रोड",
+    "en": "Halsey Road"
+   },
+   "lat": 26.46453,
+   "lon": 80.34848,
+   "coord_src": "road",
+   "road_lat": 26.464528,
+   "road_lon": 80.348475,
+   "desc": {
+    "hi": "पतली सड़क, मोटा धंधा।",
+    "ro": "Patli sadak, mota dhandha."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "general",
+   "cat": "market",
+   "name": {
+    "hi": "जनरलगंज",
+    "en": "General Ganj"
+   },
+   "lat": 26.46478,
+   "lon": 80.3528,
+   "coord_src": "overture",
+   "road_lat": 26.464775,
+   "road_lon": 80.352899,
+   "desc": {
+    "hi": "थान के थान कपड़ा। 'मीटर' यहाँ दूरी नहीं है।",
+    "ro": "Thaan ke thaan kapda. 'Metre' yahaan doori nahin hai."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "nayaganj",
+   "cat": "market",
+   "name": {
+    "hi": "नयागंज",
+    "en": "Nayaganj"
+   },
+   "lat": 26.46416,
+   "lon": 80.3595,
+   "coord_src": "osm",
+   "road_lat": 26.464161,
+   "road_lon": 80.359566,
+   "desc": {
+    "hi": "मसाले की छींक और थोक का भाव, दोनों ज़ोर के।",
+    "ro": "Masaale ki chheenk aur thok ka bhaav, donon zor ke."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "birhana",
+   "cat": "market",
+   "name": {
+    "hi": "बिरहाना रोड",
+    "en": "Birhana Road"
+   },
+   "lat": 26.46418,
+   "lon": 80.3569,
+   "coord_src": "overture",
+   "road_lat": 26.464147,
+   "road_lon": 80.356842,
+   "desc": {
+    "hi": "सोना, चाट, और वो गली जो फिल्म वालों को भी पसंद है।",
+    "ro": "Sona, chaat, aur wo gali jo film waalon ko bhi pasand hai."
+   },
+   "fact_src": "films"
+  },
+  {
+   "id": "shivala",
+   "cat": "temple",
+   "name": {
+    "hi": "शिवाला",
+    "en": "Shivala"
+   },
+   "lat": 26.47138,
+   "lon": 80.35167,
+   "coord_src": "overture",
+   "road_lat": 26.471381,
+   "road_lon": 80.351658,
+   "desc": {
+    "hi": "चूड़ी, चुनरी, और साल में एक दिन खुलने वाला दशानन मंदिर।",
+    "ro": "Choodi, chunri, aur saal mein ek din khulne waala Dashanan mandir."
+   },
+   "fact_src": "ravan"
+  },
+  {
+   "id": "tapeshwari",
+   "cat": "temple",
+   "name": {
+    "hi": "तपेश्वरी देवी मंदिर",
+    "en": "Tapeshwari Devi Mandir"
+   },
+   "lat": 26.46498,
+   "lon": 80.35704,
+   "coord_src": "overture",
+   "road_lat": 26.46507,
+   "road_lon": 80.357027,
+   "desc": {
+    "hi": "नवरात्र में लाइन, बाकी दिन सुकून।",
+    "ro": "Navraatra mein line, baaki din sukoon."
+   },
+   "fact_src": "temples"
+  },
+  {
+   "id": "thaggu",
+   "cat": "food",
+   "name": {
+    "hi": "ठग्गू के लड्डू",
+    "en": "Thaggu ke Laddu"
+   },
+   "lat": 26.47022,
+   "lon": 80.3521,
+   "coord_src": "overture",
+   "road_lat": 26.470194,
+   "road_lon": 80.352087,
+   "desc": {
+    "hi": "ऐसा कोई सगा नहीं... आगे आपको पता है।",
+    "ro": "Aisa koi saga nahin... aage aapko pata hai."
+   },
+   "fact_src": "thaggu"
+  },
+  {
+   "id": "badnaam",
+   "cat": "food",
+   "name": {
+    "hi": "बदनाम कुल्फी",
+    "en": "Badnaam Kulfi"
+   },
+   "lat": 26.47343,
+   "lon": 80.34963,
+   "coord_src": "overture",
+   "road_lat": 26.473473,
+   "road_lon": 80.349639,
+   "desc": {
+    "hi": "मेहमान को चखाना नहीं, टिक जाएगा।",
+    "ro": "Mehmaan ko chakhaana nahin, tik jaayega."
+   },
+   "fact_src": "badnaam"
+  },
+  {
+   "id": "pappu",
+   "cat": "food",
+   "name": {
+    "hi": "पप्पू समोसे वाले",
+    "en": "Pappu Samose Wale"
+   },
+   "lat": 26.46391,
+   "lon": 80.35546,
+   "coord_src": "overture",
+   "road_lat": 26.463833,
+   "road_lon": 80.355381,
+   "desc": {
+    "hi": "एक समोसा कम है, दो में पेट भरता है, तीन में नींद।",
+    "ro": "Ek samosa kam hai, do mein pet bharta hai, teen mein neend."
+   },
+   "fact_src": "food"
+  },
+  {
+   "id": "budhsen",
+   "cat": "food",
+   "name": {
+    "hi": "बुधसेन",
+    "en": "Budhsen's"
+   },
+   "lat": 26.46429,
+   "lon": 80.35708,
+   "coord_src": "overture",
+   "road_lat": 26.464247,
+   "road_lon": 80.357115,
+   "desc": {
+    "hi": "मलाई गिलौरी: एक बाइट, और डॉक्टर का नंबर भूल गए।",
+    "ro": "Malaai gilauri: ek bite, aur doctor ka number bhool gaye."
+   },
+   "fact_src": "food"
+  },
+  {
+   "id": "tewari",
+   "cat": "food",
+   "name": {
+    "hi": "तिवारी स्वीट्स",
+    "en": "Tewari Sweets"
+   },
+   "lat": 26.46606,
+   "lon": 80.35903,
+   "coord_src": "overture",
+   "road_lat": 26.466015,
+   "road_lon": 80.359087,
+   "desc": {
+    "hi": "सुबह खस्ता, शाम को मिठाई, बीच में पछतावा।",
+    "ro": "Subah khasta, shaam ko mithai, beech mein pachhtaava."
+   },
+   "fact_src": "food"
+  },
+  {
+   "id": "mattha",
+   "cat": "food",
+   "name": {
+    "hi": "पहलवान जी का मट्ठा",
+    "en": "Pahalwan Ji Ka Special Mattha"
+   },
+   "lat": 26.46893,
+   "lon": 80.35985,
+   "coord_src": "overture",
+   "road_lat": 26.468907,
+   "road_lon": 80.359812,
+   "desc": {
+    "hi": "गिलास छोटा माँगोगे तो बुरा मान जाएँगे।",
+    "ro": "Gilaas chhota maangoge to bura maan jaayenge."
+   },
+   "fact_src": "food"
+  },
+  {
+   "id": "banarsi_tea",
+   "cat": "food",
+   "name": {
+    "hi": "बनारसी टी स्टॉल",
+    "en": "Banarsi Tea Stall"
+   },
+   "lat": 26.47218,
+   "lon": 80.32159,
+   "coord_src": "osm",
+   "road_lat": 26.47214,
+   "road_lon": 80.321619,
+   "desc": {
+    "hi": "नाम बनारसी, भीड़ कनपुरिया, कुल्हड़ गरम।",
+    "ro": "Naam Banarasi, bheed Kanpuriya, kulhad garam."
+   },
+   "fact_src": "food"
+  },
+  {
+   "id": "phool",
+   "cat": "park",
+   "name": {
+    "hi": "फूलबाग",
+    "en": "Phool Bagh"
+   },
+   "lat": 26.46723,
+   "lon": 80.36073,
+   "coord_src": "osm",
+   "road_lat": 26.466722,
+   "road_lon": 80.360012,
+   "desc": {
+    "hi": "फूल कम, भाषण ज़्यादा, मूँगफली सबसे ज़्यादा।",
+    "ro": "Phool kam, bhaashan zyada, moongphali sabse zyada."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "nana",
+   "cat": "park",
+   "name": {
+    "hi": "नानाराव पार्क",
+    "en": "Nana Rao Park"
+   },
+   "lat": 26.47184,
+   "lon": 80.36121,
+   "coord_src": "osm",
+   "road_lat": 26.471538,
+   "road_lon": 80.360996,
+   "desc": {
+    "hi": "आराम से चलना। यहाँ की मिट्टी को सब याद है।",
+    "ro": "Aaraam se chalna. Yahaan ki mitti ko sab yaad hai."
+   },
+   "fact_src": "1857"
+  },
+  {
+   "id": "massacre",
+   "cat": "ghat",
+   "name": {
+    "hi": "सत्तीचौरा घाट",
+    "en": "Satti Chaura (Massacre) Ghat"
+   },
+   "lat": 26.45866,
+   "lon": 80.38089,
+   "coord_src": "overture",
+   "road_lat": 26.458658,
+   "road_lon": 80.380928,
+   "desc": {
+    "hi": "अठारह सौ सत्तावन की जगह। हॉर्न बंद, थोड़ी देर चुप।",
+    "ro": "Atthaarah sau sattaavan ki jagah. Horn band, thodi der chup."
+   },
+   "fact_src": "1857"
+  },
+  {
+   "id": "church",
+   "cat": "landmark",
+   "name": {
+    "hi": "ऑल सोल्स मेमोरियल चर्च",
+    "en": "All Souls Memorial Church"
+   },
+   "lat": 26.45061,
+   "lon": 80.36926,
+   "coord_src": "osm",
+   "road_lat": 26.450809,
+   "road_lon": 80.369268,
+   "desc": {
+    "hi": "कैंट का सबसे शांत कोना।",
+    "ro": "Cantt ka sabse shaant kona."
+   },
+   "fact_src": "1857"
+  },
+  {
+   "id": "christ",
+   "cat": "college",
+   "name": {
+    "hi": "क्राइस्ट चर्च कॉलेज",
+    "en": "Christ Church College"
+   },
+   "lat": 26.47115,
+   "lon": 80.35261,
+   "coord_src": "osm",
+   "road_lat": 26.470968,
+   "road_lon": 80.352536,
+   "desc": {
+    "hi": "पुरानी इमारत, नई मोहब्बतें।",
+    "ro": "Puraani imaarat, nayi mohabbatein."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "court",
+   "cat": "office",
+   "name": {
+    "hi": "कचहरी",
+    "en": "Kachehri (Court)"
+   },
+   "lat": 26.47683,
+   "lon": 80.35374,
+   "coord_src": "osm",
+   "road_lat": 26.476837,
+   "road_lon": 80.353304,
+   "desc": {
+    "hi": "काला कोट, सफेद कागज़, और अगली तारीख।",
+    "ro": "Kaala coat, safed kaagaz, aur agli taareekh."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "sarsaiya",
+   "cat": "ghat",
+   "name": {
+    "hi": "सरसैया घाट",
+    "en": "Sarsaiya Ghat"
+   },
+   "lat": 26.47898,
+   "lon": 80.35865,
+   "coord_src": "overture",
+   "road_lat": 26.478627,
+   "road_lon": 80.358266,
+   "desc": {
+    "hi": "होली का असली क्लाइमैक्स यहीं होता है: गंगा मेला।",
+    "ro": "Holi ka asli climax yahin hota hai: Ganga Mela."
+   },
+   "fact_src": "gangamela"
+  },
+  {
+   "id": "parmat",
+   "cat": "temple",
+   "name": {
+    "hi": "बाबा आनंदेश्वर, परमट",
+    "en": "Baba Anandeshwar, Parmat"
+   },
+   "lat": 26.48747,
+   "lon": 80.34299,
+   "coord_src": "osm",
+   "road_lat": 26.487278,
+   "road_lon": 80.343134,
+   "desc": {
+    "hi": "सोमवार को आधा शहर यहाँ है, बाकी आधा पार्किंग ढूँढ रहा है।",
+    "ro": "Somvaar ko aadha shehar yahaan hai, baaki aadha parking dhoondh raha hai."
+   },
+   "fact_src": "temples"
+  },
+  {
+   "id": "gola",
+   "cat": "ghat",
+   "name": {
+    "hi": "गोला घाट",
+    "en": "Gola Ghat"
+   },
+   "lat": 26.46584,
+   "lon": 80.37525,
+   "coord_src": "overture",
+   "road_lat": 26.465441,
+   "road_lon": 80.375411,
+   "desc": {
+    "hi": "नाव, हवा, और कैंट की खामोशी।",
+    "ro": "Naav, hawa, aur Cantt ki khaamoshi."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "bhairav",
+   "cat": "ghat",
+   "name": {
+    "hi": "भैरव घाट",
+    "en": "Bhairav Ghat"
+   },
+   "lat": 26.49427,
+   "lon": 80.32679,
+   "coord_src": "overture",
+   "road_lat": 26.494101,
+   "road_lon": 80.326847,
+   "desc": {
+    "hi": "यहाँ रंगबाजी अपने आप धीमी हो जाती है।",
+    "ro": "Yahaan rangbaazi apne aap dheemi ho jaati hai."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "barrage",
+   "cat": "landmark",
+   "name": {
+    "hi": "गंगा बैराज",
+    "en": "Ganga Barrage"
+   },
+   "lat": 26.5078,
+   "lon": 80.3169,
+   "coord_src": "overture",
+   "road_lat": 26.507804,
+   "road_lon": 80.316894,
+   "desc": {
+    "hi": "मैगी, मोहब्बत और मोटरसाइकिल। पुलिस तीनों पे नज़र रखती है।",
+    "ro": "Maggi, mohabbat aur motorcycle. Police teenon pe nazar rakhti hai."
+   },
+   "fact_src": "barrage"
+  },
+  {
+   "id": "atal",
+   "cat": "ghat",
+   "name": {
+    "hi": "अटल घाट",
+    "en": "Atal Ghat"
+   },
+   "lat": 26.50212,
+   "lon": 80.31891,
+   "coord_src": "osm",
+   "road_lat": 26.502537,
+   "road_lon": 80.318256,
+   "desc": {
+    "hi": "साफ सीढ़ियाँ। कृपया ऐसे ही रहने दें, हाथ जोड़ते हैं।",
+    "ro": "Saaf seedhiyaan. Kripya aise hi rehne dein, haath jodte hain."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "zoo",
+   "cat": "park",
+   "name": {
+    "hi": "कानपुर चिड़ियाघर",
+    "en": "Kanpur Zoo (Allen Forest)"
+   },
+   "lat": 26.50289,
+   "lon": 80.30364,
+   "coord_src": "overture",
+   "road_lat": 26.502948,
+   "road_lon": 80.303613,
+   "desc": {
+    "hi": "असली जंगल में बना ज़ू। शेर अंदर, रंगबाज बाहर।",
+    "ro": "Asli jungle mein bana zoo. Sher andar, rangbaaz baahar."
+   },
+   "fact_src": "zoo"
+  },
+  {
+   "id": "companybagh",
+   "cat": "chauraha",
+   "name": {
+    "hi": "कंपनी बाग चौराहा",
+    "en": "Company Bagh Chauraha"
+   },
+   "lat": 26.49096,
+   "lon": 80.31613,
+   "coord_src": "osm",
+   "road_lat": 26.491019,
+   "road_lon": 80.31615,
+   "desc": {
+    "hi": "यहाँ से हर रास्ता किसी मिठाई की दुकान पे जाता है।",
+    "ro": "Yahaan se har raasta kisi mithai ki dukaan pe jaata hai."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "rave3",
+   "cat": "mall",
+   "name": {
+    "hi": "रेव थ्री",
+    "en": "Rave 3"
+   },
+   "lat": 26.49188,
+   "lon": 80.32778,
+   "coord_src": "osm",
+   "road_lat": 26.491695,
+   "road_lon": 80.327717,
+   "desc": {
+    "hi": "पहली डेट, पहला पॉपकॉर्न, पहला बिल का झटका।",
+    "ro": "Pehli date, pehla popcorn, pehla bill ka jhatka."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "moti_metro",
+   "cat": "metro",
+   "name": {
+    "hi": "मोती झील मेट्रो",
+    "en": "Moti Jheel Metro"
+   },
+   "lat": 26.47913,
+   "lon": 80.31789,
+   "coord_src": "osm",
+   "road_lat": 26.47916,
+   "road_lon": 80.317892,
+   "desc": {
+    "hi": "मेट्रो टाइम पे आती है। शहर अभी सदमे में है।",
+    "ro": "Metro time pe aati hai. Shehar abhi sadme mein hai."
+   },
+   "fact_src": "metro"
+  },
+  {
+   "id": "benajhabar",
+   "cat": "park",
+   "name": {
+    "hi": "मोती झील",
+    "en": "Moti Jheel"
+   },
+   "lat": 26.47736,
+   "lon": 80.31702,
+   "coord_src": "overture",
+   "road_lat": 26.477336,
+   "road_lon": 80.317522,
+   "desc": {
+    "hi": "अंग्रेज़ों ने पानी के लिए बनाई, कानपुर ने गपशप के लिए रख ली।",
+    "ro": "Angrezon ne paani ke liye banaai, Kanpur ne gapshap ke liye rakh li."
+   },
+   "fact_src": "motijheel"
+  },
+  {
+   "id": "japani",
+   "cat": "park",
+   "name": {
+    "hi": "जापानी गार्डन",
+    "en": "Japani Garden"
+   },
+   "lat": 26.47782,
+   "lon": 80.3167,
+   "coord_src": "osm",
+   "road_lat": 26.47778,
+   "road_lon": 80.317548,
+   "desc": {
+    "hi": "टोक्यो का सपना, कानपुर का गार्ड।",
+    "ro": "Tokyo ka sapna, Kanpur ka guard."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "kargil",
+   "cat": "park",
+   "name": {
+    "hi": "कारगिल पार्क",
+    "en": "Kargil Park"
+   },
+   "lat": 26.47601,
+   "lon": 80.31393,
+   "coord_src": "osm",
+   "road_lat": 26.475964,
+   "road_lon": 80.314911,
+   "desc": {
+    "hi": "शाम की सैर, बच्चों की चीख, अंकल का योग।",
+    "ro": "Shaam ki sair, bachchon ki cheekh, uncle ka yog."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "jk",
+   "cat": "temple",
+   "name": {
+    "hi": "जेके मंदिर",
+    "en": "JK Temple"
+   },
+   "lat": 26.47355,
+   "lon": 80.30533,
+   "coord_src": "osm",
+   "road_lat": 26.47273,
+   "road_lon": 80.305521,
+   "desc": {
+    "hi": "सफेद, शांत, फोटोजेनिक। मम्मी का फेवरेट बैकग्राउंड।",
+    "ro": "Safed, shaant, photogenic. Mummy ka favourite background."
+   },
+   "fact_src": "jk"
+  },
+  {
+   "id": "hallet",
+   "cat": "hospital",
+   "name": {
+    "hi": "हैलट (एलएलआर) अस्पताल",
+    "en": "Hallet (LLR) Hospital"
+   },
+   "lat": 26.47812,
+   "lon": 80.31143,
+   "coord_src": "osm",
+   "road_lat": 26.478737,
+   "road_lon": 80.311484,
+   "desc": {
+    "hi": "बोर्ड पे कुछ भी लिखो, नाम हैलट ही रहेगा।",
+    "ro": "Board pe kuchh bhi likho, naam Hallet hi rahega."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "swaroop",
+   "cat": "mohalla",
+   "name": {
+    "hi": "स्वरूप नगर",
+    "en": "Swaroop Nagar"
+   },
+   "lat": 26.48136,
+   "lon": 80.31641,
+   "coord_src": "overture",
+   "road_lat": 26.481443,
+   "road_lon": 80.316398,
+   "desc": {
+    "hi": "बंगले बड़े, गेट बड़े, कुत्ते उनसे भी बड़े।",
+    "ro": "Bungalow bade, gate bade, kutte unse bhi bade."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "gumti",
+   "cat": "market",
+   "name": {
+    "hi": "गुमटी नंबर पाँच",
+    "en": "Gumti No. 5"
+   },
+   "lat": 26.46924,
+   "lon": 80.31704,
+   "coord_src": "osm",
+   "road_lat": 26.469166,
+   "road_lon": 80.3171,
+   "desc": {
+    "hi": "शॉपिंग, समोसा, गुरुद्वारे का कीर्तन, और एक से चार का रहस्य।",
+    "ro": "Shopping, samosa, Gurudwara ka kirtan, aur ek se chaar ka rahasya."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "proad",
+   "cat": "market",
+   "name": {
+    "hi": "पी रोड",
+    "en": "P Road"
+   },
+   "lat": 26.46851,
+   "lon": 80.32823,
+   "coord_src": "overture",
+   "road_lat": 26.468537,
+   "road_lon": 80.328235,
+   "desc": {
+    "hi": "कपड़े की दुकानें और टीटू भौकाली का इलाका। दोनों ओवरप्राइस्ड।",
+    "ro": "Kapde ki dukaanein aur Titu Bhaukaali ka ilaaka. Donon overpriced."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "sisamau",
+   "cat": "market",
+   "name": {
+    "hi": "सीसामऊ बाज़ार",
+    "en": "Sisamau Bazaar"
+   },
+   "lat": 26.46902,
+   "lon": 80.32478,
+   "coord_src": "overture",
+   "road_lat": 26.469047,
+   "road_lon": 80.324439,
+   "desc": {
+    "hi": "सब्जी से साड़ी तक, सब कुछ, सब जगह, एक साथ।",
+    "ro": "Sabzi se saari tak, sab kuchh, sab jagah, ek saath."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "jarib",
+   "cat": "chauraha",
+   "name": {
+    "hi": "जरीब चौकी",
+    "en": "Jarib Chowki"
+   },
+   "lat": 26.46183,
+   "lon": 80.32426,
+   "coord_src": "overture",
+   "road_lat": 26.461829,
+   "road_lon": 80.324261,
+   "desc": {
+    "hi": "फाटक गिरा, फिलॉसफी शुरू।",
+    "ro": "Phaatak gira, philosophy shuru."
+   },
+   "fact_src": "crossing"
+  },
+  {
+   "id": "fazalganj",
+   "cat": "market",
+   "name": {
+    "hi": "फजलगंज",
+    "en": "Fazalganj"
+   },
+   "lat": 26.46105,
+   "lon": 80.30904,
+   "coord_src": "overture",
+   "road_lat": 26.461056,
+   "road_lon": 80.309104,
+   "desc": {
+    "hi": "गाड़ी का हर पुर्ज़ा मिलेगा। अपनी वाली का भी।",
+    "ro": "Gaadi ka har purza milega. Apni waali ka bhi."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "kakadeo",
+   "cat": "coaching",
+   "name": {
+    "hi": "काकादेव",
+    "en": "Kakadeo"
+   },
+   "lat": 26.47639,
+   "lon": 80.29327,
+   "coord_src": "overture",
+   "road_lat": 26.476354,
+   "road_lon": 80.293319,
+   "desc": {
+    "hi": "यहाँ हवा में ऑक्सीजन कम, ऑर्गेनिक ज़्यादा है।",
+    "ro": "Yahaan hawa mein oxygen kam, organic zyada hai."
+   },
+   "fact_src": "kakadeo"
+  },
+  {
+   "id": "doublepulia",
+   "cat": "chauraha",
+   "name": {
+    "hi": "डबल पुलिया",
+    "en": "Double Pulia"
+   },
+   "lat": 26.47081,
+   "lon": 80.28995,
+   "coord_src": "overture",
+   "road_lat": 26.470821,
+   "road_lon": 80.289975,
+   "desc": {
+    "hi": "एक पुलिया से काम नहीं चला, तो दो बना दीं।",
+    "ro": "Ek pulia se kaam nahin chala, to do bana deen."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "rawatpur",
+   "cat": "transport",
+   "name": {
+    "hi": "रावतपुर",
+    "en": "Rawatpur"
+   },
+   "lat": 26.48325,
+   "lon": 80.29821,
+   "coord_src": "osm",
+   "road_lat": 26.48304,
+   "road_lon": 80.29808,
+   "desc": {
+    "hi": "ट्रेन, मेट्रो, बस, और एक भटका हुआ रिंकू।",
+    "ro": "Train, metro, bus, aur ek bhatka hua Rinku."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "gurudev",
+   "cat": "chauraha",
+   "name": {
+    "hi": "गुरुदेव चौराहा",
+    "en": "Gurudev Chauraha"
+   },
+   "lat": 26.49157,
+   "lon": 80.28437,
+   "coord_src": "osm",
+   "road_lat": 26.491617,
+   "road_lon": 80.284393,
+   "desc": {
+    "hi": "पढ़ाई एक तरफ, पिक्चर हॉल दूसरी तरफ। चुन लो।",
+    "ro": "Padhaai ek taraf, picture hall doosri taraf. Chun lo."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "iit",
+   "cat": "college",
+   "name": {
+    "hi": "आईआईटी कानपुर",
+    "en": "IIT Kanpur"
+   },
+   "lat": 26.50921,
+   "lon": 80.24831,
+   "coord_src": "osm",
+   "road_lat": 26.509231,
+   "road_lon": 80.248343,
+   "desc": {
+    "hi": "अंदर रॉकेट, बाहर रिक्शा, बीच में गार्ड।",
+    "ro": "Andar rocket, baahar rickshaw, beech mein guard."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "csjmu",
+   "cat": "college",
+   "name": {
+    "hi": "सीएसजेएम विश्वविद्यालय",
+    "en": "CSJM University"
+   },
+   "lat": 26.50302,
+   "lon": 80.26749,
+   "coord_src": "osm",
+   "road_lat": 26.502605,
+   "road_lon": 80.267755,
+   "desc": {
+    "hi": "फॉर्म भरो, फीस भरो, फिर उम्मीद भरो।",
+    "ro": "Form bharo, fees bharo, phir ummeed bharo."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "hbtu",
+   "cat": "college",
+   "name": {
+    "hi": "एचबीटीयू",
+    "en": "HBTU"
+   },
+   "lat": 26.49352,
+   "lon": 80.30747,
+   "coord_src": "overture",
+   "road_lat": 26.493274,
+   "road_lon": 80.30747,
+   "desc": {
+    "hi": "इंजीनियर यहाँ बनते हैं, चाय बाहर बनती है।",
+    "ro": "Engineer yahaan bante hain, chai baahar banti hai."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "mercy",
+   "yaw": 2.72,
+   "cat": "college",
+   "name": {
+    "hi": "मर्सी मेमोरियल स्कूल",
+    "en": "Mercy Memorial School"
+   },
+   "lat": 26.421838,
+   "lon": 80.321682,
+   "coord_src": "overture",
+   "road_lat": 26.421873,
+   "road_lon": 80.321696,
+   "desc": {
+    "hi": "बेंच वही है, बस बैठने वाले बड़े हो गए।",
+    "ro": "Bench wahi hai, bas baithne waale bade ho gaye."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "kalyanpur",
+   "cat": "mohalla",
+   "name": {
+    "hi": "कल्याणपुर",
+    "en": "Kalyanpur"
+   },
+   "lat": 26.50372,
+   "lon": 80.25257,
+   "coord_src": "osm",
+   "road_lat": 26.503751,
+   "road_lon": 80.252614,
+   "desc": {
+    "hi": "पीजी, पराठे, और किराये की ईएमआई।",
+    "ro": "PG, paraathe, aur kiraaye ki EMI."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "panki_h",
+   "cat": "temple",
+   "name": {
+    "hi": "पनकी हनुमान मंदिर",
+    "en": "Panki Hanuman Mandir"
+   },
+   "lat": 26.4691,
+   "lon": 80.23795,
+   "coord_src": "osm",
+   "road_lat": 26.469229,
+   "road_lon": 80.238149,
+   "desc": {
+    "hi": "मन्नत अंदर, बंदर बाहर। प्रसाद दोनों को चाहिए।",
+    "ro": "Mannat andar, bandar baahar. Prasaad donon ko chaahiye."
+   },
+   "fact_src": "temples"
+  },
+  {
+   "id": "armapur",
+   "cat": "mohalla",
+   "name": {
+    "hi": "अर्मापुर",
+    "en": "Armapur"
+   },
+   "lat": 26.47246,
+   "lon": 80.26448,
+   "coord_src": "osm",
+   "road_lat": 26.47252,
+   "road_lon": 80.26495,
+   "desc": {
+    "hi": "सरकारी क्वार्टर, सीधी सड़कें, और टाइम पे सोने वाले लोग।",
+    "ro": "Sarkaari quarter, seedhi sadkein, aur time pe sone waale log."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "vijay",
+   "cat": "chauraha",
+   "name": {
+    "hi": "विजय नगर",
+    "en": "Vijay Nagar"
+   },
+   "lat": 26.46231,
+   "lon": 80.29397,
+   "coord_src": "osm",
+   "road_lat": 26.462297,
+   "road_lon": 80.29397,
+   "desc": {
+    "hi": "मुन्ना लाइनमैन का अनऑफिशियल ऑफिस।",
+    "ro": "Munna lineman ka unofficial office."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "govind",
+   "cat": "mohalla",
+   "name": {
+    "hi": "गोविंद नगर",
+    "en": "Govind Nagar"
+   },
+   "lat": 26.45202,
+   "lon": 80.30683,
+   "coord_src": "osm",
+   "road_lat": 26.452034,
+   "road_lon": 80.306591,
+   "desc": {
+    "hi": "छोले-भटूरे सुबह, बिट्टन आंटी चौबीस घंटे।",
+    "ro": "Chhole bhature subah, Bittan aunty chaubees ghante."
+   },
+   "fact_src": "food"
+  },
+  {
+   "id": "barra",
+   "cat": "mohalla",
+   "name": {
+    "hi": "बर्रा",
+    "en": "Barra"
+   },
+   "lat": 26.44141,
+   "lon": 80.2932,
+   "coord_src": "osm",
+   "road_lat": 26.441437,
+   "road_lon": 80.293125,
+   "desc": {
+    "hi": "एक से आठ तक। पता पूछने वाले आज भी घूम रहे हैं।",
+    "ro": "Ek se aath tak. Pata poochhne waale aaj bhi ghoom rahe hain."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "kidwai",
+   "cat": "mohalla",
+   "name": {
+    "hi": "किदवई नगर",
+    "en": "Kidwai Nagar"
+   },
+   "lat": 26.44099,
+   "lon": 80.34199,
+   "coord_src": "osm",
+   "road_lat": 26.44098,
+   "road_lon": 80.342107,
+   "desc": {
+    "hi": "दक्षिण कानपुर का दिल, और दही-जलेबी का गुर्दा।",
+    "ro": "Dakshin Kanpur ka dil, aur dahi-jalebi ka gurda."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "baradevi",
+   "cat": "temple",
+   "name": {
+    "hi": "बारादेवी मंदिर",
+    "en": "Baradevi Mandir"
+   },
+   "lat": 26.43937,
+   "lon": 80.32487,
+   "coord_src": "overture",
+   "road_lat": 26.439487,
+   "road_lon": 80.325014,
+   "desc": {
+    "hi": "नवरात्र में ये चौराहा शहर की राजधानी है।",
+    "ro": "Navraatra mein ye chauraha shehar ki raajdhaani hai."
+   },
+   "fact_src": "temples"
+  },
+  {
+   "id": "naubasta",
+   "cat": "mohalla",
+   "name": {
+    "hi": "नौबस्ता",
+    "en": "Naubasta"
+   },
+   "lat": 26.42153,
+   "lon": 80.31955,
+   "coord_src": "osm",
+   "road_lat": 26.421485,
+   "road_lon": 80.319526,
+   "desc": {
+    "hi": "ट्रक, टैक्सी, और आखिरी मेट्रो स्टेशन का सपना।",
+    "ro": "Truck, taxi, aur aakhiri metro station ka sapna."
+   },
+   "fact_src": "metro"
+  },
+  {
+   "id": "jhakar",
+   "cat": "transport",
+   "name": {
+    "hi": "झकरकटी बस अड्डा",
+    "en": "Jhakarkati Bus Stand"
+   },
+   "lat": 26.45046,
+   "lon": 80.34023,
+   "coord_src": "osm",
+   "road_lat": 26.450978,
+   "road_lon": 80.340677,
+   "desc": {
+    "hi": "'दिल्ली दिल्ली दिल्ली' यहाँ का सुप्रभातम है।",
+    "ro": "'Dilli Dilli Dilli' yahaan ka suprabhaatam hai."
+   },
+   "fact_src": "jhakar"
+  },
+  {
+   "id": "ramadevi",
+   "cat": "chauraha",
+   "name": {
+    "hi": "रामादेवी चौराहा",
+    "en": "Ramadevi Chauraha"
+   },
+   "lat": 26.4115,
+   "lon": 80.38675,
+   "coord_src": "osm",
+   "road_lat": 26.411499,
+   "road_lon": 80.386752,
+   "desc": {
+    "hi": "जीटी रोड का महासंग्राम। हेलमेट और हिम्मत साथ रखें।",
+    "ro": "GT Road ka mahaasangraam. Helmet aur himmat saath rakhein."
+   },
+   "fact_src": "jam"
+  },
+  {
+   "id": "harjinder",
+   "cat": "chauraha",
+   "name": {
+    "hi": "हरजिंदर नगर, लाल बंगला",
+    "en": "Harjinder Nagar, Lal Bangla"
+   },
+   "lat": 26.41619,
+   "lon": 80.3923,
+   "coord_src": "osm",
+   "road_lat": 26.416204,
+   "road_lon": 80.392332,
+   "desc": {
+    "hi": "बंगला लाल था कि नहीं, इसपे चार चाय की बहस है।",
+    "ro": "Bungalow laal tha ki nahin, ispe chaar chai ki behes hai."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "jajmau",
+   "cat": "industry",
+   "name": {
+    "hi": "जाजमऊ",
+    "en": "Jajmau"
+   },
+   "lat": 26.42777,
+   "lon": 80.39446,
+   "coord_src": "overture",
+   "road_lat": 26.427752,
+   "road_lon": 80.394478,
+   "desc": {
+    "hi": "दुनिया के जूते यहाँ से शुरू होते हैं। महक फ्री है।",
+    "ro": "Duniya ke joote yahaan se shuru hote hain. Mehak free hai."
+   },
+   "fact_src": "jajmau"
+  },
+  {
+   "id": "siddhnath",
+   "cat": "temple",
+   "name": {
+    "hi": "सिद्धनाथ घाट",
+    "en": "Siddhnath Ghat"
+   },
+   "lat": 26.42632,
+   "lon": 80.41534,
+   "coord_src": "overture",
+   "road_lat": 26.426607,
+   "road_lon": 80.415571,
+   "desc": {
+    "hi": "पुराना टीला, पुराना मंदिर, पुरानी गंगा।",
+    "ro": "Puraana teela, puraana mandir, puraani Ganga."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "swadeshi",
+   "cat": "landmark",
+   "name": {
+    "hi": "स्वदेशी कॉटन मिल",
+    "en": "Swadeshi Cotton Mill"
+   },
+   "lat": 26.44245,
+   "lon": 80.32921,
+   "coord_src": "overture",
+   "road_lat": 26.442486,
+   "road_lon": 80.329231,
+   "desc": {
+    "hi": "सायरन बंद है। यादें ओवरटाइम कर रही हैं।",
+    "ro": "Siren band hai. Yaadein overtime kar rahi hain."
+   },
+   "fact_src": "mills"
+  },
+  {
+   "id": "shuklaganj",
+   "cat": "mohalla",
+   "name": {
+    "hi": "शुक्लागंज",
+    "en": "Shuklaganj"
+   },
+   "lat": 26.4789,
+   "lon": 80.38895,
+   "coord_src": "osm",
+   "road_lat": 26.47891,
+   "road_lon": 80.388933,
+   "desc": {
+    "hi": "पुल पार करते ही ज़िला बदल जाता है, जाम नहीं।",
+    "ro": "Pul paar karte hi zila badal jaata hai, jaam nahin."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "bithoor",
+   "cat": "heritage",
+   "name": {
+    "hi": "बिठूर",
+    "en": "Bithoor"
+   },
+   "lat": 26.60081,
+   "lon": 80.27223,
+   "coord_src": "osm",
+   "road_lat": 26.600862,
+   "road_lon": 80.272239,
+   "desc": {
+    "hi": "कानपुर जब थक जाता है तो यहाँ आ के बैठता है।",
+    "ro": "Kanpur jab thak jaata hai to yahaan aa ke baithta hai."
+   },
+   "fact_src": "bithoor"
+  },
+  {
+   "id": "iskcon",
+   "cat": "temple",
+   "name": {
+    "hi": "इस्कॉन मंदिर",
+    "en": "ISKCON Temple"
+   },
+   "lat": 26.52705,
+   "lon": 80.27806,
+   "coord_src": "osm",
+   "road_lat": 26.526423,
+   "road_lon": 80.27778,
+   "desc": {
+    "hi": "फोटो बाद में, पहले खिचड़ी।",
+    "ro": "Photo baad mein, pehle khichdi."
+   },
+   "fact_src": "osm"
+  },
+  {
+   "id": "tannery",
+   "cat": "industry",
+   "name": {
+    "hi": "जाजमऊ टेनरी",
+    "en": "Jajmau Tannery"
+   },
+   "lat": 26.43284,
+   "lon": 80.40444,
+   "coord_src": "osm",
+   "road_lat": 26.432786,
+   "road_lon": 80.404335,
+   "desc": {
+    "hi": "राशिद चाचा का ठिकाना। नाक बंद, दिमाग खुला रखें।",
+    "ro": "Rashid chacha ka thikaana. Naak band, dimaag khula rakhein."
+   },
+   "fact_src": "jajmau"
+  },
+  {
+   "id": "airport",
+   "cat": "transport",
+   "name": {
+    "hi": "कानपुर एयरपोर्ट, चकेरी",
+    "en": "Kanpur Airport, Chakeri"
+   },
+   "lat": 26.40543,
+   "lon": 80.41547,
+   "coord_src": "osm",
+   "road_lat": 26.405916,
+   "road_lon": 80.415507,
+   "desc": {
+    "hi": "उड़ान डेढ़ घंटे की, एयरपोर्ट पहुँचना ढाई घंटे का।",
+    "ro": "Udaan dedh ghante ki, airport pahunchna dhaai ghante ka."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "headpo",
+   "cat": "office",
+   "name": {
+    "hi": "बड़ा डाकघर",
+    "en": "Head Post Office"
+   },
+   "lat": 26.47357,
+   "lon": 80.35108,
+   "coord_src": "overture",
+   "road_lat": 26.473704,
+   "road_lon": 80.351174,
+   "desc": {
+    "hi": "गोंद की महक, स्टैम्प की ठक, और एक पंखा जो सोच के घूमता है।",
+    "ro": "Gond ki mehak, stamp ki thak, aur ek pankha jo soch ke ghoomta hai."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "krishna",
+   "cat": "mohalla",
+   "name": {
+    "hi": "कृष्णा नगर",
+    "en": "Krishna Nagar"
+   },
+   "lat": 26.420542,
+   "lon": 80.375193,
+   "coord_src": "osm",
+   "road_lat": 26.421507,
+   "road_lon": 80.37435,
+   "desc": {
+    "hi": "हाईवे के इस पार सीधी गलियाँ, उस पार सीधा रामादेवी।",
+    "ro": "Highway ke is paar seedhi galiyan, us paar seedha Ramadevi."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "shyam",
+   "cat": "mohalla",
+   "name": {
+    "hi": "श्याम नगर",
+    "en": "Shyam Nagar"
+   },
+   "lat": 26.415036,
+   "lon": 80.363332,
+   "coord_src": "osm",
+   "road_lat": 26.415036,
+   "road_lon": 80.363332,
+   "desc": {
+    "hi": "चौराहे से पूछो, रास्ता वही बताएगा।",
+    "ro": "Chauraha se poochho, raasta wahi batayega."
+   },
+   "fact_src": null
+  }
+ ]
+}

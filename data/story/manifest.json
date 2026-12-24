@@ -1,0 +1,41 @@
+{
+ "owner": "story",
+ "encoding": "utf-8",
+ "voiced_line_format": "any object with id, hi, ro, mood, gender, spice",
+ "files": {
+  "barks.json": {
+   "lines": 333,
+   "bytes": 98843
+  },
+  "missions.json": {
+   "missions": 12,
+   "bytes": 88242
+  },
+  "easter_eggs.json": {
+   "eggs": 52,
+   "collectibles": 25,
+   "bytes": 54544
+  },
+  "signs.json": {
+   "signs": 120,
+   "bytes": 33758
+  },
+  "radio.json": {
+   "links": 27,
+   "news": 10,
+   "bytes": 21040
+  },
+  "places.json": {
+   "places": 84,
+   "bytes": 41368
+  },
+  "extras.json": {
+   "events": 25,
+   "ranks": 8,
+   "phone_messages": 32,
+   "tips": 40,
+   "taxi_fares": 30,
+   "bytes": 149378
+  }
+ }
+}

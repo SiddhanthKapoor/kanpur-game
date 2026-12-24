@@ -1,0 +1,10 @@
+{
+  "aircraft": [
+    { "name": "heli", "file": "heli.glb", "lod1": "heli_lod1.glb", "tris": 25742, "nodes": ["body", "rotor", "tail_rotor"] },
+    { "name": "trainer", "file": "trainer.glb", "lod1": "trainer_lod1.glb", "tris": 23178, "nodes": ["body", "prop", "aileron_l", "aileron_r", "flap_l", "flap_r", "elevator", "rudder"] }
+  ],
+  "field": [
+    { "name": "hangar", "file": "hangar.glb", "note": "opens to -Z, origin at front centre" },
+    { "name": "airkit", "file": "airkit.glb", "nodes": ["sock"], "note": "no textures inside: uses the hangar's aero_field material" }
+  ]
+}

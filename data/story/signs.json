@@ -1,0 +1,1138 @@
+{
+ "version": 1,
+ "fields": "type picks the style; place_on = surfaces/areas where it suits. All brands, people, parties are invented. Government-style signs are jokes, not real notices.",
+ "signs": [
+  {
+   "id": "hoarding_01",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "भौकाल पान मसाला: एक दाना, पूरा ज़माना",
+   "en": "Bhaukaal Pan Masala: One pinch, whole scene"
+  },
+  {
+   "id": "hoarding_02",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "राजा बाबू सिल्वर इलायची: शौक बड़े लोगों का, पैकेट पाँच रुपए का",
+   "en": "Raja Babu Silver Elaichi: Rich taste, five-rupee packet"
+  },
+  {
+   "id": "hoarding_03",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "कंटाप केसर पान मसाला: मुँह में रखते ही कान लाल",
+   "en": "Kantaap Kesar Pan Masala: Ears go red on contact"
+  },
+  {
+   "id": "hoarding_04",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "खलीफा गोल्ड: बोलो कम, चबाओ ज़्यादा",
+   "en": "Khalifa Gold: Talk less, chew more"
+  },
+  {
+   "id": "hoarding_05",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "टशनबाज टी: एक घूँट में लखनऊ भूल जाओ",
+   "en": "Tashanbaaz Tea: One sip and forget Lucknow"
+  },
+  {
+   "id": "hoarding_06",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "गुप्ता जी सरिया: घर गिरे तो पड़ोसी का",
+   "en": "Gupta Ji Sariya: If a house falls, it is the neighbour's"
+  },
+  {
+   "id": "hoarding_07",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "मजबूत सिंह सीमेंट: दीवार ऐसी कि रिश्तेदार भी न घुस पाएँ",
+   "en": "Mazboot Singh Cement: Walls even relatives cannot enter"
+  },
+  {
+   "id": "hoarding_08",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "हवा-हवाई कूलर: आवाज जहाज की, हवा नाम की",
+   "en": "Hawa-Hawaai Coolers: Sounds like a jet, blows like a rumour"
+  },
+  {
+   "id": "hoarding_09",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "दहाड़ इन्वर्टर: लाइट जाए, इज़्ज़त न जाए",
+   "en": "Dahaad Inverter: The light goes, the honour stays"
+  },
+  {
+   "id": "hoarding_10",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "रॉयल मोहब्बत बैंक्वेट: पंद्रह सौ मेहमान, चालीस पार्किंग",
+   "en": "Royal Mohabbat Banquet: 1500 guests, 40 parking spots"
+  },
+  {
+   "id": "hoarding_11",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "झकास मोबाइल: कैमरा ऐसा कि आधार कार्ड में भी सुंदर",
+   "en": "Jhakaas Mobile: You will look good even on your ID card"
+  },
+  {
+   "id": "hoarding_12",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "बुलबुल डिटर्जेंट: होली के दाग, मेला तक साफ",
+   "en": "Bulbul Detergent: Holi stains gone by the Mela"
+  },
+  {
+   "id": "hoarding_13",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "यहाँ आपका विज्ञापन लग सकता है। पिछले वाले ने पैसे नहीं दिए।",
+   "en": "Your ad here. The last one did not pay."
+  },
+  {
+   "id": "hoarding_14",
+   "type": "hoarding",
+   "place_on": [
+    "panmasala",
+    "road"
+   ],
+   "hi": "रंगीला रेस्टोरेंट: खाना घर जैसा, बिल शादी जैसा",
+   "en": "Rangeela Restaurant: Food like home, bill like a wedding"
+  },
+  {
+   "id": "coaching_01",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "टॉपर हमारा, मेहनत उसकी, फोटो हमारी",
+   "en": "Our topper, his effort, our photo"
+  },
+  {
+   "id": "coaching_02",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "इनर्शिया क्लासेज: जो बैठ गया, वो बैठा रहेगा",
+   "en": "Inertia Classes: He who sits, stays seated"
+  },
+  {
+   "id": "coaching_03",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "धुआँधार सर की फिजिक्स: पहले डर, फिर नंबर",
+   "en": "Dhuaandhaar Sir's Physics: First fear, then marks"
+  },
+  {
+   "id": "coaching_04",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "आचार्य इंस्टीट्यूट: चौथे ड्रॉप पर दस प्रतिशत छूट",
+   "en": "Acharya Institute: 10% off on your fourth drop year"
+  },
+  {
+   "id": "coaching_05",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "केमिस्ट्री वाले भइया: बॉन्ड हमारा, सिलेक्शन तुम्हारा",
+   "en": "Chemistry Waale Bhaiya: Our bond, your selection"
+  },
+  {
+   "id": "coaching_06",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "एक ही छत के नीचे: आईआईटी, नीट, एसएससी और सिलाई",
+   "en": "All under one roof: IIT, NEET, SSC and tailoring"
+  },
+  {
+   "id": "coaching_07",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "डेमो क्लास फ्री, निकलने की फीस अलग",
+   "en": "Demo class free. Exit fee extra."
+  },
+  {
+   "id": "coaching_08",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "रैंक 1 (हमारे टेस्ट में, कुल छात्र 2)",
+   "en": "RANK 1 (in our own test, 2 students)"
+  },
+  {
+   "id": "coaching_09",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "बैच फुल! (अंदर आइए, सीट है)",
+   "en": "BATCH FULL! (come in, there are seats)"
+  },
+  {
+   "id": "coaching_10",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "इंग्लिश स्पोकन इन 30 डेज़: आई एम कॉन्फिडेंट, यू इज़ आल्सो",
+   "en": "Spoken English in 30 days: I am confident, you is also"
+  },
+  {
+   "id": "coaching_11",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "गर्ल्स हॉस्टल: वाई-फाई, आरओ पानी और वार्डन की नज़र 24 घंटे",
+   "en": "Girls' hostel: Wi-Fi, RO water, and a warden who sees all, 24 hrs"
+  },
+  {
+   "id": "coaching_12",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "लाइब्रेरी: एसी, चार्जिंग, और सोने की पूरी आज़ादी",
+   "en": "Library: AC, charging, full freedom to sleep"
+  },
+  {
+   "id": "coaching_13",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "सरकारी नौकरी 100% पक्की* (*मेहनत, किस्मत, और वैकेंसी लागू)",
+   "en": "Govt job 100% sure* (*effort, luck and vacancy apply)"
+  },
+  {
+   "id": "coaching_14",
+   "type": "coaching",
+   "place_on": [
+    "kakadeo"
+   ],
+   "hi": "रिज़ल्ट वाले दिन मिठाई हमारी तरफ से (पास होने पर)",
+   "en": "Sweets on us on result day (if you pass)"
+  },
+  {
+   "id": "baba_01",
+   "type": "baba",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "बाबा गूगल शाह: खोया प्यार, खोया फोन, खोया नेटवर्क, 24 घंटे में",
+   "en": "Baba Google Shah: Lost love, lost phone, lost network, in 24 hrs"
+  },
+  {
+   "id": "baba_02",
+   "type": "baba",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "बाबा बंपर बंगाली: सौतन, सास और सर्विस सेंटर से छुटकारा",
+   "en": "Baba Bumper Bangali: Freedom from rival, in-law and service centre"
+  },
+  {
+   "id": "baba_03",
+   "type": "baba",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "पंडित जी ऑनलाइन: कुंडली, वास्तु और फास्टैग रिचार्ज",
+   "en": "Pandit Ji Online: Horoscope, vaastu and toll-tag recharge"
+  },
+  {
+   "id": "baba_04",
+   "type": "baba",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "बाबा वाई-फाई वाले: टूटा रिश्ता जोड़ें, पासवर्ड साथ लाएँ",
+   "en": "Baba Wi-Fi Waale: Broken bonds rejoined, bring password"
+  },
+  {
+   "id": "baba_05",
+   "type": "baba",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "गुप्त समस्या? खुल के बताओ, पूरा मोहल्ला वैसे भी जानता है",
+   "en": "Secret problem? Say it openly, the mohalla knows anyway"
+  },
+  {
+   "id": "baba_06",
+   "type": "baba",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "हकीम चौकस: घुटना, कमर और पड़ोसी, तीनों का पक्का इलाज",
+   "en": "Hakeem Chaukas: Sure cure for knee, back and neighbour"
+  },
+  {
+   "id": "baba_07",
+   "type": "baba",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "नौकरी, शादी, विदेश: एक ताबीज, तीन काम, बिल अलग-अलग",
+   "en": "Job, marriage, abroad: one charm, three jobs, separate bills"
+  },
+  {
+   "id": "baba_08",
+   "type": "baba",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "काम न हो तो पैसे वापस (बाबा भी वापस नहीं आएँगे)",
+   "en": "No result, money back (Baba will not be back either)"
+  },
+  {
+   "id": "notice_01",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "यहाँ पेशाब करना मना है। सीसीटीवी में रील बन रही है।",
+   "en": "No urinating here. The CCTV is making a reel."
+  },
+  {
+   "id": "notice_02",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "देखो, गधा पेशाब कर रहा है",
+   "en": "Look, a donkey is urinating"
+  },
+  {
+   "id": "notice_03",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "यहाँ थूकने वाला अपने ससुराल में बदनाम होगा",
+   "en": "Whoever spits here will be infamous at his in-laws'"
+  },
+  {
+   "id": "notice_04",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "दीवार नई है, आदत पुरानी है। दोनों में से एक बदलेगी।",
+   "en": "The wall is new, the habit is old. One of them will change."
+  },
+  {
+   "id": "notice_05",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "कृपया यहाँ कूड़ा न डालें। कल वाला अभी हमने उठाया है।",
+   "en": "Do not dump here. We just picked up yesterday's."
+  },
+  {
+   "id": "notice_06",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "गाड़ी खड़ी की तो हवा निकाल दी जाएगी। पंचर की दुकान बगल में है।",
+   "en": "Park here and we deflate it. Puncture shop is next door."
+  },
+  {
+   "id": "notice_07",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "गेट के आगे गाड़ी न लगाएँ। हम भी निकलते हैं कभी-कभी।",
+   "en": "Do not block the gate. We do go out sometimes."
+  },
+  {
+   "id": "notice_08",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "कुत्ते से सावधान। मालिक से ज़्यादा सावधान।",
+   "en": "Beware of dog. Beware more of owner."
+  },
+  {
+   "id": "notice_09",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "बंदरों को खाना न दें। वो ऑर्डर देना सीख गए हैं।",
+   "en": "Do not feed monkeys. They have learnt to order."
+  },
+  {
+   "id": "notice_10",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "दीवार पर पोस्टर लगाना मना है। (इस पोस्टर को छोड़कर)",
+   "en": "Post no bills. (Except this one)"
+  },
+  {
+   "id": "notice_11",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "आगे गड्ढा है। पीछे भी था।",
+   "en": "Pothole ahead. There was one behind too."
+  },
+  {
+   "id": "notice_12",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "धीरे चलें, आगे सांड़ आराम कर रहे हैं",
+   "en": "Go slow, bull resting ahead"
+  },
+  {
+   "id": "notice_13",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "असुविधा के लिए खेद है, सुविधा के लिए समय नहीं है",
+   "en": "Sorry for the inconvenience. No time for convenience."
+  },
+  {
+   "id": "notice_14",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "काम प्रगति पर है। प्रगति छुट्टी पर है।",
+   "en": "Work in progress. Progress is on leave."
+  },
+  {
+   "id": "notice_15",
+   "type": "notice",
+   "place_on": [
+    "wall"
+   ],
+   "hi": "सीढ़ी पर न बैठें, नई बहू आने वाली है",
+   "en": "Do not sit on the steps, new bride arriving"
+  },
+  {
+   "id": "truck_back_01",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "बुरी नज़र वाले, तेरा भी चालान कटे",
+   "en": "O evil eye, may you too be fined"
+  },
+  {
+   "id": "truck_back_02",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "देखो मगर प्यार से, कर्ज़ा है यार पे",
+   "en": "Look with love, there is a loan on this friend"
+  },
+  {
+   "id": "truck_back_03",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "13 मेरा 7, टायर मेरे साथ",
+   "en": "Unlucky 13, lucky 7, my tyres with me"
+  },
+  {
+   "id": "truck_back_04",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "हॉर्न प्लीज़, पर तमीज़ से",
+   "en": "Horn please, but politely"
+  },
+  {
+   "id": "truck_back_05",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "मालिक की गाड़ी, ड्राइवर का पसीना, चलती है सड़क पर बनके हसीना",
+   "en": "Owner's truck, driver's sweat, she walks the road like a beauty"
+  },
+  {
+   "id": "truck_back_06",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "कानपुर से निकले थे, जाम ने वापस बुला लिया",
+   "en": "Had left Kanpur, the jam called us back"
+  },
+  {
+   "id": "truck_back_07",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "सटा तो घटा, हटा तो बचा",
+   "en": "Too close: minus one. Step back: saved"
+  },
+  {
+   "id": "truck_back_08",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "धीरे चलोगे तो बार-बार मिलेंगे, तेज़ चलोगे तो हरिद्वार मिलेंगे",
+   "en": "Drive slow, we meet again. Drive fast, we meet in Haridwar"
+  },
+  {
+   "id": "truck_back_09",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "पापा कहते हैं, डिपर मारो",
+   "en": "Papa says use the dipper"
+  },
+  {
+   "id": "truck_back_10",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "जगह मिलने पर पास दिया जाएगा, जलने पर नहीं",
+   "en": "Will give way when there is space, not when you are jealous"
+  },
+  {
+   "id": "truck_back_11",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "माल जाजमऊ का, दिमाग जाम का",
+   "en": "Load from Jajmau, brain from the jam"
+  },
+  {
+   "id": "truck_back_12",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "लटक मत, पटक देंगे",
+   "en": "Do not hang on, we will drop you"
+  },
+  {
+   "id": "truck_back_13",
+   "type": "truck_back",
+   "place_on": [
+    "truck"
+   ],
+   "hi": "माँ का आशीर्वाद, बैंक का कर्ज़",
+   "en": "Mother's blessing, bank's loan"
+  },
+  {
+   "id": "auto_back_01",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "टेम्पो ट्रेनिंग सेंटर: चलाना नहीं, निकालना सिखाते हैं",
+   "en": "Tempo Training Centre: We teach not driving but squeezing through"
+  },
+  {
+   "id": "auto_back_02",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "प्यार किया तो किराया दो",
+   "en": "If you have loved, pay the fare"
+  },
+  {
+   "id": "auto_back_03",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "तीन पहिए, चार सपने, आठ सवारी",
+   "en": "Three wheels, four dreams, eight passengers"
+  },
+  {
+   "id": "auto_back_04",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "मेट्रो से जलन नहीं, उससे छोटी गली में मिल",
+   "en": "Not jealous of the Metro. Meet me in a narrow lane."
+  },
+  {
+   "id": "auto_back_05",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "हैलट, गुमटी, परेड, और किस्मत",
+   "en": "Hallet, Gumti, Parade, and destiny"
+  },
+  {
+   "id": "auto_back_06",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "चुटकी भर बैटरी की कीमत तुम क्या जानो, यात्री बाबू",
+   "en": "What would you know the worth of a pinch of battery, passenger babu"
+  },
+  {
+   "id": "auto_back_07",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "छुट्टा नहीं है तो यूपीआई, यूपीआई नहीं है तो उतर भाई",
+   "en": "No change? UPI. No UPI? Get down, bhai"
+  },
+  {
+   "id": "auto_back_08",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "सीट के लिए लड़ें नहीं, गोदी उपलब्ध है",
+   "en": "Do not fight for seats, laps available"
+  },
+  {
+   "id": "auto_back_09",
+   "type": "auto_back",
+   "place_on": [
+    "auto",
+    "erickshaw"
+   ],
+   "hi": "ई-रिक्शा है, इज़्ज़त से बैठें, बैटरी से चलती है",
+   "en": "It is an e-rickshaw, sit with respect, it runs on battery"
+  },
+  {
+   "id": "shop_notice_01",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "आज नकद, कल उधार",
+   "en": "Cash today, credit tomorrow"
+  },
+  {
+   "id": "shop_notice_02",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "उधार एक जादू है, हम देंगे और आप गायब हो जाएँगे",
+   "en": "Credit is magic: we give, you vanish"
+  },
+  {
+   "id": "shop_notice_03",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "फिक्स रेट। (आंटी लोग अंदर आकर बात करें)",
+   "en": "Fixed rate. (Aunties may step in to discuss)"
+  },
+  {
+   "id": "shop_notice_04",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "बिका हुआ माल वापस नहीं होगा, बिका हुआ दामाद भी नहीं",
+   "en": "Sold goods not returned. Nor sold sons-in-law."
+  },
+  {
+   "id": "shop_notice_05",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "हमारी कोई और शाखा नहीं है, ये भी मुश्किल से चल रही है",
+   "en": "We have no other branch. This one barely runs."
+  },
+  {
+   "id": "shop_notice_06",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "ओरिजिनल पुरानी दुकान (सामने वाली भी यही लिखती है)",
+   "en": "Original old shop (the one opposite says so too)"
+  },
+  {
+   "id": "shop_notice_07",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "नया शर्मा, पुराना शर्मा से कोई संबंध नहीं",
+   "en": "New Sharma. Not related to Old Sharma."
+  },
+  {
+   "id": "shop_notice_08",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "चाय पर राजनीति मना है, समोसे पर चलेगी",
+   "en": "No politics over tea. Over samosa, allowed."
+  },
+  {
+   "id": "shop_notice_09",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "कृपया कुल्हड़ डिब्बे में फेंकें, निशाना लगाकर",
+   "en": "Throw kulhad in the bin. Aim."
+  },
+  {
+   "id": "shop_notice_10",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "लंच टाइम: 1 से 3। मूड टाइम: बाकी पूरा दिन",
+   "en": "Lunch 1 to 3. Mood: rest of the day"
+  },
+  {
+   "id": "shop_notice_11",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "यहाँ फटे जूते और टूटे दिल सिले जाते हैं (जूते पहले)",
+   "en": "Torn shoes and broken hearts stitched (shoes first)"
+  },
+  {
+   "id": "shop_notice_12",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "पंचर 60, हवा 10, सलाह फ्री, बहस 100",
+   "en": "Puncture 60, air 10, advice free, argument 100"
+  },
+  {
+   "id": "shop_notice_13",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "मोबाइल रिपेयर: डाटा बचाएँगे, राज़ भी",
+   "en": "Mobile repair: We save your data and your secrets"
+  },
+  {
+   "id": "shop_notice_14",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "असली चमड़ा, नकली मुस्कान नहीं",
+   "en": "Real leather, no fake smiles"
+  },
+  {
+   "id": "shop_notice_15",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "सेल! सेल! सेल! (पिछले 11 साल से दुकान बंद हो रही है)",
+   "en": "SALE! SALE! SALE! (closing down for the last 11 years)"
+  },
+  {
+   "id": "shop_notice_16",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "सीसीटीवी लगा है, और मम्मी भी बैठी हैं",
+   "en": "CCTV installed. Mummy is also sitting here."
+  },
+  {
+   "id": "shop_notice_17",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "जेंट्स पार्लर: हीरो कट 60, पापा वाला कट 40",
+   "en": "Gents Parlour: Hero cut 60, Papa cut 40"
+  },
+  {
+   "id": "shop_notice_18",
+   "type": "shop_notice",
+   "place_on": [
+    "shop"
+   ],
+   "hi": "शुद्ध शाकाहारी, गुस्सा नॉन-वेज",
+   "en": "Pure veg. Temper non-veg."
+  },
+  {
+   "id": "election_01",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "लल्लन 'चौकस' भइया, चुनाव चिह्न: कुल्हड़। गरम हैं, नरम हैं।",
+   "en": "Lallan 'Chaukas' Bhaiya. Symbol: Kulhad. Hot, yet soft."
+  },
+  {
+   "id": "election_02",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "कर्मठ, जुझारू, और हमेशा फोटो में: पिंटू जुगाड़ी",
+   "en": "Hardworking, fighting, and always in the photo: Pintu Jugaadi"
+  },
+  {
+   "id": "election_03",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "वार्ड 420 से गप्पू भइया। गड्ढे भरेंगे, वादों से।",
+   "en": "Gappu Bhaiya, Ward 420. Will fill potholes. With promises."
+  },
+  {
+   "id": "election_04",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "आपका बेटा, आपका भाई, आपका मकान मालिक: बब्बन बाबू",
+   "en": "Your son, your brother, your landlord: Babban Babu"
+  },
+  {
+   "id": "election_05",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "सांड़ नहीं, इंसान चुनें। चिह्न: टूटी चप्पल",
+   "en": "Choose a human, not a bull. Symbol: Broken Slipper"
+  },
+  {
+   "id": "election_06",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "नगर वासियों को होली, दिवाली, ईद, क्रिसमस और बिजली आने की हार्दिक बधाई",
+   "en": "Greetings for Holi, Diwali, Eid, Christmas and the return of electricity"
+  },
+  {
+   "id": "election_07",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "भइया का जन्मदिन, पूरे शहर का जाम",
+   "en": "Bhaiya's birthday, whole city's jam"
+  },
+  {
+   "id": "election_08",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "युवा हृदय सम्राट (उम्र 58) मुन्ना 'माइक'",
+   "en": "Emperor of Young Hearts (age 58): Munna 'Mic'"
+  },
+  {
+   "id": "election_09",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "अबकी बार, नाली पार: दीदी सुनहरी देवी, चिह्न: बेलन",
+   "en": "This time, across the drain: Didi Sunahri Devi. Symbol: Rolling Pin"
+  },
+  {
+   "id": "election_10",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "हारे तो क्या हुआ, पोस्टर तो लगा है",
+   "en": "So what if we lost, the poster is still up"
+  },
+  {
+   "id": "election_11",
+   "type": "election",
+   "place_on": [
+    "wall",
+    "pole"
+   ],
+   "hi": "शिलान्यास हो गया, उद्घाटन हो गया, अब बस सड़क बनना बाकी है",
+   "en": "Foundation laid, ribbon cut, only the road is pending"
+  },
+  {
+   "id": "poster_01",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "लगातार तीसरा सप्ताह: 'सांड़ नंबर वन', एक्शन, इमोशन, गोबर",
+   "en": "Third week running: 'Saand Number One'. Action, emotion, dung."
+  },
+  {
+   "id": "poster_02",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "'गुमटी एक्सप्रेस': उसने टिकट नहीं ली, उसने बदला लिया",
+   "en": "'Gumti Express': He took no ticket. He took revenge."
+  },
+  {
+   "id": "poster_03",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "'मेरी सास, मेरा इन्वर्टर': पारिवारिक हॉरर",
+   "en": "'My Mother-in-Law, My Inverter': family horror"
+  },
+  {
+   "id": "poster_04",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "विराट दंगल: पहलवान 'पत्थर' बनाम पहलवान 'पड़ोसी'। इनाम: भैंस",
+   "en": "Grand wrestling: 'Stone' vs 'Neighbour'. Prize: a buffalo"
+  },
+  {
+   "id": "poster_05",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "डीजे कंटाप: बेस इतना कि किडनी नाचे",
+   "en": "DJ Kantaap: Bass so deep your kidneys dance"
+  },
+  {
+   "id": "poster_06",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "गुमशुदा: तोता, नाम मिट्ठू, गाली देता है, मिले तो मत सिखाना",
+   "en": "Lost: parrot, answers to Mitthu, swears. Do not teach him more."
+  },
+  {
+   "id": "poster_07",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "गुमशुदा: एक चप्पल, बायाँ पैर, शादी में से",
+   "en": "Lost: one slipper, left foot, from a wedding"
+  },
+  {
+   "id": "poster_08",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "किराये पर कमरा: केवल शांत लड़के, शोर मकान मालिक करेगा",
+   "en": "Room to let: quiet boys only. Landlord will make the noise."
+  },
+  {
+   "id": "poster_09",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "बैंड बाजा भौकाल: रोने की विदाई, नाचने का बिल",
+   "en": "Band Baaja Bhaukaal: Tears for the farewell, bill for the dance"
+  },
+  {
+   "id": "poster_10",
+   "type": "poster",
+   "place_on": [
+    "wall",
+    "cinema"
+   ],
+   "hi": "ट्यूशन: कक्षा 1 से 12, और उनके पापा को भी समझाएँगे",
+   "en": "Tuition: Class 1 to 12, fathers explained separately"
+  },
+  {
+   "id": "govt_01",
+   "type": "govt",
+   "place_on": [
+    "road"
+   ],
+   "hi": "स्वच्छ कानपुर, सुंदर कानपुर, सुनो भइया कानपुर",
+   "en": "Clean Kanpur, beautiful Kanpur, please listen Kanpur"
+  },
+  {
+   "id": "govt_02",
+   "type": "govt",
+   "place_on": [
+    "road"
+   ],
+   "hi": "हेलमेट पहनें। बाल दोबारा आ जाएँगे, सर नहीं।",
+   "en": "Wear a helmet. Hair grows back, heads do not."
+  },
+  {
+   "id": "govt_03",
+   "type": "govt",
+   "place_on": [
+    "road"
+   ],
+   "hi": "आगे मेट्रो का काम चल रहा है। या चल चुका है। देख कर बताएँ।",
+   "en": "Metro work ahead. Or finished. Please check and tell us."
+  },
+  {
+   "id": "govt_04",
+   "type": "govt",
+   "place_on": [
+    "road"
+   ],
+   "hi": "गंगा माँ है, डस्टबिन नहीं",
+   "en": "Ganga is mother, not a dustbin"
+  },
+  {
+   "id": "govt_05",
+   "type": "govt",
+   "place_on": [
+    "road"
+   ],
+   "hi": "नो पार्किंग (इस बोर्ड के नीचे भी नहीं, शुक्ला जी)",
+   "en": "No Parking (not even under this board, Shukla ji)"
+  },
+  {
+   "id": "govt_06",
+   "type": "govt",
+   "place_on": [
+    "road"
+   ],
+   "hi": "आप सीसीटीवी की निगरानी में हैं। कैमरा बंदर ले गया।",
+   "en": "You are under CCTV surveillance. A monkey took the camera."
+  },
+  {
+   "id": "govt_07",
+   "type": "govt",
+   "place_on": [
+    "road"
+   ],
+   "hi": "झाड़े रहो कलट्टरगंज: कूड़ा भी, भौकाल भी",
+   "en": "Jhaade raho Collectorganj: the litter and the swagger"
+  },
+  {
+   "id": "govt_08",
+   "type": "govt",
+   "place_on": [
+    "road"
+   ],
+   "hi": "कानपुर में आपका स्वागत है। हॉर्न साथ लाए हैं ना?",
+   "en": "Welcome to Kanpur. You did bring your horn?"
+  }
+ ]
+}

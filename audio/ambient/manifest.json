@@ -1,0 +1,189 @@
+{
+ "aarti_loop": {
+  "file": "ambient/aarti_loop.mp3",
+  "loop": true,
+  "duration": 9.6,
+  "loopStart": 0.25,
+  "loopEnd": 9.85,
+  "category": "ambient",
+  "gain": 0.9,
+  "lufs": -18.0
+ },
+ "baraat_band": {
+  "file": "ambient/baraat_band.mp3",
+  "loop": true,
+  "duration": 17.143,
+  "loopStart": 0.25,
+  "loopEnd": 17.392844,
+  "category": "ambient",
+  "gain": 1,
+  "bpm": 112,
+  "lufs": -14.0
+ },
+ "bat_hit": {
+  "file": "ambient/bat_hit.mp3",
+  "loop": false,
+  "duration": 1.128,
+  "category": "ambient",
+  "gain": 0.9,
+  "lufs": -18.8
+ },
+ "cheel": {
+  "file": "ambient/cheel.mp3",
+  "loop": false,
+  "duration": 3.424,
+  "category": "ambient",
+  "gain": 0.7,
+  "lufs": -20.8
+ },
+ "fire_loop": {
+  "file": "ambient/fire_loop.mp3",
+  "loop": true,
+  "duration": 6.0,
+  "loopStart": 0.25,
+  "loopEnd": 6.25,
+  "category": "ambient",
+  "gain": 0.7,
+  "lufs": -24.0
+ },
+ "fw_burst_1": {
+  "file": "ambient/fw_burst_1.mp3",
+  "loop": false,
+  "duration": 3.973,
+  "category": "ambient",
+  "gain": 1,
+  "lufs": -15.5
+ },
+ "fw_burst_2": {
+  "file": "ambient/fw_burst_2.mp3",
+  "loop": false,
+  "duration": 4.31,
+  "category": "ambient",
+  "gain": 1,
+  "lufs": -15.4
+ },
+ "fw_burst_3": {
+  "file": "ambient/fw_burst_3.mp3",
+  "loop": false,
+  "duration": 4.283,
+  "category": "ambient",
+  "gain": 1,
+  "lufs": -15.3
+ },
+ "fw_lift": {
+  "file": "ambient/fw_lift.mp3",
+  "loop": false,
+  "duration": 1.5,
+  "category": "ambient",
+  "gain": 0.6,
+  "lufs": -24.0
+ },
+ "heli_loop": {
+  "file": "ambient/heli_loop.mp3",
+  "loop": true,
+  "duration": 2.4,
+  "loopStart": 0.25,
+  "loopEnd": 2.65,
+  "category": "ambient",
+  "gain": 0.9,
+  "lufs": -17.0
+ },
+ "jet_pass": {
+  "file": "ambient/jet_pass.mp3",
+  "loop": false,
+  "duration": 25.089,
+  "category": "ambient",
+  "gain": 1,
+  "lufs": -19.0
+ },
+ "ladi": {
+  "file": "ambient/ladi.mp3",
+  "loop": false,
+  "duration": 6.302,
+  "category": "ambient",
+  "gain": 0.9,
+  "lufs": -15.5
+ },
+ "murmur": {
+  "file": "ambient/murmur.mp3",
+  "loop": true,
+  "duration": 9.0,
+  "loopStart": 0.25,
+  "loopEnd": 9.25,
+  "category": "ambient",
+  "gain": 0.8,
+  "lufs": -24.0
+ },
+ "parakeets": {
+  "file": "ambient/parakeets.mp3",
+  "loop": false,
+  "duration": 4.02,
+  "category": "ambient",
+  "gain": 0.8,
+  "lufs": -19.9
+ },
+ "phatak_bell": {
+  "file": "ambient/phatak_bell.mp3",
+  "loop": true,
+  "duration": 1.6,
+  "loopStart": 0.25,
+  "loopEnd": 1.85,
+  "category": "ambient",
+  "gain": 0.7,
+  "lufs": -20.0
+ },
+ "shankh": {
+  "file": "ambient/shankh.mp3",
+  "loop": false,
+  "duration": 7.873,
+  "category": "ambient",
+  "gain": 0.9,
+  "lufs": -17.9
+ },
+ "splash": {
+  "file": "ambient/splash.mp3",
+  "loop": false,
+  "duration": 1.214,
+  "category": "ambient",
+  "gain": 0.8,
+  "lufs": -20.1
+ },
+ "stadium": {
+  "file": "ambient/stadium.mp3",
+  "loop": true,
+  "duration": 10.0,
+  "loopStart": 0.25,
+  "loopEnd": 10.25,
+  "category": "ambient",
+  "gain": 0.9,
+  "lufs": -20.0
+ },
+ "train_hum": {
+  "file": "ambient/train_hum.mp3",
+  "loop": true,
+  "duration": 4.0,
+  "loopStart": 0.25,
+  "loopEnd": 4.25,
+  "category": "ambient",
+  "gain": 0.8,
+  "lufs": -21.0
+ },
+ "train_roll": {
+  "file": "ambient/train_roll.mp3",
+  "loop": true,
+  "duration": 5.2,
+  "loopStart": 0.25,
+  "loopEnd": 5.45,
+  "category": "ambient",
+  "gain": 1,
+  "lufs": -16.0
+ },
+ "wings_burst": {
+  "file": "ambient/wings_burst.mp3",
+  "loop": false,
+  "duration": 2.101,
+  "category": "ambient",
+  "gain": 0.9,
+  "lufs": -18.7
+ }
+}

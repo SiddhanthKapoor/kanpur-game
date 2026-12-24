@@ -1,0 +1,3145 @@
+{
+ "version": 1,
+ "fields": "sub = vehicle type (vehicle_hit) or shop type (shopkeeper_call); gender = speaker; spice 0 clean, 1 rude, 2 gaali",
+ "lines": [
+  {
+   "id": "ped_hit_light_01",
+   "trigger": "ped_hit_light",
+   "hi": "अबे, देख के चलो बे!",
+   "ro": "Abe, dekh ke chalo be!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_02",
+   "trigger": "ped_hit_light",
+   "hi": "अरे दादा रे! पैर गया हमारा!",
+   "ro": "Arre dada re! Pair gaya hamaara!",
+   "mood": "hurt",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_03",
+   "trigger": "ped_hit_light",
+   "hi": "अबे ब्रेक नाम की चीज़ नहीं है का?",
+   "ro": "Abe brake naam ki cheez nahin hai ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_04",
+   "trigger": "ped_hit_light",
+   "hi": "कहाँ देख के चला रहे हो?",
+   "ro": "Kahaan dekh ke chala rahe ho?",
+   "mood": "angry",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_05",
+   "trigger": "ped_hit_light",
+   "hi": "धक्का मार दिए, अब चाय भी पिला दो।",
+   "ro": "Dhakka maar diye, ab chai bhi pila do.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_06",
+   "trigger": "ped_hit_light",
+   "hi": "उतरो, एक कंटाप धरेंगे अभी!",
+   "ro": "Utro, ek kantaap dharenge abhi!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_hit_light_07",
+   "trigger": "ped_hit_light",
+   "hi": "अबे ओ साले! दिखाई नहीं देता का?",
+   "ro": "Abe o saale! Dikhaai nahin deta ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_hit_light_08",
+   "trigger": "ped_hit_light",
+   "hi": "हाय राम, नई साड़ी थी हमाई!",
+   "ro": "Haay Ram, nayi saari thi hamaai!",
+   "mood": "hurt",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_09",
+   "trigger": "ped_hit_light",
+   "hi": "शरम नहीं आती? रुको, चप्पल उतारते हैं!",
+   "ro": "Sharam nahin aati? Ruko, chappal utaarte hain!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_10",
+   "trigger": "ped_hit_light",
+   "hi": "लाइसेंस किसने दे दिया तुमको?",
+   "ro": "Licence kisne de diya tumko?",
+   "mood": "sarcastic",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_11",
+   "trigger": "ped_hit_light",
+   "hi": "अबे चूतिया हो का? फुटपाथ है ये!",
+   "ro": "Abe chutiya ho ka? Footpath hai ye!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "ped_hit_light_12",
+   "trigger": "ped_hit_light",
+   "hi": "अरे यार, मसाला गिरा दिए पूरा!",
+   "ro": "Arre yaar, masala gira diye poora!",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_13",
+   "trigger": "ped_hit_light",
+   "hi": "उतरो नीचे! अभी बताते हैं!",
+   "ro": "Utro neeche! Abhi bataate hain!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_hit_light_14",
+   "trigger": "ped_hit_light",
+   "hi": "मार के हँस रहे हो? शरम करो!",
+   "ro": "Maar ke hans rahe ho? Sharam karo!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_15",
+   "trigger": "ped_hit_light",
+   "hi": "हड्डी टूट जाती तो? हैलेट तुम ले जाते?",
+   "ro": "Haddi toot jaati to? Hallet tum le jaate?",
+   "mood": "angry",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_16",
+   "trigger": "ped_hit_light",
+   "hi": "काहे चरस बो रहे हो बे?",
+   "ro": "Kaahe charas bo rahe ho be?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_17",
+   "trigger": "ped_hit_light",
+   "hi": "अबे भोसड़ी के, गाड़ी है कि हल?",
+   "ro": "Abe bhosdi ke, gaadi hai ki hal?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "ped_hit_light_18",
+   "trigger": "ped_hit_light",
+   "hi": "अरे कमर! कमर गई हमाई!",
+   "ro": "Arre kamar! Kamar gayi hamaai!",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_19",
+   "trigger": "ped_hit_light",
+   "hi": "कमीने! घर में यही सिखाए हैं?",
+   "ro": "Kameene! Ghar mein yahi sikhaaye hain?",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "ped_hit_hard_01",
+   "trigger": "ped_hit_hard",
+   "hi": "अरे मार डाला रे! एक सौ आठ बुलाओ कोई!",
+   "ro": "Arre maar daala re! Ek sau aath bulao koi!",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_hard_02",
+   "trigger": "ped_hit_hard",
+   "hi": "अरे अरे अरे! उड़ा दिया रे!",
+   "ro": "Arre arre arre! Uda diya re!",
+   "mood": "shocked",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_hard_03",
+   "trigger": "ped_hit_hard",
+   "hi": "भागना मत साले! नंबर देख लिए हैं!",
+   "ro": "Bhaagna mat saale! Number dekh liye hain!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_hit_hard_04",
+   "trigger": "ped_hit_hard",
+   "hi": "अम्मा रे! सब घूम रहा है!",
+   "ro": "Amma re! Sab ghoom raha hai!",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_hard_05",
+   "trigger": "ped_hit_hard",
+   "hi": "अबे भोसड़ी के, मार ही डालोगे का?",
+   "ro": "Abe bhosdi ke, maar hi daaloge ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "ped_hit_hard_06",
+   "trigger": "ped_hit_hard",
+   "hi": "हाय दइया! कोई उठाओ हमको!",
+   "ro": "Haay daiya! Koi uthao hamko!",
+   "mood": "hurt",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_hard_07",
+   "trigger": "ped_hit_hard",
+   "hi": "पकड़ो इसको! जाने न पाए!",
+   "ro": "Pakdo isko! Jaane na paaye!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_hit_hard_08",
+   "trigger": "ped_hit_hard",
+   "hi": "हड्डी टूट गई लगता है, उठाओ यार।",
+   "ro": "Haddi toot gayi lagta hai, uthao yaar.",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_hard_09",
+   "trigger": "ped_hit_hard",
+   "hi": "अरे बाप रे! पूरा उड़ा दिया बेचारे को!",
+   "ro": "Arre baap re! Poora uda diya bechaare ko!",
+   "mood": "shocked",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_hard_10",
+   "trigger": "ped_hit_hard",
+   "hi": "चूतिये! सड़क है, रनवे नहीं है!",
+   "ro": "Chutiye! Sadak hai, runway nahin hai!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "ped_hit_hard_11",
+   "trigger": "ped_hit_hard",
+   "hi": "पैर नहीं हिल रहा भइया, पैर देखो!",
+   "ro": "Pair nahin hil raha bhaiya, pair dekho!",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_hard_12",
+   "trigger": "ped_hit_hard",
+   "hi": "हौंक दिए जाओगे आज, बता रहे हैं!",
+   "ro": "Haunk diye jaoge aaj, bata rahe hain!",
+   "mood": "angry",
+   "gender": "any",
+   "spice": 1
+  },
+  {
+   "id": "ped_hit_hard_13",
+   "trigger": "ped_hit_hard",
+   "hi": "अरे मोबाइल कहाँ गया? किस्त बाक़ी है उसकी!",
+   "ro": "Arre mobile kahaan gaya? Kist baaki hai uski!",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_hard_14",
+   "trigger": "ped_hit_hard",
+   "hi": "हमको छोड़ो, सब्जी समेटो, टमाटर महंगे हैं!",
+   "ro": "Hamko chhodo, sabzi sameto, tamatar mehnge hain!",
+   "mood": "hurt",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_01",
+   "trigger": "ped_near_miss",
+   "hi": "अबे ओ! मरवाओगे का?",
+   "ro": "Abe o! Marwaoge ka?",
+   "mood": "shocked",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_02",
+   "trigger": "ped_near_miss",
+   "hi": "धीरे भइया, धीरे! कहाँ की जल्दी है?",
+   "ro": "Dheere bhaiya, dheere! Kahaan ki jaldi hai?",
+   "mood": "angry",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_03",
+   "trigger": "ped_near_miss",
+   "hi": "बाल-बाल बचे गुरु।",
+   "ro": "Baal-baal bache guru.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_04",
+   "trigger": "ped_near_miss",
+   "hi": "हाय राम! जान निकाल दी!",
+   "ro": "Haay Ram! Jaan nikaal di!",
+   "mood": "shocked",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_05",
+   "trigger": "ped_near_miss",
+   "hi": "अबे गधे, पार कर रहे हैं! दिखा नहीं?",
+   "ro": "Abe gadhe, paar kar rahe hain! Dikha nahin?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_near_miss_06",
+   "trigger": "ped_near_miss",
+   "hi": "आराम से हीरो, आराम से।",
+   "ro": "Aaraam se hero, aaraam se.",
+   "mood": "sarcastic",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_07",
+   "trigger": "ped_near_miss",
+   "hi": "साले, नई गाड़ी है तो उड़ोगे का?",
+   "ro": "Saale, nayi gaadi hai to udoge ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_near_miss_08",
+   "trigger": "ped_near_miss",
+   "hi": "जय बजरंग बली! आज तो गए थे!",
+   "ro": "Jai Bajrang Bali! Aaj to gaye the!",
+   "mood": "shocked",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_09",
+   "trigger": "ped_near_miss",
+   "hi": "कायदे में रहोगे तो फायदे में रहोगे।",
+   "ro": "Kaayde mein rahoge to faayde mein rahoge.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_10",
+   "trigger": "ped_near_miss",
+   "hi": "अबे गाँड़ फट गई यार!",
+   "ro": "Abe gaand phat gayi yaar!",
+   "mood": "scared",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "ped_near_miss_11",
+   "trigger": "ped_near_miss",
+   "hi": "इत्ता पास से कौन निकलता है भाई?",
+   "ro": "Itta paas se kaun nikalta hai bhai?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_12",
+   "trigger": "ped_near_miss",
+   "hi": "ठीक से चलाओ! बुलाएँ किसी को?",
+   "ro": "Theek se chalao! Bulaayein kisi ko?",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_13",
+   "trigger": "ped_near_miss",
+   "hi": "गुरु, मरने का मूड है तो अकेले मरो।",
+   "ro": "Guru, marne ka mood hai to akele maro.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_14",
+   "trigger": "ped_near_miss",
+   "hi": "भक! दिल हाथ में आ गया!",
+   "ro": "Bhak! Dil haath mein aa gaya!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_near_miss_15",
+   "trigger": "ped_near_miss",
+   "hi": "दोबारा निकले इधर से तो हवा निकाल देंगे।",
+   "ro": "Dobaara nikle idhar se to hawa nikaal denge.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_near_miss_16",
+   "trigger": "ped_near_miss",
+   "hi": "बच गए! बच गए यार!",
+   "ro": "Bach gaye! Bach gaye yaar!",
+   "mood": "shocked",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_auto_01",
+   "trigger": "vehicle_hit",
+   "sub": "auto",
+   "hi": "अरे भइया! कल ही पेंट करवाए थे!",
+   "ro": "Arre bhaiya! Kal hi paint karwaaye the!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_auto_02",
+   "trigger": "vehicle_hit",
+   "sub": "auto",
+   "hi": "सवारी बैठी है अंदर, दिखता नहीं?",
+   "ro": "Sawaari baithi hai andar, dikhta nahin?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_auto_03",
+   "trigger": "vehicle_hit",
+   "sub": "auto",
+   "hi": "पाँच सौ निकालो साले, तब हिलने देंगे।",
+   "ro": "Paanch sau nikaalo saale, tab hilne denge.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "vehicle_hit_auto_04",
+   "trigger": "vehicle_hit",
+   "sub": "auto",
+   "hi": "अबे चूतिये, इत्ता बड़ा ऑटो नहीं दिखा?",
+   "ro": "Abe chutiye, itta bada auto nahin dikha?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "vehicle_hit_auto_05",
+   "trigger": "vehicle_hit",
+   "sub": "auto",
+   "hi": "गई आज की दिहाड़ी। पूरी गई।",
+   "ro": "Gayi aaj ki dihaadi. Poori gayi.",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_car_01",
+   "trigger": "vehicle_hit",
+   "sub": "car",
+   "hi": "बंपर कित्ते का आता है, पता है?",
+   "ro": "Bumper kitte ka aata hai, pata hai?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_car_02",
+   "trigger": "vehicle_hit",
+   "sub": "car",
+   "hi": "जानते हो हम कौन हैं? फ़ोन लगाएँ साले?",
+   "ro": "Jaante ho hum kaun hain? Phone lagaayein saale?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "vehicle_hit_car_03",
+   "trigger": "vehicle_hit",
+   "sub": "car",
+   "hi": "पापा की गाड़ी है यार! अब घर तुम चलोगे!",
+   "ro": "Papa ki gaadi hai yaar! Ab ghar tum chaloge!",
+   "mood": "shocked",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_car_04",
+   "trigger": "vehicle_hit",
+   "sub": "car",
+   "hi": "किस्त हम भरें, डेंट तुम मारो। बढ़िया है।",
+   "ro": "Kist hum bharein, dent tum maaro. Badhiya hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_car_05",
+   "trigger": "vehicle_hit",
+   "sub": "car",
+   "hi": "भोसड़ी के, शोरूम से अभी निकली है!",
+   "ro": "Bhosdi ke, showroom se abhi nikli hai!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "vehicle_hit_bike_01",
+   "trigger": "vehicle_hit",
+   "sub": "bike",
+   "hi": "अबे घुटना छिल गया यार!",
+   "ro": "Abe ghutna chhil gaya yaar!",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_bike_02",
+   "trigger": "vehicle_hit",
+   "sub": "bike",
+   "hi": "बाइक उठाओ पहले साले! फिर बात करते हैं।",
+   "ro": "Bike uthao pehle saale! Phir baat karte hain.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "vehicle_hit_bike_03",
+   "trigger": "vehicle_hit",
+   "sub": "bike",
+   "hi": "इत्ती जगह थी साइड में, हमाए ऊपर काहे आए?",
+   "ro": "Itti jagah thi side mein, hamaaye oopar kaahe aaye?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_bike_04",
+   "trigger": "vehicle_hit",
+   "sub": "bike",
+   "hi": "शीशा तोड़ दिए! अभी नया लगा था!",
+   "ro": "Sheesha tod diye! Abhi naya laga tha!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_bike_05",
+   "trigger": "vehicle_hit",
+   "sub": "bike",
+   "hi": "साले हरामी, रुक! भागता कहाँ है!",
+   "ro": "Saale haraami, ruk! Bhaagta kahaan hai!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "vehicle_hit_truck_01",
+   "trigger": "vehicle_hit",
+   "sub": "truck",
+   "hi": "ट्रक से भिड़ रहे हो? घर में सब ठीक है ना?",
+   "ro": "Truck se bhid rahe ho? Ghar mein sab theek hai na?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_truck_02",
+   "trigger": "vehicle_hit",
+   "sub": "truck",
+   "hi": "हमको तो पता भी नहीं चला। ज़िंदा हो?",
+   "ro": "Hamko to pata bhi nahin chala. Zinda ho?",
+   "mood": "calm",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_truck_03",
+   "trigger": "vehicle_hit",
+   "sub": "truck",
+   "hi": "अबे मच्छर, अगली बार पहिए के नीचे मिलोगे।",
+   "ro": "Abe machchhar, agli baar pahiye ke neeche miloge.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "vehicle_hit_truck_04",
+   "trigger": "vehicle_hit",
+   "sub": "truck",
+   "hi": "पीछे 'दूरी बनाओ' लिखा था, पढ़े नहीं?",
+   "ro": "Peechhe 'doori banao' likha tha, padhe nahin?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_truck_05",
+   "trigger": "vehicle_hit",
+   "sub": "truck",
+   "hi": "इत्ता बड़ा ट्रक नहीं दिखा? आँखें गाँड़ में हैं का?",
+   "ro": "Itta bada truck nahin dikha? Aankhein gaand mein hain ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "vehicle_hit_rickshaw_01",
+   "trigger": "vehicle_hit",
+   "sub": "rickshaw",
+   "hi": "गरीब आदमी का रिक्शा है बाबूजी, देख के चलो।",
+   "ro": "Gareeb aadmi ka rickshaw hai babuji, dekh ke chalo.",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_rickshaw_02",
+   "trigger": "vehicle_hit",
+   "sub": "rickshaw",
+   "hi": "बैटरी हिल गई पूरी! अब चलेगी नहीं!",
+   "ro": "Battery hil gayi poori! Ab chalegi nahin!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_rickshaw_03",
+   "trigger": "vehicle_hit",
+   "sub": "rickshaw",
+   "hi": "ई-रिक्शा है भइया, खिलौना नहीं है।",
+   "ro": "E-rickshaw hai bhaiya, khilauna nahin hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "vehicle_hit_rickshaw_04",
+   "trigger": "vehicle_hit",
+   "sub": "rickshaw",
+   "hi": "अबे साले, सवारी गिर जाती अभी!",
+   "ro": "Abe saale, sawaari gir jaati abhi!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "vehicle_hit_rickshaw_05",
+   "trigger": "vehicle_hit",
+   "sub": "rickshaw",
+   "hi": "चेन उतार दी। चढ़ाओ अब।",
+   "ro": "Chain utaar di. Chadhao ab.",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_01",
+   "trigger": "driver_road_rage",
+   "hi": "अबे इंडिकेटर दे दो, पैसा नहीं लगता!",
+   "ro": "Abe indicator de do, paisa nahin lagta!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_02",
+   "trigger": "driver_road_rage",
+   "hi": "हटो बे, सड़क पे अंडा दे रहे हो का?",
+   "ro": "Hato be, sadak pe anda de rahe ho ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "driver_road_rage_03",
+   "trigger": "driver_road_rage",
+   "hi": "आओ, हमाई गोदी में ही लगा दो गाड़ी।",
+   "ro": "Aao, hamaai godi mein hi laga do gaadi.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_04",
+   "trigger": "driver_road_rage",
+   "hi": "साइड हो जाओ साले, नहीं तो उतर रहे हैं।",
+   "ro": "Side ho jao saale, nahin to utar rahe hain.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "driver_road_rage_05",
+   "trigger": "driver_road_rage",
+   "hi": "अबे भोसड़ी के, साइड दे!",
+   "ro": "Abe bhosdi ke, side de!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "driver_road_rage_06",
+   "trigger": "driver_road_rage",
+   "hi": "चलाना किसने सिखाया यार?",
+   "ro": "Chalaana kisne sikhaaya yaar?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_07",
+   "trigger": "driver_road_rage",
+   "hi": "सबको जल्दी है भइया, लाइन में रहो!",
+   "ro": "Sabko jaldi hai bhaiya, line mein raho!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_08",
+   "trigger": "driver_road_rage",
+   "hi": "चूतिया समझे हो का? पीछे हटो!",
+   "ro": "Chutiya samjhe ho ka? Peechhe hato!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "driver_road_rage_09",
+   "trigger": "driver_road_rage",
+   "hi": "इत्ती जगह में ट्रक निकल जाए! निकालो ना!",
+   "ro": "Itti jagah mein truck nikal jaaye! Nikaalo na!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_10",
+   "trigger": "driver_road_rage",
+   "hi": "बाप की सड़क है का? हटाओ गाड़ी!",
+   "ro": "Baap ki sadak hai ka? Hatao gaadi!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "driver_road_rage_11",
+   "trigger": "driver_road_rage",
+   "hi": "ज़्यादा भौकाल न दिखाओ, उतर आएँगे।",
+   "ro": "Zyada bhaukaal na dikhao, utar aayenge.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "driver_road_rage_12",
+   "trigger": "driver_road_rage",
+   "hi": "भइया एक लेन पकड़ लो! इधर-उधर, इधर-उधर!",
+   "ro": "Bhaiya ek lane pakad lo! Idhar-udhar, idhar-udhar!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_13",
+   "trigger": "driver_road_rage",
+   "hi": "तुमसे अच्छा तो हम चला लेते हैं।",
+   "ro": "Tumse achchha to hum chala lete hain.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_14",
+   "trigger": "driver_road_rage",
+   "hi": "उल्लू के पट्ठे, लाइट नीचे करो!",
+   "ro": "Ullu ke patthe, light neeche karo!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "driver_road_rage_15",
+   "trigger": "driver_road_rage",
+   "hi": "साले चूतियों ने चौराहा जाम कर रखा है!",
+   "ro": "Saale chutiyon ne chauraaha jaam kar rakha hai!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "driver_road_rage_16",
+   "trigger": "driver_road_rage",
+   "hi": "निकल लो, आगे घंटाघर में ही मिलेंगे।",
+   "ro": "Nikal lo, aage Ghantaghar mein hi milenge.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_17",
+   "trigger": "driver_road_rage",
+   "hi": "अबे ऑटो! बीच सड़क में सवारी बिठाओगे?",
+   "ro": "Abe auto! Beech sadak mein sawaari bithaoge?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_18",
+   "trigger": "driver_road_rage",
+   "hi": "दिमाग़ की दही न करो, बढ़ो आगे।",
+   "ro": "Dimaag ki dahi na karo, badho aage.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "driver_road_rage_19",
+   "trigger": "driver_road_rage",
+   "hi": "हरी बत्ती है भइया! सो गए का?",
+   "ro": "Hari batti hai bhaiya! So gaye ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "driver_road_rage_20",
+   "trigger": "driver_road_rage",
+   "hi": "गाँड़ में दम है तो रुको!",
+   "ro": "Gaand mein dam hai to ruko!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "horn_reply_01",
+   "trigger": "horn_reply",
+   "hi": "बजा लो, बजा लो। जाम ऐसे ही खुलेगा।",
+   "ro": "Baja lo, baja lo. Jaam aise hi khulega.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "horn_reply_02",
+   "trigger": "horn_reply",
+   "hi": "कान में घुसेड़ दो हॉर्न अब!",
+   "ro": "Kaan mein ghused do horn ab!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "horn_reply_03",
+   "trigger": "horn_reply",
+   "hi": "उड़ के जाएँ का? आगे सांड़ बैठा है।",
+   "ro": "Ud ke jaayein ka? Aage saand baitha hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "horn_reply_04",
+   "trigger": "horn_reply",
+   "hi": "सुन लिए भइया, सुन लिए। बहरे नहीं हैं।",
+   "ro": "Sun liye bhaiya, sun liye. Behre nahin hain.",
+   "mood": "calm",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "horn_reply_05",
+   "trigger": "horn_reply",
+   "hi": "और बजाओ! उतर के आएँ का?",
+   "ro": "Aur bajao! Utar ke aayein ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "horn_reply_06",
+   "trigger": "horn_reply",
+   "hi": "शादी का बैंड है का? बजाए जा रहे हो!",
+   "ro": "Shaadi ka band hai ka? Bajaaye ja rahe ho!",
+   "mood": "sarcastic",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "horn_reply_07",
+   "trigger": "horn_reply",
+   "hi": "अबे चूतिए, लाल बत्ती है, दिखती नहीं?",
+   "ro": "Abe chutiye, laal batti hai, dikhti nahin?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "horn_reply_08",
+   "trigger": "horn_reply",
+   "hi": "हाथ चिपक गया है का हॉर्न पे?",
+   "ro": "Haath chipak gaya hai ka horn pe?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "horn_reply_09",
+   "trigger": "horn_reply",
+   "hi": "बच्चा उठ जाएगा भइया, बस करो!",
+   "ro": "Bachcha uth jaayega bhaiya, bas karo!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "horn_reply_10",
+   "trigger": "horn_reply",
+   "hi": "हाँ हाँ, निकल जाओ महाराज।",
+   "ro": "Haan haan, nikal jao maharaaj.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "horn_reply_11",
+   "trigger": "horn_reply",
+   "hi": "अबे ओ भोंपू, चुप!",
+   "ro": "Abe o bhonpu, chup!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "horn_reply_12",
+   "trigger": "horn_reply",
+   "hi": "जल्दी है तो कल निकलना था गुरु।",
+   "ro": "Jaldi hai to kal nikalna tha guru.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_01",
+   "trigger": "ped_idle_chatter",
+   "hi": "और गुरु, का हाल? सब चौकस?",
+   "ro": "Aur guru, ka haal? Sab chaukas?",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_02",
+   "trigger": "ped_idle_chatter",
+   "hi": "बकैती कम करो, उधार के दो सौ निकालो।",
+   "ro": "Bakaiti kam karo, udhaar ke do sau nikaalo.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_03",
+   "trigger": "ped_idle_chatter",
+   "hi": "झाड़े रहो कलट्टरगंज!",
+   "ro": "Jhaade raho Collectorganj!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_04",
+   "trigger": "ped_idle_chatter",
+   "hi": "लाल इमली का कंबल अब कहाँ मिलता है ओरिजनल।",
+   "ro": "Lal Imli ka kambal ab kahaan milta hai original.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_05",
+   "trigger": "ped_idle_chatter",
+   "hi": "चिकाई न लो यार, सुबह से चाय नहीं पी है।",
+   "ro": "Chikaai na lo yaar, subah se chai nahin pi hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_06",
+   "trigger": "ped_idle_chatter",
+   "hi": "शर्मा जी का लड़का काकादेव में है, पाँच साल से।",
+   "ro": "Sharma ji ka ladka Kakadeo mein hai, paanch saal se.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_07",
+   "trigger": "ped_idle_chatter",
+   "hi": "परेड में सेल लगी है, जैकेट ढाई सौ में!",
+   "ro": "Parade mein sale lagi hai, jacket dhaai sau mein!",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_08",
+   "trigger": "ped_idle_chatter",
+   "hi": "मेट्रो से आ गए, पता ही नहीं चला।",
+   "ro": "Metro se aa gaye, pata hi nahin chala.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_09",
+   "trigger": "ped_idle_chatter",
+   "hi": "नवीन मार्केट चलोगी? बस देखने।",
+   "ro": "Naveen Market chalogi? Bas dekhne.",
+   "mood": "neutral",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_10",
+   "trigger": "ped_idle_chatter",
+   "hi": "पूरब का मैनचेस्टर था ये शहर, मज़ाक है का?",
+   "ro": "Poorab ka Manchester tha ye shehar, mazaak hai ka?",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_11",
+   "trigger": "ped_idle_chatter",
+   "hi": "बड़ा बकैत है वो साला, उसकी न सुनो।",
+   "ro": "Bada bakait hai wo saala, uski na suno.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_idle_chatter_12",
+   "trigger": "ped_idle_chatter",
+   "hi": "समोसा खाए हो पप्पू वाला? चलो, पैसे तुम देना।",
+   "ro": "Samosa khaaye ho Pappu waala? Chalo, paise tum dena.",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_13",
+   "trigger": "ped_idle_chatter",
+   "hi": "जान-पहचान सबसे है, काम किसी से नहीं।",
+   "ro": "Jaan-pehchaan sabse hai, kaam kisi se nahin.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_14",
+   "trigger": "ped_idle_chatter",
+   "hi": "होली तो गंगा मेला तक चलेगी, छुट्टी लिख दो।",
+   "ro": "Holi to Ganga Mela tak chalegi, chhutti likh do.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_15",
+   "trigger": "ped_idle_chatter",
+   "hi": "पउवा आदमी है वो, काम करवा देगा।",
+   "ro": "Pauwa aadmi hai wo, kaam karwa dega.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_16",
+   "trigger": "ped_idle_chatter",
+   "hi": "बोले थे पाँच मिनट, आधा घंटा हो गया।",
+   "ro": "Bole the paanch minute, aadha ghanta ho gaya.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_17",
+   "trigger": "ped_idle_chatter",
+   "hi": "जाजमऊ में माल फँसा है, पार्टी फोन नहीं उठा रही।",
+   "ro": "Jajmau mein maal phansa hai, party phone nahin utha rahi.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_18",
+   "trigger": "ped_idle_chatter",
+   "hi": "भौकाल इत्ता, और पेट्रोल पचास का।",
+   "ro": "Bhaukaal itta, aur petrol pachaas ka.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_19",
+   "trigger": "ped_idle_chatter",
+   "hi": "ग्रीन पार्क में मैच है, स्टूडेंट गैलरी में मिलो।",
+   "ro": "Green Park mein match hai, student gallery mein milo.",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_20",
+   "trigger": "ped_idle_chatter",
+   "hi": "बउड़म हो का? थूक के बोलो, समझ नहीं आ रहा।",
+   "ro": "Baudam ho ka? Thook ke bolo, samajh nahin aa raha.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_idle_chatter_21",
+   "trigger": "ped_idle_chatter",
+   "hi": "जाम में हैं, बस पहुँच ही रहे हैं।",
+   "ro": "Jaam mein hain, bas pahunch hi rahe hain.",
+   "mood": "neutral",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_22",
+   "trigger": "ped_idle_chatter",
+   "hi": "अबे चिरांद, दिमाग़ न खाओ सुबह से।",
+   "ro": "Abe chiraand, dimaag na khao subah se.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_idle_chatter_23",
+   "trigger": "ped_idle_chatter",
+   "hi": "सुनो, गोलगप्पे वाले भइया आ गए, जल्दी चलो!",
+   "ro": "Suno, golgappe waale bhaiya aa gaye, jaldi chalo!",
+   "mood": "excited",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_idle_chatter_24",
+   "trigger": "ped_idle_chatter",
+   "hi": "ख़लीफ़ा बन रहा था, एक कंटाप में ठीक हो गया।",
+   "ro": "Khalifa ban raha tha, ek kantaap mein theek ho gaya.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_idle_chatter_25",
+   "trigger": "ped_idle_chatter",
+   "hi": "चूतिया काट दिया साले ने, पाँच हज़ार का।",
+   "ro": "Chutiya kaat diya saale ne, paanch hazaar ka.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "ped_greet_01",
+   "trigger": "ped_greet",
+   "hi": "और भइया, का हो? दिखते नहीं आजकल!",
+   "ro": "Aur bhaiya, ka ho? Dikhte nahin aajkal!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_02",
+   "trigger": "ped_greet",
+   "hi": "अरे गुरु! आओ, चाय पी के जाओ।",
+   "ro": "Arre guru! Aao, chai pi ke jao.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_03",
+   "trigger": "ped_greet",
+   "hi": "राम राम भइया! सब बढ़िया?",
+   "ro": "Ram Ram bhaiya! Sab badhiya?",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_04",
+   "trigger": "ped_greet",
+   "hi": "नमस्ते! घर में सब ठीक?",
+   "ro": "Namaste! Ghar mein sab theek?",
+   "mood": "neutral",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_05",
+   "trigger": "ped_greet",
+   "hi": "आदाब भाईजान! इधर कैसे?",
+   "ro": "Aadaab bhaijaan! Idhar kaise?",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_06",
+   "trigger": "ped_greet",
+   "hi": "अरे हीरो! कहाँ चले?",
+   "ro": "Arre hero! Kahaan chale?",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_07",
+   "trigger": "ped_greet",
+   "hi": "पहचाने नहीं? अरे हम, सौ रुपये वाले।",
+   "ro": "Pehchaane nahin? Arre hum, sau rupaye waale.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_08",
+   "trigger": "ped_greet",
+   "hi": "भइया, मम्मी को नमस्ते बोल देना।",
+   "ro": "Bhaiya, mummy ko namaste bol dena.",
+   "mood": "cheerful",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_09",
+   "trigger": "ped_greet",
+   "hi": "जियो राजा! एकदम चौकस!",
+   "ro": "Jiyo raja! Ekdam chaukas!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_10",
+   "trigger": "ped_greet",
+   "hi": "अबे साले, जिंदा हो? गले लगो!",
+   "ro": "Abe saale, zinda ho? Gale lago!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "shopkeeper_call_sweets_01",
+   "trigger": "shopkeeper_call",
+   "sub": "sweets",
+   "hi": "आओ आओ, जलेबी गरम है! अभी निकली है!",
+   "ro": "Aao aao, jalebi garam hai! Abhi nikli hai!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_sweets_02",
+   "trigger": "shopkeeper_call",
+   "sub": "sweets",
+   "hi": "चख लो भइया, चखने का पैसा नहीं।",
+   "ro": "Chakh lo bhaiya, chakhne ka paisa nahin.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_sweets_03",
+   "trigger": "shopkeeper_call",
+   "sub": "sweets",
+   "hi": "देसी घी की है, सूँघ के देख लो।",
+   "ro": "Desi ghee ki hai, soongh ke dekh lo.",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_chaat_01",
+   "trigger": "shopkeeper_call",
+   "sub": "chaat",
+   "hi": "बताशे ले लो, बताशे! तीखा, मीठा, सब है!",
+   "ro": "Bataashe le lo, bataashe! Teekha, meetha, sab hai!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_chaat_02",
+   "trigger": "shopkeeper_call",
+   "sub": "chaat",
+   "hi": "तीखा कि मीठा? बोलो जल्दी।",
+   "ro": "Teekha ki meetha? Bolo jaldi.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_samosa_01",
+   "trigger": "shopkeeper_call",
+   "sub": "samosa",
+   "hi": "गरमा गरम समोसा! आओ, गरम समोसा!",
+   "ro": "Garma garam samosa! Aao, garam samosa!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_clothes_01",
+   "trigger": "shopkeeper_call",
+   "sub": "clothes",
+   "hi": "आओ दीदी, देख लो, लेना ज़रूरी नहीं।",
+   "ro": "Aao didi, dekh lo, lena zaroori nahin.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_clothes_02",
+   "trigger": "shopkeeper_call",
+   "sub": "clothes",
+   "hi": "दो सौ, दो सौ, दो सौ! कोई भी उठा लो!",
+   "ro": "Do sau, do sau, do sau! Koi bhi utha lo!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_clothes_03",
+   "trigger": "shopkeeper_call",
+   "sub": "clothes",
+   "hi": "फ़िक्स रेट है भइया। अच्छा, आप कित्ता दोगे?",
+   "ro": "Fix rate hai bhaiya. Achchha, aap kitta doge?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_saree_01",
+   "trigger": "shopkeeper_call",
+   "sub": "saree",
+   "hi": "बनारसी दिखाएँ? बैठो तो, सब खोल देते हैं!",
+   "ro": "Banarasi dikhaayein? Baitho to, sab khol dete hain!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_leather_01",
+   "trigger": "shopkeeper_call",
+   "sub": "leather",
+   "hi": "असली चमड़ा है, लाइटर लगा के दिखाएँ?",
+   "ro": "Asli chamda hai, lighter laga ke dikhaayein?",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_leather_02",
+   "trigger": "shopkeeper_call",
+   "sub": "leather",
+   "hi": "बेल्ट ले लो भइया, कानपुर की निशानी है।",
+   "ro": "Belt le lo bhaiya, Kanpur ki nishaani hai.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_paan_01",
+   "trigger": "shopkeeper_call",
+   "sub": "paan",
+   "hi": "मीठा कि सादा? बोलो गुरु।",
+   "ro": "Meetha ki saada? Bolo guru.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_paan_02",
+   "trigger": "shopkeeper_call",
+   "sub": "paan",
+   "hi": "थूकना हो तो उधर, दीवार पे नहीं।",
+   "ro": "Thookna ho to udhar, deewar pe nahin.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_mobile_01",
+   "trigger": "shopkeeper_call",
+   "sub": "mobile",
+   "hi": "कवर, चार्जर, टेंपर! बोलो, कौन सा फ़ोन है?",
+   "ro": "Cover, charger, temper! Bolo, kaun sa phone hai?",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_medical_01",
+   "trigger": "shopkeeper_call",
+   "sub": "medical",
+   "hi": "पर्चा है? चलो बताओ, का तकलीफ है।",
+   "ro": "Parcha hai? Chalo batao, ka takleef hai.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_garage_01",
+   "trigger": "shopkeeper_call",
+   "sub": "garage",
+   "hi": "छोड़ जाओ गाड़ी, शाम को देखते हैं।",
+   "ro": "Chhod jao gaadi, shaam ko dekhte hain.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_garage_02",
+   "trigger": "shopkeeper_call",
+   "sub": "garage",
+   "hi": "हवा दस की, पंचर साठ का।",
+   "ro": "Hawa das ki, puncture saath ka.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_jewellery_01",
+   "trigger": "shopkeeper_call",
+   "sub": "jewellery",
+   "hi": "आओ बहनजी, नया डिज़ाइन आया है!",
+   "ro": "Aao behenji, naya design aaya hai!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_sabzi_01",
+   "trigger": "shopkeeper_call",
+   "sub": "sabzi",
+   "hi": "ताज़ा पालक! धनिया साथ में फ़्री!",
+   "ro": "Taaza paalak! Dhaniya saath mein free!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_sabzi_02",
+   "trigger": "shopkeeper_call",
+   "sub": "sabzi",
+   "hi": "दबा-दबा के न देखो भइया, टमाटर है।",
+   "ro": "Daba-daba ke na dekho bhaiya, tamatar hai.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_books_01",
+   "trigger": "shopkeeper_call",
+   "sub": "books",
+   "hi": "पुरानी किताब आधे दाम, नोट्स भी हैं।",
+   "ro": "Puraani kitaab aadhe daam, notes bhi hain.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_any_01",
+   "trigger": "shopkeeper_call",
+   "sub": "any",
+   "hi": "लेना कुछ नहीं, साले एसी खाने आ जाते हैं।",
+   "ro": "Lena kuchh nahin, saale AC khaane aa jaate hain.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "shopkeeper_call_any_02",
+   "trigger": "shopkeeper_call",
+   "sub": "any",
+   "hi": "आज नक़द, कल उधार।",
+   "ro": "Aaj nakad, kal udhaar.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "shopkeeper_call_any_03",
+   "trigger": "shopkeeper_call",
+   "sub": "any",
+   "hi": "अबे गाड़ी हटाओ दुकान के आगे से!",
+   "ro": "Abe gaadi hatao dukaan ke aage se!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "chaiwala_01",
+   "trigger": "chaiwala",
+   "hi": "चाय, चाय! कुल्हड़ वाली, अदरक मार के!",
+   "ro": "Chai, chai! Kulhad waali, adrak maar ke!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_02",
+   "trigger": "chaiwala",
+   "hi": "बैठो गुरु, अभी चढ़ी है।",
+   "ro": "Baitho guru, abhi chadhi hai.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_03",
+   "trigger": "chaiwala",
+   "hi": "बन मक्खन लगाएँ साथ में?",
+   "ro": "Bun makkhan lagaayein saath mein?",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_04",
+   "trigger": "chaiwala",
+   "hi": "खाता देख लेना अपना, कॉपी भर गई है।",
+   "ro": "Khaata dekh lena apna, copy bhar gayi hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_05",
+   "trigger": "chaiwala",
+   "hi": "चीनी कम कि नॉर्मल?",
+   "ro": "Cheeni kam ki normal?",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_06",
+   "trigger": "chaiwala",
+   "hi": "ठंड है, अदरक ज़्यादा डाल दी है।",
+   "ro": "Thand hai, adrak zyada daal di hai.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_07",
+   "trigger": "chaiwala",
+   "hi": "एक चाय पे तीन घंटा? उठोगे का?",
+   "ro": "Ek chai pe teen ghanta? Uthoge ka?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_08",
+   "trigger": "chaiwala",
+   "hi": "लो भइया, मलाई मार के!",
+   "ro": "Lo bhaiya, malaai maar ke!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_09",
+   "trigger": "chaiwala",
+   "hi": "राजनीति बाहर करो सालों, धंधा है यहाँ।",
+   "ro": "Raajneeti baahar karo saalon, dhandha hai yahaan.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "chaiwala_10",
+   "trigger": "chaiwala",
+   "hi": "स्कैन कर लो, नेटवर्क आ जाए तो।",
+   "ro": "Scan kar lo, network aa jaaye to.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_01",
+   "trigger": "police_stop",
+   "hi": "रोको! साइड लगाओ! कागज निकालो!",
+   "ro": "Roko! Side lagao! Kaagaz nikaalo!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_02",
+   "trigger": "police_stop",
+   "hi": "हेलमेट कहाँ है? घर पे?",
+   "ro": "Helmet kahaan hai? Ghar pe?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_03",
+   "trigger": "police_stop",
+   "hi": "लाइसेंस, आरसी, प्रदूषण, बीमा। निकालो सब।",
+   "ro": "Licence, RC, pradushan, beema. Nikaalo sab.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_04",
+   "trigger": "police_stop",
+   "hi": "चाचा विधायक हैं? अच्छा, बुलाओ चाचा को।",
+   "ro": "Chacha vidhaayak hain? Achchha, bulao chacha ko.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_05",
+   "trigger": "police_stop",
+   "hi": "ज़्यादा होशियार न बनो, थाने ले चलेंगे।",
+   "ro": "Zyada hoshiyaar na bano, thaane le chalenge.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "police_stop_06",
+   "trigger": "police_stop",
+   "hi": "चालान कटेगा, फोन मिलाने से नहीं रुकेगा।",
+   "ro": "Chaalaan katega, phone milaane se nahin rukega.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_07",
+   "trigger": "police_stop",
+   "hi": "तीन सवारी? नीचे उतरो तीनों।",
+   "ro": "Teen sawaari? Neeche utro teenon.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_08",
+   "trigger": "police_stop",
+   "hi": "गाड़ी बंद कीजिए। नीचे उतरिए।",
+   "ro": "Gaadi band keejiye. Neeche utariye.",
+   "mood": "neutral",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_09",
+   "trigger": "police_stop",
+   "hi": "प्लेट पे भौकाल लिखा है, नंबर कहाँ है?",
+   "ro": "Plate pe Bhaukaal likha hai, number kahaan hai?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_stop_10",
+   "trigger": "police_stop",
+   "hi": "आवाज़ नीची! थाने में दिखाना रंगबाज़ी।",
+   "ro": "Aawaaz neechi! Thaane mein dikhaana rangbaazi.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "police_stop_11",
+   "trigger": "police_stop",
+   "hi": "ठीक है, जाओ। हेलमेट पहन के निकला करो।",
+   "ro": "Theek hai, jao. Helmet pehen ke nikla karo.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_chase_01",
+   "trigger": "police_chase",
+   "hi": "रुक जाओ! नंबर आ गया है तुमारा!",
+   "ro": "Ruk jao! Number aa gaya hai tumaara!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_chase_02",
+   "trigger": "police_chase",
+   "hi": "रुक साले! जूते पड़ेंगे!",
+   "ro": "Ruk saale! Joote padenge!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "police_chase_03",
+   "trigger": "police_chase",
+   "hi": "कंट्रोल, गली में घुस गया है! गली में!",
+   "ro": "Control, gali mein ghus gaya hai! Gali mein!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_chase_04",
+   "trigger": "police_chase",
+   "hi": "रुक जाओ यार, हमाई साँस फूल रही है!",
+   "ro": "Ruk jao yaar, hamaai saans phool rahi hai!",
+   "mood": "tired",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_chase_05",
+   "trigger": "police_chase",
+   "hi": "कहाँ जाओगे बेटा, आगे जाम है!",
+   "ro": "Kahaan jaoge beta, aage jaam hai!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_chase_06",
+   "trigger": "police_chase",
+   "hi": "अबे भोसड़ी के, सरकारी पेट्रोल फुँकवा रहे हो!",
+   "ro": "Abe bhosdi ke, sarkaari petrol phunkwa rahe ho!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "police_chase_07",
+   "trigger": "police_chase",
+   "hi": "घेर लो चौराहे से! उधर से आओ!",
+   "ro": "Gher lo chauraahe se! Udhar se aao!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "police_chase_08",
+   "trigger": "police_chase",
+   "hi": "हाथ आओ ज़रा, सारी रंगबाज़ी निकाल देंगे!",
+   "ro": "Haath aao zara, saari rangbaazi nikaal denge!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "police_chase_09",
+   "trigger": "police_chase",
+   "hi": "गाड़ी रोकिए! फ़ौरन रोकिए!",
+   "ro": "Gaadi rokiye! Fauran rokiye!",
+   "mood": "shouting",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "cow_hit_bystander_01",
+   "trigger": "cow_hit_bystander",
+   "hi": "अरे गइया को मार दिए! पाप लगेगा!",
+   "ro": "Arre gaiya ko maar diye! Paap lagega!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "cow_hit_bystander_02",
+   "trigger": "cow_hit_bystander",
+   "hi": "बेचारी बैठी थी चुपचाप, मार दिए!",
+   "ro": "Bechaari baithi thi chupchaap, maar diye!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "cow_hit_bystander_03",
+   "trigger": "cow_hit_bystander",
+   "hi": "साँड़ है भइया, अब भागो।",
+   "ro": "Saand hai bhaiya, ab bhaago.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "cow_hit_bystander_04",
+   "trigger": "cow_hit_bystander",
+   "hi": "माफ़ी माँगो माता से, अभी!",
+   "ro": "Maafi maango maata se, abhi!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "cow_hit_bystander_05",
+   "trigger": "cow_hit_bystander",
+   "hi": "सड़क उसकी है गुरु, तुम साइड से जाओ।",
+   "ro": "Sadak uski hai guru, tum side se jao.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "cow_hit_bystander_06",
+   "trigger": "cow_hit_bystander",
+   "hi": "भागो! सांड़ गरम हो गया है!",
+   "ro": "Bhaago! Saand garam ho gaya hai!",
+   "mood": "scared",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "cow_hit_bystander_07",
+   "trigger": "cow_hit_bystander",
+   "hi": "देखो, लगी तो नहीं उसको?",
+   "ro": "Dekho, lagi to nahin usko?",
+   "mood": "worried",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "cow_hit_bystander_08",
+   "trigger": "cow_hit_bystander",
+   "hi": "गधे! हॉर्न से नहीं हटती वो!",
+   "ro": "Gadhe! Horn se nahin hat-ti wo!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "wrong_side_01",
+   "trigger": "wrong_side",
+   "hi": "उल्टे आ रहे हो गुरु, उल्टे!",
+   "ro": "Ulte aa rahe ho guru, ulte!",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "wrong_side_02",
+   "trigger": "wrong_side",
+   "hi": "अबे गधे, रॉन्ग साइड है!",
+   "ro": "Abe gadhe, wrong side hai!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "wrong_side_03",
+   "trigger": "wrong_side",
+   "hi": "सामने से गाड़ी आ रही है, मरना है का?",
+   "ro": "Saamne se gaadi aa rahi hai, marna hai ka?",
+   "mood": "angry",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "wrong_side_04",
+   "trigger": "wrong_side",
+   "hi": "दो सौ मीटर बचा लिए, शाबाश।",
+   "ro": "Do sau metre bacha liye, shaabaash.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "wrong_side_05",
+   "trigger": "wrong_side",
+   "hi": "रॉन्ग साइड नहीं है, कनपुरिया साइड है।",
+   "ro": "Wrong side nahin hai, Kanpuriya side hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "wrong_side_06",
+   "trigger": "wrong_side",
+   "hi": "साले चूतिए, उल्टी तरफ से काहे घुस रहे हो?",
+   "ro": "Saale chutiye, ulti taraf se kaahe ghus rahe ho?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "wrong_side_07",
+   "trigger": "wrong_side",
+   "hi": "पीछे लो साले! रास्ता नहीं है!",
+   "ro": "Peechhe lo saale! Raasta nahin hai!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "wrong_side_08",
+   "trigger": "wrong_side",
+   "hi": "ये कौन सा तरीक़ा है? पीछे लो!",
+   "ro": "Ye kaun sa tareeka hai? Peechhe lo!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "wrong_side_09",
+   "trigger": "wrong_side",
+   "hi": "जाओ बेटा जाओ, आगे पुलिस खड़ी है।",
+   "ro": "Jao beta jao, aage police khadi hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "speeding_01",
+   "trigger": "speeding",
+   "hi": "धीरे चलाओ! मोहल्ला है ये!",
+   "ro": "Dheere chalao! Mohalla hai ye!",
+   "mood": "angry",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "speeding_02",
+   "trigger": "speeding",
+   "hi": "जाओ जाओ, आगे गड्ढा है बड़ा वाला।",
+   "ro": "Jao jao, aage gaddha hai bada waala.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "speeding_03",
+   "trigger": "speeding",
+   "hi": "इत्ती जल्दी में कहाँ भइया?",
+   "ro": "Itti jaldi mein kahaan bhaiya?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "speeding_04",
+   "trigger": "speeding",
+   "hi": "अबे बच्चे खेल रहे हैं, गधे!",
+   "ro": "Abe bachche khel rahe hain, gadhe!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "speeding_05",
+   "trigger": "speeding",
+   "hi": "अबे गया! कौन था बे?",
+   "ro": "Abe gaya! Kaun tha be?",
+   "mood": "shocked",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "speeding_06",
+   "trigger": "speeding",
+   "hi": "इत्ता तेज़ साले? मरोगे किसी दिन!",
+   "ro": "Itta tez saale? Maroge kisi din!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "speeding_07",
+   "trigger": "speeding",
+   "hi": "बेटा धीरे! घर पे सब इंतज़ार करते हैं।",
+   "ro": "Beta dheere! Ghar pe sab intezaar karte hain.",
+   "mood": "worried",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "speeding_08",
+   "trigger": "speeding",
+   "hi": "भोसड़ी के मरेगा, हमको भी मारेगा!",
+   "ro": "Bhosdi ke marega, hamko bhi maarega!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "speeding_09",
+   "trigger": "speeding",
+   "hi": "रील बना रहे हो का?",
+   "ro": "Reel bana rahe ho ka?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_fall_bystander_01",
+   "trigger": "player_fall_bystander",
+   "hi": "अरे उठाओ भइया को! पानी लाओ कोई!",
+   "ro": "Arre uthao bhaiya ko! Paani lao koi!",
+   "mood": "worried",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_fall_bystander_02",
+   "trigger": "player_fall_bystander",
+   "hi": "गिरे भी तो स्टाइल में!",
+   "ro": "Gire bhi to style mein!",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_fall_bystander_03",
+   "trigger": "player_fall_bystander",
+   "hi": "उठाओ, उठाओ! गाड़ी साइड करो पहले।",
+   "ro": "Uthao, uthao! Gaadi side karo pehle.",
+   "mood": "worried",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_fall_bystander_04",
+   "trigger": "player_fall_bystander",
+   "hi": "हा हा! साला सीधा नाली में!",
+   "ro": "Ha ha! Saala seedha naali mein!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "player_fall_bystander_05",
+   "trigger": "player_fall_bystander",
+   "hi": "बेटा लगी तो नहीं? पानी पियो।",
+   "ro": "Beta lagi to nahin? Paani piyo.",
+   "mood": "worried",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "player_fall_bystander_06",
+   "trigger": "player_fall_bystander",
+   "hi": "इस गड्ढे में रोज़ कोई गिरता है।",
+   "ro": "Is gaddhe mein roz koi girta hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_fall_bystander_07",
+   "trigger": "player_fall_bystander",
+   "hi": "कुछ नहीं हुआ, कुछ नहीं हुआ! उठो।",
+   "ro": "Kuchh nahin hua, kuchh nahin hua! Utho.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_fall_bystander_08",
+   "trigger": "player_fall_bystander",
+   "hi": "हो गई रंगबाज़ी? उठाओ गाड़ी साले।",
+   "ro": "Ho gayi rangbaazi? Uthao gaadi saale.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "player_fall_bystander_09",
+   "trigger": "player_fall_bystander",
+   "hi": "अबे लौड़े लग गए बेचारे के!",
+   "ro": "Abe laude lag gaye bechaare ke!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "player_fall_bystander_10",
+   "trigger": "player_fall_bystander",
+   "hi": "कित्ती उँगली हैं, बताओ?",
+   "ro": "Kitti ungli hain, batao?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_01",
+   "trigger": "player_lines",
+   "hi": "अरे माफ़ करो गुरु, ब्रेक नहीं लगा।",
+   "ro": "Arre maaf karo guru, brake nahin laga.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_02",
+   "trigger": "player_lines",
+   "hi": "ग़लती हो गई भइया, सॉरी।",
+   "ro": "Galti ho gayi bhaiya, sorry.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_03",
+   "trigger": "player_lines",
+   "hi": "भौकाल टाइट है आज!",
+   "ro": "Bhaukaal tight hai aaj!",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_04",
+   "trigger": "player_lines",
+   "hi": "अबे हटो बे, रास्ता दो साला!",
+   "ro": "Abe hato be, raasta do saala!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "player_lines_05",
+   "trigger": "player_lines",
+   "hi": "फिर जाम। हो गया आज का दिन।",
+   "ro": "Phir jaam. Ho gaya aaj ka din.",
+   "mood": "tired",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_06",
+   "trigger": "player_lines",
+   "hi": "उफ़, कमर गई।",
+   "ro": "Uff, kamar gayi.",
+   "mood": "hurt",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_07",
+   "trigger": "player_lines",
+   "hi": "झाड़े रहो कलट्टरगंज! काम हो गया!",
+   "ro": "Jhaade raho Collectorganj! Kaam ho gaya!",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_08",
+   "trigger": "player_lines",
+   "hi": "पेट्रोल ख़तम। बढ़िया।",
+   "ro": "Petrol khatam. Badhiya.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_09",
+   "trigger": "player_lines",
+   "hi": "पहले एक चाय, फिर देखते हैं।",
+   "ro": "Pehle ek chai, phir dekhte hain.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_10",
+   "trigger": "player_lines",
+   "hi": "निकल लो बे, पुलिस आ गई साली!",
+   "ro": "Nikal lo be, police aa gayi saali!",
+   "mood": "scared",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "player_lines_11",
+   "trigger": "player_lines",
+   "hi": "अबे कौन चूतिया गड्ढा खोद के गया है?",
+   "ro": "Abe kaun chutiya gaddha khod ke gaya hai?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "player_lines_12",
+   "trigger": "player_lines",
+   "hi": "दिमाग़ न ख़राब करो, कंटाप पड़ेगा।",
+   "ro": "Dimaag na kharaab karo, kantaap padega.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "player_lines_13",
+   "trigger": "player_lines",
+   "hi": "का मस्त हवा है गंगा किनारे!",
+   "ro": "Ka mast hawa hai Ganga kinaare!",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_14",
+   "trigger": "player_lines",
+   "hi": "साँड़ भाई साहब, साइड देंगे थोड़ा?",
+   "ro": "Saand bhai saahab, side denge thoda?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_15",
+   "trigger": "player_lines",
+   "hi": "थक गए यार। समोसा चाहिए।",
+   "ro": "Thak gaye yaar. Samosa chaahiye.",
+   "mood": "tired",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "player_lines_16",
+   "trigger": "player_lines",
+   "hi": "शॉर्टकट जानते हैं हम, चिंता न करो।",
+   "ro": "Shortcut jaante hain hum, chinta na karo.",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "aunty_01",
+   "trigger": "aunty",
+   "hi": "इत्ता बड़ा हो गया, तमीज़ नहीं आई!",
+   "ro": "Itta bada ho gaya, tameez nahin aayi!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "aunty_02",
+   "trigger": "aunty",
+   "hi": "किसके लड़के हो? मम्मी का नंबर दो।",
+   "ro": "Kiske ladke ho? Mummy ka number do.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "aunty_03",
+   "trigger": "aunty",
+   "hi": "चप्पल उतारें का, कमीने?",
+   "ro": "Chappal utaarein ka, kameene?",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "aunty_04",
+   "trigger": "aunty",
+   "hi": "बेटा नौकरी लगी? शादी कब कर रहे हो?",
+   "ro": "Beta naukri lagi? Shaadi kab kar rahe ho?",
+   "mood": "neutral",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "aunty_05",
+   "trigger": "aunty",
+   "hi": "भइया धनिया तो डालो! पचास की सब्जी ली है।",
+   "ro": "Bhaiya dhaniya to daalo! Pachaas ki sabzi li hai.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "aunty_06",
+   "trigger": "aunty",
+   "hi": "हटो यहाँ से, अचार की बरनी सूख रही है!",
+   "ro": "Hato yahaan se, achaar ki barni sookh rahi hai!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "aunty_07",
+   "trigger": "aunty",
+   "hi": "मिश्रा जी के यहाँ नई गाड़ी आई है, देखे?",
+   "ro": "Mishra ji ke yahaan nayi gaadi aayi hai, dekhe?",
+   "mood": "neutral",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "aunty_08",
+   "trigger": "aunty",
+   "hi": "दुबले हो गए हो। खाना नहीं खाते का?",
+   "ro": "Duble ho gaye ho. Khaana nahin khaate ka?",
+   "mood": "worried",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "aunty_09",
+   "trigger": "aunty",
+   "hi": "फिर बंदर पापड़ ले गए! अरे कोई छत पे जाओ!",
+   "ro": "Phir bandar paapad le gaye! Arre koi chhat pe jao!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "aunty_10",
+   "trigger": "aunty",
+   "hi": "नासपीटे! धुली चादर पे कीचड़ डाल दिया!",
+   "ro": "Naaspeete! Dhuli chaadar pe keechad daal diya!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "uncle_01",
+   "trigger": "uncle",
+   "hi": "हमाए टाइम में मिल का सायरन बजता था, रोज़।",
+   "ro": "Hamaaye time mein mill ka siren bajta tha, roz.",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "uncle_02",
+   "trigger": "uncle",
+   "hi": "आजकल के लौंडे! बस एक्सीलेटर आता है।",
+   "ro": "Aajkal ke launde! Bas accelerator aata hai.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "uncle_03",
+   "trigger": "uncle",
+   "hi": "बेटा, सरकारी का फ़ॉर्म भरे कि नहीं?",
+   "ro": "Beta, sarkaari ka form bhare ki nahin?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "uncle_04",
+   "trigger": "uncle",
+   "hi": "ग्रीन पार्क में टेस्ट देखे हैं हम, पाँचों दिन।",
+   "ro": "Green Park mein Test dekhe hain hum, paanchon din.",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "uncle_05",
+   "trigger": "uncle",
+   "hi": "अबे ओ लफंगे, साइलेंसर ठीक कराओ!",
+   "ro": "Abe o laphange, silencer theek karao!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "uncle_06",
+   "trigger": "uncle",
+   "hi": "घुटना बता रहा है, कल पानी बरसेगा।",
+   "ro": "Ghutna bata raha hai, kal paani barsega.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "uncle_07",
+   "trigger": "uncle",
+   "hi": "वॉक पे निकले थे, दो जलेबी खा ली।",
+   "ro": "Walk pe nikle the, do jalebi kha li.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "uncle_08",
+   "trigger": "uncle",
+   "hi": "अख़बार वापस करो भइया, हमने भी नहीं पढ़ा!",
+   "ro": "Akhbaar waapas karo bhaiya, hamne bhi nahin padha!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "uncle_09",
+   "trigger": "uncle",
+   "hi": "साले बाप के पैसे पे उड़ रहे हैं।",
+   "ro": "Saale baap ke paise pe ud rahe hain.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "student_01",
+   "trigger": "student",
+   "hi": "भइया टेस्ट है आज, कुछ नहीं पढ़े हैं।",
+   "ro": "Bhaiya test hai aaj, kuchh nahin padhe hain.",
+   "mood": "worried",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "student_02",
+   "trigger": "student",
+   "hi": "फ़िज़िक्स ने पागल कर दिया है।",
+   "ro": "Physics ne paagal kar diya hai.",
+   "mood": "tired",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "student_03",
+   "trigger": "student",
+   "hi": "ड्रॉप ईयर है भइया, तीसरा।",
+   "ro": "Drop year hai bhaiya, teesra.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "student_04",
+   "trigger": "student",
+   "hi": "मेस में आज फिर वही दाल।",
+   "ro": "Mess mein aaj phir wahi daal.",
+   "mood": "tired",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "student_05",
+   "trigger": "student",
+   "hi": "रैंक मत पूछना यार।",
+   "ro": "Rank mat poochhna yaar.",
+   "mood": "sad",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "student_06",
+   "trigger": "student",
+   "hi": "आज बंक, सीधे बैराज!",
+   "ro": "Aaj bunk, seedhe Barrage!",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "student_07",
+   "trigger": "student",
+   "hi": "पापा बोले हैं, नहीं हुआ तो दुकान पे बैठो।",
+   "ro": "Papa bole hain, nahin hua to dukaan pe baitho.",
+   "mood": "tired",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "student_08",
+   "trigger": "student",
+   "hi": "ऑर्गेनिक ने झंड कर दी है साली।",
+   "ro": "Organic ne jhand kar di hai saali.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "student_09",
+   "trigger": "student",
+   "hi": "नोट्स देना ज़रा, फ़ोटो खींचनी है।",
+   "ro": "Notes dena zara, photo kheenchni hai.",
+   "mood": "neutral",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "student_10",
+   "trigger": "student",
+   "hi": "मॉक टेस्ट में लौड़े लग गए यार।",
+   "ro": "Mock test mein laude lag gaye yaar.",
+   "mood": "sad",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "student_11",
+   "trigger": "student",
+   "hi": "पास हो गए! बताशे हमाई तरफ़ से!",
+   "ro": "Paas ho gaye! Bataashe hamaai taraf se!",
+   "mood": "excited",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "night_01",
+   "trigger": "night",
+   "hi": "इत्ती रात को कहाँ गुरु?",
+   "ro": "Itti raat ko kahaan guru?",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "night_02",
+   "trigger": "night",
+   "hi": "उधर मत जाओ, उस गली के कुत्ते काटते हैं।",
+   "ro": "Udhar mat jao, us gali ke kutte kaat-te hain.",
+   "mood": "scared",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "night_03",
+   "trigger": "night",
+   "hi": "रात की चाय की बात ही अलग है।",
+   "ro": "Raat ki chai ki baat hi alag hai.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "night_04",
+   "trigger": "night",
+   "hi": "जागते रहो! जागते रहो!",
+   "ro": "Jaagte raho! Jaagte raho!",
+   "mood": "tired",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "night_05",
+   "trigger": "night",
+   "hi": "आधी रात को हॉर्न? सोने दो सालों!",
+   "ro": "Aadhi raat ko horn? Sone do saalon!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "night_06",
+   "trigger": "night",
+   "hi": "कोहरा है भइया, डिपर मार के चलो।",
+   "ro": "Kohra hai bhaiya, dipper maar ke chalo.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "night_07",
+   "trigger": "night",
+   "hi": "दस बजे बंद होना था डीजे। सुन रहे हो?",
+   "ro": "Das baje band hona tha DJ. Sun rahe ho?",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "night_08",
+   "trigger": "night",
+   "hi": "आओ, आग ताप लो। ठंड बहुत है।",
+   "ro": "Aao, aag taap lo. Thand bahut hai.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "rain_01",
+   "trigger": "rain",
+   "hi": "दो बूँद गिरी, सड़क गई।",
+   "ro": "Do boond giri, sadak gayi.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "rain_02",
+   "trigger": "rain",
+   "hi": "छींटे मत उड़ाओ! दिखता नहीं का?",
+   "ro": "Chheente mat udao! Dikhta nahin ka?",
+   "mood": "angry",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "rain_03",
+   "trigger": "rain",
+   "hi": "सँभल के! पानी के नीचे गड्ढा है!",
+   "ro": "Sambhal ke! Paani ke neeche gaddha hai!",
+   "mood": "worried",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "rain_04",
+   "trigger": "rain",
+   "hi": "पकौड़ी बनवाओ, चाय चढ़ाओ!",
+   "ro": "Pakaudi banwao, chai chadhao!",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "rain_05",
+   "trigger": "rain",
+   "hi": "रेनकोट घर पे ही छोड़ आए यार।",
+   "ro": "Raincoat ghar pe hi chhod aaye yaar.",
+   "mood": "tired",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "rain_06",
+   "trigger": "rain",
+   "hi": "साला सड़क है कि नाला, पता नहीं चल रहा!",
+   "ro": "Saala sadak hai ki naala, pata nahin chal raha!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "rain_07",
+   "trigger": "rain",
+   "hi": "चूतिए ने पूरा कीचड़ मुँह पे मार दिया!",
+   "ro": "Chutiye ne poora keechad munh pe maar diya!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "rain_08",
+   "trigger": "rain",
+   "hi": "भुट्टा खाओगे? नींबू मार के!",
+   "ro": "Bhutta khaoge? Neembu maar ke!",
+   "mood": "excited",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "power_cut_01",
+   "trigger": "power_cut",
+   "hi": "लो, गई लाइट! चावल अभी चढ़ाए थे!",
+   "ro": "Lo, gayi light! Chaawal abhi chadhaaye the!",
+   "mood": "angry",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "power_cut_02",
+   "trigger": "power_cut",
+   "hi": "बग़ल वाली गली में आ रही है, हमाई में नहीं।",
+   "ro": "Bagal waali gali mein aa rahi hai, hamaai mein nahin.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "power_cut_03",
+   "trigger": "power_cut",
+   "hi": "फिर काट दी सालों ने! मैच का आखिरी ओवर था!",
+   "ro": "Phir kaat di saalon ne! Match ka aakhiri over tha!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "power_cut_04",
+   "trigger": "power_cut",
+   "hi": "ट्रांसफार्मर फुँक गया, अब छत पे बिस्तर लगाओ।",
+   "ro": "Transformer phunk gaya, ab chhat pe bistar lagao.",
+   "mood": "tired",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "power_cut_05",
+   "trigger": "power_cut",
+   "hi": "आ गई! आ गई! अरे, चली गई।",
+   "ro": "Aa gayi! Aa gayi! Arre, chali gayi.",
+   "mood": "excited",
+   "gender": "any",
+   "spice": 0
+  },
+  {
+   "id": "power_cut_06",
+   "trigger": "power_cut",
+   "hi": "इन्वर्टर भी बैठ गया, लो।",
+   "ro": "Inverter bhi baith gaya, lo.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "power_cut_07",
+   "trigger": "power_cut",
+   "hi": "बिल पूरा लेते हैं, बिजली आधी! चूतिया बना रखा है!",
+   "ro": "Bill poora lete hain, bijli aadhi! Chutiya bana rakha hai!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "power_cut_08",
+   "trigger": "power_cut",
+   "hi": "शिकायत लिखवा दी है। देखो कब आते हैं।",
+   "ro": "Shikaayat likhwa di hai. Dekho kab aate hain.",
+   "mood": "neutral",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "power_cut_09",
+   "trigger": "power_cut",
+   "hi": "चलो, छत पे चलते हैं सब।",
+   "ro": "Chalo, chhat pe chalte hain sab.",
+   "mood": "calm",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "ped_hit_light_20",
+   "trigger": "ped_hit_light",
+   "hi": "अबे लफंगे, सीधे चढ़ा दिए!",
+   "ro": "Abe laphange, seedhe chadha diye!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "ped_hit_light_21",
+   "trigger": "ped_hit_light",
+   "hi": "चूतिया कहीं का! मेहंदी ख़राब कर दी!",
+   "ro": "Chutiya kahin ka! Mehndi kharaab kar di!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 2
+  },
+  {
+   "id": "ped_hit_hard_15",
+   "trigger": "ped_hit_hard",
+   "hi": "रोको इस नालायक को! चाबी निकालो कोई!",
+   "ro": "Roko is naalaayak ko! Chaabi nikaalo koi!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "ped_near_miss_17",
+   "trigger": "ped_near_miss",
+   "hi": "कमीने! झोला दिखा नहीं तुमको?",
+   "ro": "Kameene! Jhola dikha nahin tumko?",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "ped_near_miss_18",
+   "trigger": "ped_near_miss",
+   "hi": "अबे हरामी! पैर छू के निकला है टायर!",
+   "ro": "Abe haraami! Pair chhoo ke nikla hai tyre!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "driver_road_rage_21",
+   "trigger": "driver_road_rage",
+   "hi": "अबे लफंगे, रेस न लगाओ हमसे!",
+   "ro": "Abe laphange, race na lagao hamse!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "driver_road_rage_22",
+   "trigger": "driver_road_rage",
+   "hi": "एक कंटाप पड़ेगा, सीधे चलोगे फिर।",
+   "ro": "Ek kantaap padega, seedhe chaloge phir.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "driver_road_rage_23",
+   "trigger": "driver_road_rage",
+   "hi": "हट चूतिये! ऊपर से जाएँ का?",
+   "ro": "Hat chutiye! Oopar se jaayein ka?",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 2
+  },
+  {
+   "id": "horn_reply_13",
+   "trigger": "horn_reply",
+   "hi": "अबे कमीने, बस करो अब!",
+   "ro": "Abe kameene, bas karo ab!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "horn_reply_14",
+   "trigger": "horn_reply",
+   "hi": "भोसड़ी के, बजा-बजा के सड़क चौड़ी करोगे का?",
+   "ro": "Bhosdi ke, baja-baja ke sadak chaudi karoge ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "ped_idle_chatter_26",
+   "trigger": "ped_idle_chatter",
+   "hi": "वो लफंगा फिर आया है गली में, देखो।",
+   "ro": "Wo laphanga phir aaya hai gali mein, dekho.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "ped_idle_chatter_27",
+   "trigger": "ped_idle_chatter",
+   "hi": "साले पार्टी बोल के दो समोसे लाए।",
+   "ro": "Saale party bol ke do samose laaye.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "ped_idle_chatter_28",
+   "trigger": "ped_idle_chatter",
+   "hi": "गांड में नहीं गूदा, और लंका में कूदा।",
+   "ro": "Gaand mein nahin gooda, aur Lanka mein kooda.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "ped_idle_chatter_29",
+   "trigger": "ped_idle_chatter",
+   "hi": "काकादेव में कमरा मिला है, किराया मत पूछो।",
+   "ro": "Kakadeo mein kamra mila hai, kiraaya mat poochho.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_11",
+   "trigger": "ped_greet",
+   "hi": "अरे तुम! कित्ते दिन बाद दिखे!",
+   "ro": "Arre tum! Kitte din baad dikhe!",
+   "mood": "cheerful",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "ped_greet_12",
+   "trigger": "ped_greet",
+   "hi": "का बे कमीने, भूल गए का?",
+   "ro": "Ka be kameene, bhool gaye ka?",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "shopkeeper_call_any_04",
+   "trigger": "shopkeeper_call",
+   "sub": "any",
+   "hi": "सुबह-सुबह उधार माँगने आ गए साले।",
+   "ro": "Subah-subah udhaar maangne aa gaye saale.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "shopkeeper_call_clothes_04",
+   "trigger": "shopkeeper_call",
+   "sub": "clothes",
+   "hi": "मॉल में यही दो हज़ार का है, देख आओ।",
+   "ro": "Mall mein yahi do hazaar ka hai, dekh aao.",
+   "mood": "sarcastic",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "chaiwala_11",
+   "trigger": "chaiwala",
+   "hi": "अबे कुल्हड़ डब्बे में डालो, साले!",
+   "ro": "Abe kulhad dabbe mein daalo, saale!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "police_stop_12",
+   "trigger": "police_stop",
+   "hi": "फ़ोन जेब में रखो, नालायक। काग़ज़ दिखाओ।",
+   "ro": "Phone jeb mein rakho, naalaayak. Kaagaz dikhao.",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "police_stop_13",
+   "trigger": "police_stop",
+   "hi": "साले चूतिया समझे हो का? ये लाइसेंस साइकिल का है!",
+   "ro": "Saale chutiya samjhe ho ka? Ye licence cycle ka hai!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "police_chase_10",
+   "trigger": "police_chase",
+   "hi": "अबे गधे, आगे गली बंद है!",
+   "ro": "Abe gadhe, aage gali band hai!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "cow_hit_bystander_09",
+   "trigger": "cow_hit_bystander",
+   "hi": "अबे चूतिए, इत्ती बड़ी गाय नहीं दिखी?",
+   "ro": "Abe chutiye, itti badi gaay nahin dikhi?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "wrong_side_10",
+   "trigger": "wrong_side",
+   "hi": "उल्टी खोपड़ी के, हटो सामने से!",
+   "ro": "Ulti khopdi ke, hato saamne se!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "speeding_10",
+   "trigger": "speeding",
+   "hi": "नालायक, स्कूल का रास्ता है ये!",
+   "ro": "Naalaayak, school ka raasta hai ye!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "player_fall_bystander_11",
+   "trigger": "player_fall_bystander",
+   "hi": "और बनो हीरो, नालायक!",
+   "ro": "Aur bano hero, naalaayak!",
+   "mood": "cheerful",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "player_lines_17",
+   "trigger": "player_lines",
+   "hi": "लौड़े लग गए आज तो। चलो, चाय पीते हैं।",
+   "ro": "Laude lag gaye aaj to. Chalo, chai peete hain.",
+   "mood": "sad",
+   "gender": "m",
+   "spice": 2
+  },
+  {
+   "id": "player_lines_18",
+   "trigger": "player_lines",
+   "hi": "साला पूरा कानपुर आज ही निकला है का?",
+   "ro": "Saala poora Kanpur aaj hi nikla hai ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "aunty_11",
+   "trigger": "aunty",
+   "hi": "दीवार पे थूका? कमीने, साफ़ करो अभी!",
+   "ro": "Deewar pe thooka? Kameene, saaf karo abhi!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 1
+  },
+  {
+   "id": "uncle_10",
+   "trigger": "uncle",
+   "hi": "उल्लू के पट्ठे, गाड़ी गेट के आगे से हटाओ!",
+   "ro": "Ullu ke patthe, gaadi gate ke aage se hatao!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "carjack_01",
+   "trigger": "carjack",
+   "hi": "अबे! गाड़ी है हमाई!",
+   "ro": "Abe! Gaadi hai hamaai!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "carjack_02",
+   "trigger": "carjack",
+   "hi": "उतरो बे! उतरो!",
+   "ro": "Utro be! Utro!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "carjack_03",
+   "trigger": "carjack",
+   "hi": "अरे चोर! कोई पकड़ो इसको!",
+   "ro": "Arey chor! Koi pakdo isko!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "carjack_04",
+   "trigger": "carjack",
+   "hi": "किस्त बाकी है भइया उसकी!",
+   "ro": "Kist baaki hai bhaiya uski!",
+   "mood": "sad",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "carjack_05",
+   "trigger": "carjack",
+   "hi": "मारो मत भइया, ले जाओ!",
+   "ro": "Maaro mat bhaiya, le jao!",
+   "mood": "scared",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "carjack_06",
+   "trigger": "carjack",
+   "hi": "कल ही सर्विस कराए थे यार!",
+   "ro": "Kal hi service karaaye the yaar!",
+   "mood": "sad",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "carjack_07",
+   "trigger": "carjack",
+   "hi": "बाप की गाड़ी है का?",
+   "ro": "Baap ki gaadi hai ka?",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "carjack_08",
+   "trigger": "carjack",
+   "hi": "साले, नंबर नोट कर लिए हैं हम!",
+   "ro": "Saale, number note kar liye hain hum!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "carjack_09",
+   "trigger": "carjack",
+   "hi": "वापस लाओ कमीने!",
+   "ro": "Waapas lao kameene!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 1
+  },
+  {
+   "id": "carjack_10",
+   "trigger": "carjack",
+   "hi": "अबे भोसड़ी के, गाड़ी वापस ला!",
+   "ro": "Abe bhosdi ke, gaadi waapas la!",
+   "mood": "shouting",
+   "gender": "m",
+   "spice": 2
+  }
+ ]
+}

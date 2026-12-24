@@ -1,0 +1,399 @@
+{
+"version": 1,
+"on": {
+"start": [
+{
+"id": "rg_01",
+"npc": "ranga",
+"hi": "आइए साहिबान! खेल शुरू होता है। हीरो यही है, टिकट वापस नहीं होगा।",
+"ro": "Aaiye saahibaan! Khel shuru hota hai. Hero yahi hai, ticket waapas nahin hoga.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_02",
+"npc": "ranga",
+"hi": "नगाड़ा बजा है, अब तो करना ही पड़ेगा।",
+"ro": "Nagaada baja hai, ab to karna hi padega.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+}
+],
+"fail": [
+{
+"id": "rg_03",
+"npc": "ranga",
+"hi": "वाह! हीरो गिरा भी तो पूरे चौराहे के सामने।",
+"ro": "Waah! Hero gira bhi to poore chauraahe ke saamne.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_04",
+"npc": "ranga",
+"hi": "पर्दा गिराओ भाई, हीरो को चाय पिलाओ।",
+"ro": "Parda giraao bhai, hero ko chai pilaao.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_05",
+"npc": "ranga",
+"hi": "कहानी में मोड़ आया है। हीरो को पता नहीं चला।",
+"ro": "Kahaani mein mod aaya hai. Hero ko pata nahin chala.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_06",
+"npc": "ranga",
+"hi": "जनता ने ताली बजाई है। ग़लत बात पे।",
+"ro": "Janta ne taali bajaayi hai. Galat baat pe.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_07",
+"npc": "ranga",
+"hi": "फिर से करिए। हमको मज़ा आ रहा है।",
+"ro": "Phir se kariye. Humko maza aa raha hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_08",
+"npc": "ranga",
+"hi": "इतनी मेहनत से तो काम बिगाड़ा भी नहीं जाता।",
+"ro": "Itni mehnat se to kaam bigaada bhi nahin jaata.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+}
+],
+"pass": [
+{
+"id": "rg_09",
+"npc": "ranga",
+"hi": "लिख लो भाई! आज कानपुर ने काम होते देखा है।",
+"ro": "Likh lo bhai! Aaj Kanpur ne kaam hote dekha hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_10",
+"npc": "ranga",
+"hi": "शाम तक इस क़िस्से में दो शेर और जुड़ जाएँगे।",
+"ro": "Shaam tak is kisse mein do sher aur jud jaayenge.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_11",
+"npc": "ranga",
+"hi": "हीरो ने कर दिखाया। नगाड़े वाला रो रहा है।",
+"ro": "Hero ne kar dikhaaya. Nagaade waala ro raha hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_12",
+"npc": "ranga",
+"hi": "पान की दुकान तक ख़बर पहुँच गई। अब अख़बार का करेगा?",
+"ro": "Paan ki dukaan tak khabar pahunch gayi. Ab akhbaar ka karega?",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+}
+],
+"rank": [
+{
+"id": "rg_13",
+"npc": "ranga",
+"hi": "पेश है, नया नाम, वही आदमी!",
+"ro": "Pesh hai, naya naam, wahi aadmi!",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_14",
+"npc": "ranga",
+"hi": "रास्ता दो भाई, भौकाल आ रहा है।",
+"ro": "Raasta do bhai, bhaukaal aa raha hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_15",
+"npc": "ranga",
+"hi": "मोहल्ले में इज़्ज़त बढ़ी है। उधार भी बढ़ेगा।",
+"ro": "Mohalle mein izzat badhi hai. Udhaar bhi badhega.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+}
+],
+"busted": [
+{
+"id": "rg_16",
+"npc": "ranga",
+"hi": "हीरो और हवलदार, आज की सबसे पुरानी प्रेम कहानी।",
+"ro": "Hero aur havaldar, aaj ki sabse puraani prem kahaani.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_17",
+"npc": "ranga",
+"hi": "हेलमेट सर पे होता है साहब, हैंडल पे नहीं।",
+"ro": "Helmet sar pe hota hai sahab, handle pe nahin.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+}
+],
+"crash": [
+{
+"id": "rg_18",
+"npc": "ranga",
+"hi": "गाड़ी रुक गई। शुक्र है दीवार थी।",
+"ro": "Gaadi ruk gayi. Shukr hai deewar thi.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_19",
+"npc": "ranga",
+"hi": "यही तो स्टंट है। बीमा वाले को मत बताना।",
+"ro": "Yahi to stunt hai. Beema waale ko mat bataana.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_20",
+"npc": "ranga",
+"hi": "दीवार का कोई दोष नहीं, वो तो सौ साल से वहीं है।",
+"ro": "Deewar ka koi dosh nahin, wo to sau saal se wahin hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+}
+],
+"dark": [
+{
+"id": "rg_21",
+"npc": "ranga",
+"hi": "बत्ती गुल! अब शहर अपनी असली शक्ल में है।",
+"ro": "Batti gul! Ab shehar apni asli shakal mein hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+{
+"id": "rg_22",
+"npc": "ranga",
+"hi": "अँधेरा हुआ है साहिबान, जेब सँभालिए।",
+"ro": "Andhera hua hai saahibaan, jeb sambhaaliye.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+}
+]
+},
+"at": {
+"ghantaghar": {
+"id": "rg_23",
+"npc": "ranga",
+"hi": "यहाँ घड़ी सही है, आप लेट हैं।",
+"ro": "Yahaan ghadi sahi hai, aap late hain.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"jarib": {
+"id": "rg_24",
+"npc": "ranga",
+"hi": "जरीब चौकी। धीरज का इम्तिहान, रोज़ चालीस बार।",
+"ro": "Jarib Chowki. Dheeraj ka imtihaan, roz chaalis baar.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"collector": {
+"id": "rg_25",
+"npc": "ranga",
+"hi": "कलक्टरगंज। झाड़े रहो!",
+"ro": "Collectorganj. Jhaade raho!",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"kakadeo": {
+"id": "rg_26",
+"npc": "ranga",
+"hi": "काकादेव। यहाँ चाय भी सिलेबस में है।",
+"ro": "Kakadeo. Yahaan chai bhi syllabus mein hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"lalimli": {
+"id": "rg_27",
+"npc": "ranga",
+"hi": "लाल इमली। घड़ी देखिए, यादें मुफ़्त हैं।",
+"ro": "Lal Imli. Ghadi dekhiye, yaadein muft hain.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"jajmau": {
+"id": "rg_28",
+"npc": "ranga",
+"hi": "जाजमऊ। जूता यहीं से चला है।",
+"ro": "Jajmau. Joota yahin se chala hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"barrage": {
+"id": "rg_29",
+"npc": "ranga",
+"hi": "गंगा बैराज। हवा खाइए, सेल्फ़ी सँभालिए।",
+"ro": "Ganga Barrage. Hawa khaiye, selfie sambhaaliye.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"moolganj": {
+"id": "rg_30",
+"npc": "ranga",
+"hi": "मूलगंज। अंदर जाना आसान है, निकलना आपकी क़िस्मत।",
+"ro": "Moolganj. Andar jaana aasaan hai, nikalna aapki kismat.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"green": {
+"id": "rg_31",
+"npc": "ranga",
+"hi": "ग्रीन पार्क। ग्यारह खेलते हैं, बाकी सब सिखाते हैं।",
+"ro": "Green Park. Gyaarah khelte hain, baaki sab sikhaate hain.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"naveen": {
+"id": "rg_32",
+"npc": "ranga",
+"hi": "नवीन मार्केट। दाम आधा बोलिए, फिर भी हार जाएँगे।",
+"ro": "Naveen Market. Daam aadha boliye, phir bhi haar jaayenge.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"birhana": {
+"id": "rg_33",
+"npc": "ranga",
+"hi": "बिरहाना रोड। नाक आगे चलती है, आप पीछे।",
+"ro": "Birhana Road. Naak aage chalti hai, aap peechhe.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"central": {
+"id": "rg_34",
+"npc": "ranga",
+"hi": "कानपुर सेंट्रल। गाड़ी आती है, समय बाद में आता है।",
+"ro": "Kanpur Central. Gaadi aati hai, samay baad mein aata hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"bada": {
+"id": "rg_35",
+"npc": "ranga",
+"hi": "बड़ा चौराहा। नाम बड़ा है, जगह ढूँढ लीजिए।",
+"ro": "Bada Chauraha. Naam bada hai, jagah dhoondh leejiye.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"parade": {
+"id": "rg_36",
+"npc": "ranga",
+"hi": "परेड। यहाँ सब मिलता है, बस पार्किंग नहीं।",
+"ro": "Parade. Yahaan sab milta hai, bas parking nahin.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"iit": {
+"id": "rg_37",
+"npc": "ranga",
+"hi": "आईआईटी। शांति रखिए, यहाँ दिमाग़ चल रहा है।",
+"ro": "IIT. Shaanti rakhiye, yahaan dimaag chal raha hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"benajhabar": {
+"id": "rg_38",
+"npc": "ranga",
+"hi": "मोती झील। मोती मत ढूँढिए, प्रेमी मिलेंगे।",
+"ro": "Moti Jheel. Moti mat dhoondhiye, premi milenge.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"gumti": {
+"id": "rg_39",
+"npc": "ranga",
+"hi": "गुमटी नंबर पाँच। एक से चार कहाँ हैं, मत पूछिए।",
+"ro": "Gumti Number Paanch. Ek se chaar kahaan hain, mat poochhiye.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"sarsaiya": {
+"id": "rg_40",
+"npc": "ranga",
+"hi": "सरसैया घाट। आवाज़ धीमी, आरती होने वाली है।",
+"ro": "Sarsaiya Ghat. Aawaaz dheemi, aarti hone waali hai.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"zoo": {
+"id": "rg_41",
+"npc": "ranga",
+"hi": "चिड़ियाघर। अंदर वाले आपको देखने आए हैं।",
+"ro": "Chidiyaghar. Andar waale aapko dekhne aaye hain.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+},
+"swadeshi": {
+"id": "rg_42",
+"npc": "ranga",
+"hi": "स्वदेशी मिल। भोंपू चुप है, यादें बोलती हैं।",
+"ro": "Swadeshi Mill. Bhonpu chup hai, yaadein bolti hain.",
+"gender": "m",
+"mood": "showman",
+"spice": 0
+}
+}
+}

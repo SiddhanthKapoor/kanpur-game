@@ -1,0 +1,3581 @@
+{
+ "units": "metres, y up, front = -Z, right = +X, origin on the ground (cars: footprint centre; two/three-wheelers: about mid wheelbase; tractor: between tractor axles)",
+ "conventions": {
+  "wheels": "origin at hub, axle on local X. Rolling forward = negative rotation.x. Front car wheels steer with rotation.y (use rotation order YXZ)",
+  "steer": "two/three-wheelers: set nodes.steer.rotation.y (positive = left). Its parent steer_axis already carries the rake, so steer rests at 0; wheel_f, handlebar, hand_l, hand_r hang under it",
+  "steering_wheel": "cars/bus/truck/tractor: has a rest tilt about X. Use node.rotateY(delta) or restQuaternion * yaw (positive = left)",
+  "crank": "cycle and cycle rickshaw: rotation.x like the wheels; counter-rotate pedal_l / pedal_r by the same angle. Wheel turns crank_ratio times per crank turn",
+  "needle_speed": "motorcycle (0-120 km/h) and hatch800 (0-140): rests at the 0 mark. Angle = 270deg * v/max, clockwise as the rider sees it: rotateY(-angle) from the rest quaternion",
+  "cam_fp": "eye point, looks along -Z",
+  "trailer": "tractor only: rotation.y about the hitch; child node load can be hidden for an empty trolley"
+ },
+ "materials": {
+  "paint": "white base: tint with material.color",
+  "trim": "atlas for everything else",
+  "glass": "alpha blend",
+  "light_head": "",
+  "light_tail": "",
+  "light_ind": "set emissive on the three light_* materials; clone per instance state",
+  "note": "COLOR_0 holds baked ambient occlusion. LOD1 files have one mesh with only paint + trim; use the lights table for glow sprites"
+ },
+ "vehicles": {
+  "cycle": {
+   "kind": "two",
+   "wheelbase": 1.16,
+   "track": 0,
+   "length": 1.921,
+   "width": 0.605,
+   "height": 1.057,
+   "crank_ratio": 2.47,
+   "file": "cycle.glb",
+   "lod1": null,
+   "tris": 12273,
+   "bytes": 755628,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -0.3024,
+     -0.004,
+     -0.939
+    ],
+    "max": [
+     0.3024,
+     1.0573,
+     0.9823
+    ]
+   },
+   "name": "Roadster cycle",
+   "role": "player",
+   "mass_kg": 20,
+   "seat_height": 0.95,
+   "wheel_radius": 0.355,
+   "wheel_width": 0.038,
+   "paint_colors": [
+    "#141517",
+    "#5a1216",
+    "#123a22",
+    "#1a2f5c"
+   ],
+   "measured": {
+    "length": 1.921,
+    "width": 0.605,
+    "height": 1.057,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -0.58,
+   "axle_rear_z": 0.58,
+   "wheels": [
+    "wheel_f",
+    "wheel_r"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1"
+   ],
+   "lights": {
+    "light_head_l": [
+     0.0,
+     0.9389,
+     -0.4127
+    ],
+    "light_tail_l": [
+     0.0,
+     0.48,
+     0.98
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steer_axis": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.8881,
+      -0.2978
+     ]
+    },
+    "steer": {
+     "parent": "steer_axis",
+     "pos": [
+      0.0,
+      0.8881,
+      -0.2978
+     ]
+    },
+    "hand_r": {
+     "parent": "steer",
+     "pos": [
+      0.285,
+      1.0462,
+      -0.1162
+     ]
+    },
+    "hand_l": {
+     "parent": "steer",
+     "pos": [
+      -0.285,
+      1.0462,
+      -0.1162
+     ]
+    },
+    "light_head_l": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.9389,
+      -0.4127
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.48,
+      0.98
+     ]
+    },
+    "wheel_f": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.355,
+      -0.58
+     ]
+    },
+    "wheel_r": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.355,
+      0.58
+     ]
+    },
+    "crank": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.288,
+      0.115
+     ]
+    },
+    "pedal_r": {
+     "parent": "crank",
+     "pos": [
+      0.133,
+      0.123,
+      0.115
+     ]
+    },
+    "foot_r": {
+     "parent": "pedal_r",
+     "pos": [
+      0.133,
+      0.138,
+      0.115
+     ]
+    },
+    "pedal_l": {
+     "parent": "crank",
+     "pos": [
+      -0.133,
+      0.453,
+      0.115
+     ]
+    },
+    "foot_l": {
+     "parent": "pedal_l",
+     "pos": [
+      -0.133,
+      0.468,
+      0.115
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.955,
+      0.37
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.8,
+      0.64
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.52,
+      0.12
+     ]
+    }
+   }
+  },
+  "motorcycle": {
+   "kind": "two",
+   "wheelbase": 1.235,
+   "track": 0,
+   "length": 1.894,
+   "width": 0.843,
+   "height": 1.211,
+   "file": "motorcycle.glb",
+   "lod1": null,
+   "tris": 16450,
+   "bytes": 1090736,
+   "primitives": 12,
+   "bounds": {
+    "min": [
+     -0.4217,
+     -0.004,
+     -0.9215
+    ],
+    "max": [
+     0.4217,
+     1.211,
+     0.9722
+    ]
+   },
+   "name": "100cc commuter motorcycle",
+   "role": "player",
+   "mass_kg": 112,
+   "seat_height": 0.8,
+   "wheel_radius": 0.3,
+   "wheel_width": 0.08,
+   "paint_colors": [
+    "#0d0d0f",
+    "#7d0f14",
+    "#0f2450",
+    "#3a3d40"
+   ],
+   "measured": {
+    "length": 1.894,
+    "width": 0.843,
+    "height": 1.211,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -0.6175,
+   "axle_rear_z": 0.6175,
+   "wheels": [
+    "wheel_f",
+    "wheel_r"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1"
+   ],
+   "lights": {
+    "light_head_l": [
+     0.0,
+     0.822,
+     -0.512
+    ],
+    "light_tail_l": [
+     0.0,
+     0.748,
+     0.905
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steer_axis": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.8392,
+      -0.3095
+     ]
+    },
+    "steer": {
+     "parent": "steer_axis",
+     "pos": [
+      0.0,
+      0.8392,
+      -0.3095
+     ]
+    },
+    "hand_r": {
+     "parent": "steer",
+     "pos": [
+      0.3124,
+      1.0387,
+      -0.1911
+     ]
+    },
+    "hand_l": {
+     "parent": "steer",
+     "pos": [
+      -0.3124,
+      1.0387,
+      -0.1911
+     ]
+    },
+    "light_head_l": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.822,
+      -0.512
+     ]
+    },
+    "dials": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.992,
+      -0.305
+     ]
+    },
+    "needle_speed": {
+     "parent": "dials",
+     "pos": [
+      -0.0386,
+      0.9944,
+      -0.3032
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.748,
+      0.905
+     ]
+    },
+    "wheel_f": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.3,
+      -0.6175
+     ]
+    },
+    "wheel_r": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.3,
+      0.6175
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      0.18,
+      0.335,
+      0.8
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.19,
+      0.315,
+      0.03
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      -0.19,
+      0.315,
+      0.03
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.8,
+      0.25
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.845,
+      0.58
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.42,
+      0.08
+     ]
+    }
+   }
+  },
+  "hatch800": {
+   "kind": "car",
+   "wheelbase": 2.175,
+   "track": 1.215,
+   "length": 3.47,
+   "width": 1.753,
+   "height": 1.451,
+   "rhd": true,
+   "file": "hatch800.glb",
+   "lod1": null,
+   "tris": 21288,
+   "bytes": 1175888,
+   "primitives": 12,
+   "bounds": {
+    "min": [
+     -0.8767,
+     -0.0025,
+     -1.7255
+    ],
+    "max": [
+     0.8767,
+     1.451,
+     1.7445
+    ]
+   },
+   "name": "Old small hatchback",
+   "role": "player",
+   "mass_kg": 665,
+   "seat_height": 0.5,
+   "wheel_radius": 0.262,
+   "wheel_width": 0.15,
+   "paint_colors": [
+    "#c9ccd0",
+    "#f1efe9",
+    "#8f1418",
+    "#2a4a7c",
+    "#6f8fae",
+    "#1f5a46"
+   ],
+   "measured": {
+    "length": 3.47,
+    "width": 1.753,
+    "height": 1.451,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -1.0125,
+   "axle_rear_z": 1.1625,
+   "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2",
+    "seat_pax3"
+   ],
+   "lights": {
+    "light_head_l": [
+     -0.505,
+     0.6,
+     -1.6775
+    ],
+    "light_head_r": [
+     0.505,
+     0.6,
+     -1.6775
+    ],
+    "light_tail_l": [
+     -0.57,
+     0.655,
+     1.6775
+    ],
+    "light_tail_r": [
+     0.57,
+     0.655,
+     1.6775
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      -0.36,
+      0.228,
+      1.7175
+     ]
+    },
+    "wheel_fl": {
+     "parent": "root",
+     "pos": [
+      -0.6075,
+      0.262,
+      -1.0125
+     ]
+    },
+    "wheel_fr": {
+     "parent": "root",
+     "pos": [
+      0.6075,
+      0.262,
+      -1.0125
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.6075,
+      0.262,
+      1.1625
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.6075,
+      0.262,
+      1.1625
+     ]
+    },
+    "needle_speed": {
+     "parent": "body",
+     "pos": [
+      0.3012,
+      0.9068,
+      -0.4716
+     ]
+    },
+    "steering_wheel": {
+     "parent": "body",
+     "pos": [
+      0.335,
+      0.835,
+      -0.325
+     ]
+    },
+    "hand_l": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.15,
+      0.8624,
+      -0.3372
+     ]
+    },
+    "hand_r": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.52,
+      0.8624,
+      -0.3372
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.335,
+      0.52,
+      0.14
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      0.235,
+      0.27,
+      -0.64
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.435,
+      0.27,
+      -0.64
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.335,
+      1.155,
+      0.13
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.335,
+      0.52,
+      0.14
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.315,
+      0.54,
+      0.95
+     ]
+    },
+    "seat_pax3": {
+     "parent": "body",
+     "pos": [
+      -0.315,
+      0.54,
+      0.95
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      -0.505,
+      0.6,
+      -1.6775
+     ]
+    },
+    "light_head_r": {
+     "parent": "body",
+     "pos": [
+      0.505,
+      0.6,
+      -1.6775
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -0.57,
+      0.655,
+      1.6775
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      0.57,
+      0.655,
+      1.6775
+     ]
+    }
+   }
+  },
+  "scooter": {
+   "kind": "two",
+   "wheelbase": 1.24,
+   "track": 0,
+   "length": 1.81,
+   "width": 0.764,
+   "height": 1.2,
+   "file": "scooter.glb",
+   "lod1": "scooter_lod1.glb",
+   "tris": 3132,
+   "bytes": 256708,
+   "primitives": 9,
+   "bounds": {
+    "min": [
+     -0.3818,
+     0.0004,
+     -0.84
+    ],
+    "max": [
+     0.3818,
+     1.2,
+     0.97
+    ]
+   },
+   "lod1_tris": 906,
+   "name": "Gearless scooter",
+   "role": "traffic",
+   "mass_kg": 108,
+   "seat_height": 0.76,
+   "wheel_radius": 0.22,
+   "wheel_width": 0.09,
+   "paint_colors": [
+    "#e9e7e2",
+    "#8a1a1c",
+    "#23272d",
+    "#1f3f7a",
+    "#8d9196",
+    "#6b4a2c"
+   ],
+   "measured": {
+    "length": 1.81,
+    "width": 0.764,
+    "height": 1.2,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -0.62,
+   "axle_rear_z": 0.62,
+   "wheels": [
+    "wheel_f",
+    "wheel_r"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1"
+   ],
+   "lights": {
+    "light_head_l": [
+     0.0,
+     0.94,
+     -0.3582
+    ],
+    "light_tail_l": [
+     0.0,
+     0.655,
+     0.96
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steer_axis": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.7347,
+      -0.3075
+     ]
+    },
+    "steer": {
+     "parent": "steer_axis",
+     "pos": [
+      0.0,
+      0.7347,
+      -0.3075
+     ]
+    },
+    "light_head_l": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.94,
+      -0.3582
+     ]
+    },
+    "hand_l": {
+     "parent": "steer",
+     "pos": [
+      -0.3,
+      1.012,
+      -0.0982
+     ]
+    },
+    "hand_r": {
+     "parent": "steer",
+     "pos": [
+      0.3,
+      1.012,
+      -0.0982
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.655,
+      0.96
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      0.15,
+      0.3,
+      0.88
+     ]
+    },
+    "wheel_f": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.22,
+      -0.62
+     ]
+    },
+    "wheel_r": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.22,
+      0.62
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.76,
+      0.22
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.785,
+      0.6
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      -0.11,
+      0.31,
+      -0.2
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.11,
+      0.31,
+      -0.2
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.38,
+      0.12
+     ]
+    }
+   }
+  },
+  "bike": {
+   "kind": "two",
+   "wheelbase": 1.235,
+   "track": 0,
+   "length": 1.89,
+   "width": 0.847,
+   "height": 1.211,
+   "file": "bike.glb",
+   "lod1": "bike_lod1.glb",
+   "tris": 5950,
+   "bytes": 604440,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -0.4234,
+     0.0031,
+     -0.9175
+    ],
+    "max": [
+     0.4234,
+     1.211,
+     0.9721
+    ]
+   },
+   "lod1_tris": 1164,
+   "name": "100cc bike (traffic)",
+   "role": "traffic",
+   "mass_kg": 112,
+   "seat_height": 0.8,
+   "wheel_radius": 0.3,
+   "wheel_width": 0.08,
+   "paint_colors": [
+    "#0d0d0f",
+    "#7d0f14",
+    "#0f2450",
+    "#3a3d40"
+   ],
+   "measured": {
+    "length": 1.89,
+    "width": 0.847,
+    "height": 1.211,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -0.6175,
+   "axle_rear_z": 0.6175,
+   "wheels": [
+    "wheel_f",
+    "wheel_r"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1"
+   ],
+   "lights": {
+    "light_head_l": [
+     0.0,
+     0.822,
+     -0.512
+    ],
+    "light_tail_l": [
+     0.0,
+     0.748,
+     0.905
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steer_axis": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.8392,
+      -0.3095
+     ]
+    },
+    "steer": {
+     "parent": "steer_axis",
+     "pos": [
+      0.0,
+      0.8392,
+      -0.3095
+     ]
+    },
+    "hand_r": {
+     "parent": "steer",
+     "pos": [
+      0.3124,
+      1.0387,
+      -0.1911
+     ]
+    },
+    "hand_l": {
+     "parent": "steer",
+     "pos": [
+      -0.3124,
+      1.0387,
+      -0.1911
+     ]
+    },
+    "light_head_l": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.822,
+      -0.512
+     ]
+    },
+    "dials": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.992,
+      -0.305
+     ]
+    },
+    "needle_speed": {
+     "parent": "dials",
+     "pos": [
+      -0.0386,
+      0.9944,
+      -0.3032
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.748,
+      0.905
+     ]
+    },
+    "wheel_f": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.3,
+      -0.6175
+     ]
+    },
+    "wheel_r": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.3,
+      0.6175
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      0.18,
+      0.335,
+      0.8
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.19,
+      0.315,
+      0.03
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      -0.19,
+      0.315,
+      0.03
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.8,
+      0.25
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.845,
+      0.58
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.42,
+      0.08
+     ]
+    }
+   }
+  },
+  "auto": {
+   "kind": "three",
+   "wheelbase": 2.0,
+   "track": 1.04,
+   "length": 2.609,
+   "width": 1.509,
+   "height": 1.71,
+   "file": "auto.glb",
+   "lod1": "auto_lod1.glb",
+   "tris": 3718,
+   "bytes": 309540,
+   "primitives": 10,
+   "bounds": {
+    "min": [
+     -0.7545,
+     0.0,
+     -1.2608
+    ],
+    "max": [
+     0.7545,
+     1.71,
+     1.3478
+    ]
+   },
+   "lod1_tris": 1028,
+   "name": "CNG auto-rickshaw",
+   "role": "traffic",
+   "mass_kg": 390,
+   "seat_height": 0.735,
+   "wheel_radius": 0.205,
+   "wheel_width": 0.1,
+   "paint_colors": [
+    "#14713a",
+    "#14713a",
+    "#0f5e30",
+    "#1c1c1c"
+   ],
+   "measured": {
+    "length": 2.609,
+    "width": 1.509,
+    "height": 1.71,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -1.04,
+   "axle_rear_z": 0.96,
+   "wheels": [
+    "wheel_f",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2",
+    "seat_pax3"
+   ],
+   "lights": {
+    "light_head_l": [
+     0.0,
+     0.8,
+     -1.24
+    ],
+    "light_tail_l": [
+     -0.48,
+     0.74,
+     1.325
+    ],
+    "light_tail_r": [
+     0.48,
+     0.74,
+     1.325
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steer_axis": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.7328,
+      -0.7503
+     ]
+    },
+    "steer": {
+     "parent": "steer_axis",
+     "pos": [
+      0.0,
+      0.7328,
+      -0.7503
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.8,
+      -1.24
+     ]
+    },
+    "hand_l": {
+     "parent": "steer",
+     "pos": [
+      -0.26,
+      1.0489,
+      -0.5483
+     ]
+    },
+    "hand_r": {
+     "parent": "steer",
+     "pos": [
+      0.26,
+      1.0489,
+      -0.5483
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -0.48,
+      0.74,
+      1.325
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      0.48,
+      0.74,
+      1.325
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      0.35,
+      0.3,
+      1.3
+     ]
+    },
+    "wheel_f": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.205,
+      -1.04
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.52,
+      0.205,
+      0.96
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.52,
+      0.205,
+      0.96
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.735,
+      -0.04
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.34,
+      0.68,
+      0.86
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.68,
+      0.86
+     ]
+    },
+    "seat_pax3": {
+     "parent": "body",
+     "pos": [
+      0.34,
+      0.68,
+      0.86
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      -0.14,
+      0.37,
+      -0.48
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.14,
+      0.37,
+      -0.48
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.33,
+      -0.1
+     ]
+    }
+   }
+  },
+  "erickshaw": {
+   "kind": "three",
+   "wheelbase": 2.06,
+   "track": 0.84,
+   "length": 2.755,
+   "width": 1.146,
+   "height": 1.79,
+   "pax_facing": "pax3 and pax4 sit facing backwards",
+   "file": "erickshaw.glb",
+   "lod1": "erickshaw_lod1.glb",
+   "tris": 3630,
+   "bytes": 341208,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -0.5731,
+     0.0,
+     -1.375
+    ],
+    "max": [
+     0.5731,
+     1.79,
+     1.38
+    ]
+   },
+   "lod1_tris": 898,
+   "name": "E-rickshaw",
+   "role": "traffic",
+   "mass_kg": 340,
+   "seat_height": 0.67,
+   "wheel_radius": 0.235,
+   "wheel_width": 0.085,
+   "paint_colors": [
+    "#b3141b",
+    "#1546a0",
+    "#0f7a3c",
+    "#b3141b",
+    "#d8d4c8"
+   ],
+   "measured": {
+    "length": 2.755,
+    "width": 1.146,
+    "height": 1.79,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -1.14,
+   "axle_rear_z": 0.92,
+   "wheels": [
+    "wheel_f",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2",
+    "seat_pax3",
+    "seat_pax4"
+   ],
+   "lights": {
+    "light_head_l": [
+     0.0,
+     0.7932,
+     -1.0121
+    ],
+    "light_tail_l": [
+     -0.38,
+     0.52,
+     1.33
+    ],
+    "light_tail_r": [
+     0.38,
+     0.52,
+     1.33
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steer_axis": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.78,
+      -0.8417
+     ]
+    },
+    "steer": {
+     "parent": "steer_axis",
+     "pos": [
+      0.0,
+      0.78,
+      -0.8417
+     ]
+    },
+    "light_head_l": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.7932,
+      -1.0121
+     ]
+    },
+    "hand_l": {
+     "parent": "steer",
+     "pos": [
+      -0.32,
+      1.0136,
+      -0.6738
+     ]
+    },
+    "hand_r": {
+     "parent": "steer",
+     "pos": [
+      0.32,
+      1.0136,
+      -0.6738
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -0.38,
+      0.52,
+      1.33
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      0.38,
+      0.52,
+      1.33
+     ]
+    },
+    "wheel_f": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.235,
+      -1.14
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.42,
+      0.235,
+      0.92
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.42,
+      0.235,
+      0.92
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.67,
+      -0.2
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.21,
+      0.67,
+      1.02
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.21,
+      0.67,
+      1.02
+     ]
+    },
+    "seat_pax3": {
+     "parent": "body",
+     "pos": [
+      -0.21,
+      0.67,
+      0.16
+     ]
+    },
+    "seat_pax4": {
+     "parent": "body",
+     "pos": [
+      0.21,
+      0.67,
+      0.16
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      -0.16,
+      0.36,
+      -0.6
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.16,
+      0.36,
+      -0.6
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.28,
+      -0.24
+     ]
+    }
+   }
+  },
+  "tempo": {
+   "kind": "three",
+   "wheelbase": 2.31,
+   "track": 1.22,
+   "length": 3.575,
+   "width": 1.709,
+   "height": 1.887,
+   "pax_facing": "pax3-5 face right (+x), pax6-8 face left (-x): longitudinal benches",
+   "file": "tempo.glb",
+   "lod1": "tempo_lod1.glb",
+   "tris": 4051,
+   "bytes": 333780,
+   "primitives": 10,
+   "bounds": {
+    "min": [
+     -0.8545,
+     0.0,
+     -1.7202
+    ],
+    "max": [
+     0.8545,
+     1.887,
+     1.855
+    ]
+   },
+   "lod1_tris": 1051,
+   "name": "Shared tempo",
+   "role": "traffic",
+   "mass_kg": 780,
+   "seat_height": 0.835,
+   "wheel_radius": 0.255,
+   "wheel_width": 0.12,
+   "paint_colors": [
+    "#14713a",
+    "#1c4f9c",
+    "#14713a",
+    "#0f5e30"
+   ],
+   "measured": {
+    "length": 3.575,
+    "width": 1.709,
+    "height": 1.887,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -1.255,
+   "axle_rear_z": 1.055,
+   "wheels": [
+    "wheel_f",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2",
+    "seat_pax3",
+    "seat_pax4",
+    "seat_pax5",
+    "seat_pax6",
+    "seat_pax7",
+    "seat_pax8"
+   ],
+   "lights": {
+    "light_head_l": [
+     -0.42,
+     0.76,
+     -1.585
+    ],
+    "light_head_r": [
+     0.42,
+     0.76,
+     -1.585
+    ],
+    "light_tail_l": [
+     -0.63,
+     0.9,
+     1.685
+    ],
+    "light_tail_r": [
+     0.63,
+     0.9,
+     1.685
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steer_axis": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.9084,
+      -1.0006
+     ]
+    },
+    "steer": {
+     "parent": "steer_axis",
+     "pos": [
+      0.0,
+      0.9084,
+      -1.0006
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      -0.42,
+      0.76,
+      -1.585
+     ]
+    },
+    "light_head_r": {
+     "parent": "body",
+     "pos": [
+      0.42,
+      0.76,
+      -1.585
+     ]
+    },
+    "hand_l": {
+     "parent": "steer",
+     "pos": [
+      -0.3,
+      1.2467,
+      -0.8141
+     ]
+    },
+    "hand_r": {
+     "parent": "steer",
+     "pos": [
+      0.3,
+      1.2467,
+      -0.8141
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -0.63,
+      0.9,
+      1.685
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      0.63,
+      0.9,
+      1.685
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      -0.5,
+      0.32,
+      1.645
+     ]
+    },
+    "wheel_f": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.255,
+      -1.255
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.61,
+      0.255,
+      1.055
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.61,
+      0.255,
+      1.055
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.835,
+      -0.34
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.38,
+      0.835,
+      -0.34
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.38,
+      0.835,
+      -0.34
+     ]
+    },
+    "seat_pax3": {
+     "parent": "body",
+     "pos": [
+      -0.5,
+      0.79,
+      0.3
+     ]
+    },
+    "seat_pax4": {
+     "parent": "body",
+     "pos": [
+      -0.5,
+      0.79,
+      0.75
+     ]
+    },
+    "seat_pax5": {
+     "parent": "body",
+     "pos": [
+      -0.5,
+      0.79,
+      1.2
+     ]
+    },
+    "seat_pax6": {
+     "parent": "body",
+     "pos": [
+      0.5,
+      0.79,
+      0.3
+     ]
+    },
+    "seat_pax7": {
+     "parent": "body",
+     "pos": [
+      0.5,
+      0.79,
+      0.75
+     ]
+    },
+    "seat_pax8": {
+     "parent": "body",
+     "pos": [
+      0.5,
+      0.79,
+      1.2
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      -0.22,
+      0.47,
+      -0.74
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.22,
+      0.47,
+      -0.74
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.45,
+      -0.42
+     ]
+    }
+   }
+  },
+  "cyclerickshaw": {
+   "kind": "three",
+   "wheelbase": 1.45,
+   "track": 0.95,
+   "length": 2.315,
+   "width": 1.04,
+   "height": 1.754,
+   "crank_ratio": 2.2,
+   "file": "cyclerickshaw.glb",
+   "lod1": "cyclerickshaw_lod1.glb",
+   "tris": 4301,
+   "bytes": 398644,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -0.52,
+     0.0005,
+     -1.185
+    ],
+    "max": [
+     0.52,
+     1.7543,
+     1.13
+    ]
+   },
+   "lod1_tris": 1154,
+   "name": "Cycle rickshaw",
+   "role": "traffic",
+   "mass_kg": 85,
+   "seat_height": 0.93,
+   "wheel_radius": 0.355,
+   "wheel_width": 0.04,
+   "paint_colors": [
+    "#0e5a34",
+    "#8f1418",
+    "#1b4fa0",
+    "#1a1a1a"
+   ],
+   "measured": {
+    "length": 2.315,
+    "width": 1.04,
+    "height": 1.754,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -0.83,
+   "axle_rear_z": 0.62,
+   "wheels": [
+    "wheel_f",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2"
+   ],
+   "lights": {
+    "light_tail_l": [
+     0.0,
+     0.49,
+     1.05
+    ],
+    "light_head_l": [
+     0.0,
+     0.9,
+     -0.6
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steer_axis": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.8881,
+      -0.5478
+     ]
+    },
+    "steer": {
+     "parent": "steer_axis",
+     "pos": [
+      0.0,
+      0.8881,
+      -0.5478
+     ]
+    },
+    "hand_l": {
+     "parent": "steer",
+     "pos": [
+      -0.288,
+      1.0659,
+      -0.4227
+     ]
+    },
+    "hand_r": {
+     "parent": "steer",
+     "pos": [
+      0.288,
+      1.0659,
+      -0.4227
+     ]
+    },
+    "wheel_f": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.355,
+      -0.83
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.475,
+      0.355,
+      0.62
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.475,
+      0.355,
+      0.62
+     ]
+    },
+    "crank": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.3,
+      -0.13
+     ]
+    },
+    "pedal_r": {
+     "parent": "crank",
+     "pos": [
+      0.133,
+      0.135,
+      -0.13
+     ]
+    },
+    "foot_r": {
+     "parent": "pedal_r",
+     "pos": [
+      0.133,
+      0.15,
+      -0.13
+     ]
+    },
+    "pedal_l": {
+     "parent": "crank",
+     "pos": [
+      -0.133,
+      0.465,
+      -0.13
+     ]
+    },
+    "foot_l": {
+     "parent": "pedal_l",
+     "pos": [
+      -0.133,
+      0.48,
+      -0.13
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.49,
+      1.05
+     ]
+    },
+    "light_head_l": {
+     "parent": "steer",
+     "pos": [
+      0.0,
+      0.9,
+      -0.6
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.93,
+      0.1
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.19,
+      0.895,
+      0.72
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.19,
+      0.895,
+      0.72
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.48,
+      -0.1
+     ]
+    }
+   }
+  },
+  "sedan": {
+   "kind": "car",
+   "wheelbase": 2.45,
+   "track": 1.5,
+   "length": 4.035,
+   "width": 2.058,
+   "height": 1.52,
+   "rhd": true,
+   "file": "sedan.glb",
+   "lod1": "sedan_lod1.glb",
+   "tris": 5949,
+   "bytes": 381712,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -1.029,
+     0.001,
+     -2.0195
+    ],
+    "max": [
+     1.029,
+     1.5197,
+     2.0155
+    ]
+   },
+   "lod1_tris": 1168,
+   "name": "Compact sedan",
+   "role": "traffic",
+   "mass_kg": 890,
+   "seat_height": 0.56,
+   "wheel_radius": 0.305,
+   "wheel_width": 0.185,
+   "paint_colors": [
+    "#f2f2f0",
+    "#c4c7ca",
+    "#6e7276",
+    "#7d1a1c",
+    "#1f2a44"
+   ],
+   "measured": {
+    "length": 4.035,
+    "width": 2.058,
+    "height": 1.52,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -1.1975,
+   "axle_rear_z": 1.2525,
+   "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2",
+    "seat_pax3"
+   ],
+   "lights": {
+    "light_head_l": [
+     -0.62,
+     0.76,
+     -1.9675
+    ],
+    "light_head_r": [
+     0.62,
+     0.76,
+     -1.9675
+    ],
+    "light_tail_l": [
+     -0.7,
+     0.91,
+     1.9675
+    ],
+    "light_tail_r": [
+     0.7,
+     0.91,
+     1.9675
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steering_wheel": {
+     "parent": "body",
+     "pos": [
+      0.37,
+      0.96,
+      -0.52
+     ]
+    },
+    "hand_l": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.185,
+      0.987,
+      -0.5332
+     ]
+    },
+    "hand_r": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.555,
+      0.987,
+      -0.5332
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.37,
+      0.56,
+      0.12
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      0.27,
+      0.31,
+      -0.66
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.47,
+      0.31,
+      -0.66
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.37,
+      1.23,
+      0.1
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.37,
+      0.56,
+      0.12
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.36,
+      0.58,
+      0.92
+     ]
+    },
+    "seat_pax3": {
+     "parent": "body",
+     "pos": [
+      -0.36,
+      0.58,
+      0.92
+     ]
+    },
+    "wheel_fl": {
+     "parent": "root",
+     "pos": [
+      -0.75,
+      0.305,
+      -1.1975
+     ]
+    },
+    "wheel_fr": {
+     "parent": "root",
+     "pos": [
+      0.75,
+      0.305,
+      -1.1975
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.75,
+      0.305,
+      1.2525
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.75,
+      0.305,
+      1.2525
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      -0.62,
+      0.76,
+      -1.9675
+     ]
+    },
+    "light_head_r": {
+     "parent": "body",
+     "pos": [
+      0.62,
+      0.76,
+      -1.9675
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -0.7,
+      0.91,
+      1.9675
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      0.7,
+      0.91,
+      1.9675
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      -0.45,
+      0.25,
+      1.9975
+     ]
+    }
+   }
+  },
+  "tallboy": {
+   "kind": "car",
+   "wheelbase": 2.4,
+   "track": 1.295,
+   "length": 3.635,
+   "width": 1.828,
+   "height": 1.685,
+   "rhd": true,
+   "file": "tallboy.glb",
+   "lod1": "tallboy_lod1.glb",
+   "tris": 5950,
+   "bytes": 380384,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -0.9141,
+     0.001,
+     -1.8195
+    ],
+    "max": [
+     0.9141,
+     1.6849,
+     1.8155
+    ]
+   },
+   "lod1_tris": 1162,
+   "name": "Tall-boy hatchback",
+   "role": "traffic",
+   "mass_kg": 870,
+   "seat_height": 0.66,
+   "wheel_radius": 0.281,
+   "wheel_width": 0.15,
+   "paint_colors": [
+    "#c9ccd0",
+    "#f1f0ec",
+    "#8c8f94",
+    "#6d1518",
+    "#2b4a86",
+    "#a99a7e"
+   ],
+   "measured": {
+    "length": 3.635,
+    "width": 1.828,
+    "height": 1.685,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -1.1075,
+   "axle_rear_z": 1.2925,
+   "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2",
+    "seat_pax3"
+   ],
+   "lights": {
+    "light_head_l": [
+     -0.53,
+     0.73,
+     -1.7775
+    ],
+    "light_head_r": [
+     0.53,
+     0.73,
+     -1.7775
+    ],
+    "light_tail_l": [
+     -0.6,
+     0.83,
+     1.7775
+    ],
+    "light_tail_r": [
+     0.6,
+     0.83,
+     1.7775
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steering_wheel": {
+     "parent": "body",
+     "pos": [
+      0.34,
+      1.03,
+      -0.56
+     ]
+    },
+    "hand_l": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.155,
+      1.057,
+      -0.5732
+     ]
+    },
+    "hand_r": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.525,
+      1.057,
+      -0.5732
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.34,
+      0.66,
+      0.02
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      0.24,
+      0.41,
+      -0.76
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.44,
+      0.41,
+      -0.76
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.34,
+      1.36,
+      0.0
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.34,
+      0.66,
+      0.02
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.33,
+      0.68,
+      0.88
+     ]
+    },
+    "seat_pax3": {
+     "parent": "body",
+     "pos": [
+      -0.33,
+      0.68,
+      0.88
+     ]
+    },
+    "wheel_fl": {
+     "parent": "root",
+     "pos": [
+      -0.6475,
+      0.281,
+      -1.1075
+     ]
+    },
+    "wheel_fr": {
+     "parent": "root",
+     "pos": [
+      0.6475,
+      0.281,
+      -1.1075
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.6475,
+      0.281,
+      1.2925
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.6475,
+      0.281,
+      1.2925
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      -0.53,
+      0.73,
+      -1.7775
+     ]
+    },
+    "light_head_r": {
+     "parent": "body",
+     "pos": [
+      0.53,
+      0.73,
+      -1.7775
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -0.6,
+      0.83,
+      1.7775
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      0.6,
+      0.83,
+      1.7775
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      -0.4,
+      0.25,
+      1.7975
+     ]
+    }
+   }
+  },
+  "suv": {
+   "kind": "car",
+   "wheelbase": 2.68,
+   "track": 1.42,
+   "length": 4.246,
+   "width": 2.088,
+   "height": 1.912,
+   "rhd": true,
+   "file": "suv.glb",
+   "lod1": "suv_lod1.glb",
+   "tris": 5949,
+   "bytes": 403340,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -1.0441,
+     0.0012,
+     -2.072
+    ],
+    "max": [
+     1.0441,
+     1.912,
+     2.174
+    ]
+   },
+   "lod1_tris": 1164,
+   "name": "Boxy SUV",
+   "role": "traffic",
+   "mass_kg": 1615,
+   "seat_height": 0.86,
+   "wheel_radius": 0.352,
+   "wheel_width": 0.215,
+   "paint_colors": [
+    "#f1f0ec",
+    "#c6c8ca",
+    "#7a6f60",
+    "#4c5156",
+    "#6d1518"
+   ],
+   "measured": {
+    "length": 4.246,
+    "width": 2.088,
+    "height": 1.912,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -1.3,
+   "axle_rear_z": 1.38,
+   "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2",
+    "seat_pax3"
+   ],
+   "lights": {
+    "light_head_l": [
+     -0.55,
+     0.83,
+     -2.0
+    ],
+    "light_head_r": [
+     0.55,
+     0.83,
+     -2.0
+    ],
+    "light_tail_l": [
+     -0.76,
+     0.85,
+     2.0
+    ],
+    "light_tail_r": [
+     0.76,
+     0.85,
+     2.0
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "steering_wheel": {
+     "parent": "body",
+     "pos": [
+      0.38,
+      1.11,
+      -0.34
+     ]
+    },
+    "hand_l": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.195,
+      1.137,
+      -0.3532
+     ]
+    },
+    "hand_r": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.565,
+      1.137,
+      -0.3532
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.38,
+      0.86,
+      0.18
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      0.28,
+      0.61,
+      -0.6
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.48,
+      0.61,
+      -0.6
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.38,
+      1.56,
+      0.16
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.38,
+      0.86,
+      0.18
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.38,
+      0.88,
+      0.98
+     ]
+    },
+    "seat_pax3": {
+     "parent": "body",
+     "pos": [
+      -0.38,
+      0.88,
+      0.98
+     ]
+    },
+    "wheel_fl": {
+     "parent": "root",
+     "pos": [
+      -0.71,
+      0.352,
+      -1.3
+     ]
+    },
+    "wheel_fr": {
+     "parent": "root",
+     "pos": [
+      0.71,
+      0.352,
+      -1.3
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.71,
+      0.352,
+      1.38
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.71,
+      0.352,
+      1.38
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      -0.55,
+      0.83,
+      -2.0
+     ]
+    },
+    "light_head_r": {
+     "parent": "body",
+     "pos": [
+      0.55,
+      0.83,
+      -2.0
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -0.76,
+      0.85,
+      2.0
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      0.76,
+      0.85,
+      2.0
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      -0.6,
+      0.38,
+      1.88
+     ]
+    }
+   }
+  },
+  "bus": {
+   "kind": "heavy",
+   "wheelbase": 5.58,
+   "track": 2.05,
+   "length": 10.748,
+   "width": 3.098,
+   "height": 3.258,
+   "rhd": true,
+   "door": "left side, y(forward) 1.66..2.48",
+   "file": "bus.glb",
+   "lod1": "bus_lod1.glb",
+   "tris": 5538,
+   "bytes": 633144,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -1.549,
+     0.0014,
+     -5.368
+    ],
+    "max": [
+     1.549,
+     3.258,
+     5.38
+    ]
+   },
+   "lod1_tris": 1166,
+   "name": "UP state bus",
+   "role": "traffic",
+   "mass_kg": 9800,
+   "seat_height": 1.4,
+   "wheel_radius": 0.51,
+   "wheel_width": 0.26,
+   "paint_colors": [
+    "#d9560f",
+    "#d9560f",
+    "#1c4f9c",
+    "#b3141b"
+   ],
+   "measured": {
+    "length": 10.748,
+    "width": 3.098,
+    "height": 3.258,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -3.28,
+   "axle_rear_z": 2.3,
+   "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1",
+    "seat_pax2",
+    "seat_pax3",
+    "seat_pax4",
+    "seat_pax5",
+    "seat_pax6",
+    "seat_pax7",
+    "seat_pax8",
+    "seat_pax9",
+    "seat_pax10"
+   ],
+   "lights": {
+    "light_head_l": [
+     -0.83,
+     0.98,
+     -5.34
+    ],
+    "light_head_r": [
+     0.83,
+     0.98,
+     -5.34
+    ],
+    "light_tail_l": [
+     -1.11,
+     1.24,
+     5.34
+    ],
+    "light_tail_r": [
+     1.11,
+     1.24,
+     5.34
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      -0.83,
+      0.98,
+      -5.34
+     ]
+    },
+    "light_head_r": {
+     "parent": "body",
+     "pos": [
+      0.83,
+      0.98,
+      -5.34
+     ]
+    },
+    "steering_wheel": {
+     "parent": "body",
+     "pos": [
+      0.72,
+      1.52,
+      -4.33
+     ]
+    },
+    "hand_l": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.48,
+      1.5385,
+      -4.3536
+     ]
+    },
+    "hand_r": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.96,
+      1.5385,
+      -4.3536
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -1.11,
+      1.24,
+      5.34
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      1.11,
+      1.24,
+      5.34
+     ]
+    },
+    "wheel_fl": {
+     "parent": "root",
+     "pos": [
+      -1.025,
+      0.51,
+      -3.28
+     ]
+    },
+    "wheel_fr": {
+     "parent": "root",
+     "pos": [
+      1.025,
+      0.51,
+      -3.28
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.975,
+      0.51,
+      2.3
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.975,
+      0.51,
+      2.3
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      0.9,
+      0.42,
+      5.3
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.72,
+      1.4,
+      -3.84
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      0.6,
+      0.98,
+      -4.43
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.86,
+      0.98,
+      -4.43
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.72,
+      2.12,
+      -3.9
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.76,
+      1.37,
+      4.65
+     ]
+    },
+    "seat_pax2": {
+     "parent": "body",
+     "pos": [
+      0.76,
+      1.37,
+      4.65
+     ]
+    },
+    "seat_pax3": {
+     "parent": "body",
+     "pos": [
+      -0.76,
+      1.37,
+      3.185
+     ]
+    },
+    "seat_pax4": {
+     "parent": "body",
+     "pos": [
+      0.76,
+      1.37,
+      3.185
+     ]
+    },
+    "seat_pax5": {
+     "parent": "body",
+     "pos": [
+      -0.76,
+      1.37,
+      1.72
+     ]
+    },
+    "seat_pax6": {
+     "parent": "body",
+     "pos": [
+      0.76,
+      1.37,
+      1.72
+     ]
+    },
+    "seat_pax7": {
+     "parent": "body",
+     "pos": [
+      -0.76,
+      1.37,
+      0.255
+     ]
+    },
+    "seat_pax8": {
+     "parent": "body",
+     "pos": [
+      0.76,
+      1.37,
+      0.255
+     ]
+    },
+    "seat_pax9": {
+     "parent": "body",
+     "pos": [
+      -0.76,
+      1.37,
+      -1.21
+     ]
+    },
+    "seat_pax10": {
+     "parent": "body",
+     "pos": [
+      0.76,
+      1.37,
+      -1.21
+     ]
+    }
+   }
+  },
+  "truck": {
+   "kind": "heavy",
+   "wheelbase": 4.75,
+   "track": 1.98,
+   "length": 8.5,
+   "width": 2.978,
+   "height": 3.28,
+   "rhd": true,
+   "file": "truck.glb",
+   "lod1": "truck_lod1.glb",
+   "tris": 5119,
+   "bytes": 686292,
+   "primitives": 11,
+   "bounds": {
+    "min": [
+     -1.4891,
+     0.0015,
+     -4.33
+    ],
+    "max": [
+     1.4891,
+     3.28,
+     4.17
+    ]
+   },
+   "lod1_tris": 1126,
+   "name": "Painted goods truck",
+   "role": "traffic",
+   "mass_kg": 9500,
+   "seat_height": 1.5,
+   "wheel_radius": 0.52,
+   "wheel_width": 0.27,
+   "paint_colors": [
+    "#c8481a",
+    "#c8481a",
+    "#1c4f9c",
+    "#14713a",
+    "#8f1418"
+   ],
+   "measured": {
+    "length": 8.5,
+    "width": 2.978,
+    "height": 3.28,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -2.83,
+   "axle_rear_z": 1.92,
+   "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1"
+   ],
+   "lights": {
+    "light_head_l": [
+     -0.86,
+     1.12,
+     -4.1
+    ],
+    "light_head_r": [
+     0.86,
+     1.12,
+     -4.1
+    ],
+    "light_tail_l": [
+     -1.02,
+     0.92,
+     4.16
+    ],
+    "light_tail_r": [
+     1.02,
+     0.92,
+     4.16
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      -0.86,
+      1.12,
+      -4.1
+     ]
+    },
+    "light_head_r": {
+     "parent": "body",
+     "pos": [
+      0.86,
+      1.12,
+      -4.1
+     ]
+    },
+    "steering_wheel": {
+     "parent": "body",
+     "pos": [
+      0.58,
+      1.72,
+      -3.45
+     ]
+    },
+    "hand_l": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.34,
+      1.7401,
+      -3.4723
+     ]
+    },
+    "hand_r": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.82,
+      1.7401,
+      -3.4723
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -1.02,
+      0.92,
+      4.16
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      1.02,
+      0.92,
+      4.16
+     ]
+    },
+    "wheel_fl": {
+     "parent": "root",
+     "pos": [
+      -0.99,
+      0.52,
+      -2.83
+     ]
+    },
+    "wheel_fr": {
+     "parent": "root",
+     "pos": [
+      0.99,
+      0.52,
+      -2.83
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.95,
+      0.52,
+      1.92
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.95,
+      0.52,
+      1.92
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      -0.7,
+      0.5,
+      -0.08
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.58,
+      1.5,
+      -2.57
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.58,
+      1.5,
+      -2.57
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      0.46,
+      1.0,
+      -3.58
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.72,
+      1.0,
+      -3.58
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.58,
+      2.2,
+      -2.72
+     ]
+    }
+   }
+  },
+  "tractor": {
+   "kind": "tractor",
+   "trailer_mass": 1600,
+   "wheelbase": 1.96,
+   "track": 1.32,
+   "wheel_r_front": 0.37,
+   "wheel_r_trailer": 0.42,
+   "length": 7.155,
+   "width": 2.02,
+   "height": 2.013,
+   "origin": "midpoint between the tractor axles; the trolley trails behind and pivots on node trailer (rotation.y)",
+   "file": "tractor.glb",
+   "lod1": "tractor_lod1.glb",
+   "tris": 5950,
+   "bytes": 469316,
+   "primitives": 15,
+   "bounds": {
+    "min": [
+     -1.01,
+     -0.033,
+     -1.63
+    ],
+    "max": [
+     1.01,
+     2.0134,
+     5.525
+    ]
+   },
+   "lod1_tris": 1162,
+   "name": "Tractor with trolley",
+   "role": "traffic",
+   "mass_kg": 2100,
+   "seat_height": 1.12,
+   "wheel_radius": 0.66,
+   "wheel_width": 0.34,
+   "paint_colors": [
+    "#a81a18",
+    "#1c4f9c",
+    "#1f6b34",
+    "#a81a18"
+   ],
+   "measured": {
+    "length": 7.155,
+    "width": 2.02,
+    "height": 2.013,
+    "note": "includes mirrors, bumpers, handlebars"
+   },
+   "axle_front_z": -0.98,
+   "axle_rear_z": 0.98,
+   "wheels": [
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "wheel_tl",
+    "wheel_tr"
+   ],
+   "seats": [
+    "seat_driver",
+    "seat_pax1"
+   ],
+   "lights": {
+    "light_head_l": [
+     -0.29,
+     1.12,
+     -1.45
+    ],
+    "light_head_r": [
+     0.29,
+     1.12,
+     -1.45
+    ],
+    "light_tail_l": [
+     -0.62,
+     1.1,
+     1.63
+    ],
+    "light_tail_r": [
+     0.62,
+     1.1,
+     1.63
+    ]
+   },
+   "nodes": {
+    "body": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "light_head_l": {
+     "parent": "body",
+     "pos": [
+      -0.29,
+      1.12,
+      -1.45
+     ]
+    },
+    "light_head_r": {
+     "parent": "body",
+     "pos": [
+      0.29,
+      1.12,
+      -1.45
+     ]
+    },
+    "steering_wheel": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.48,
+      0.2
+     ]
+    },
+    "hand_l": {
+     "parent": "steering_wheel",
+     "pos": [
+      -0.2,
+      1.4985,
+      0.1764
+     ]
+    },
+    "hand_r": {
+     "parent": "steering_wheel",
+     "pos": [
+      0.2,
+      1.4985,
+      0.1764
+     ]
+    },
+    "wheel_fl": {
+     "parent": "root",
+     "pos": [
+      -0.6,
+      0.37,
+      -0.98
+     ]
+    },
+    "wheel_fr": {
+     "parent": "root",
+     "pos": [
+      0.6,
+      0.37,
+      -0.98
+     ]
+    },
+    "wheel_rl": {
+     "parent": "root",
+     "pos": [
+      -0.66,
+      0.66,
+      0.98
+     ]
+    },
+    "wheel_rr": {
+     "parent": "root",
+     "pos": [
+      0.66,
+      0.66,
+      0.98
+     ]
+    },
+    "trailer": {
+     "parent": "root",
+     "pos": [
+      0.0,
+      0.5,
+      1.74
+     ]
+    },
+    "wheel_tl": {
+     "parent": "trailer",
+     "pos": [
+      -0.8,
+      0.42,
+      4.39
+     ]
+    },
+    "wheel_tr": {
+     "parent": "trailer",
+     "pos": [
+      0.8,
+      0.42,
+      4.39
+     ]
+    },
+    "load": {
+     "parent": "trailer",
+     "pos": [
+      0.0,
+      0.5,
+      1.74
+     ]
+    },
+    "light_tail_l": {
+     "parent": "body",
+     "pos": [
+      -0.62,
+      1.1,
+      1.63
+     ]
+    },
+    "light_tail_r": {
+     "parent": "body",
+     "pos": [
+      0.62,
+      1.1,
+      1.63
+     ]
+    },
+    "exhaust": {
+     "parent": "body",
+     "pos": [
+      0.2,
+      2.0,
+      -0.7
+     ]
+    },
+    "seat_driver": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.12,
+      0.84
+     ]
+    },
+    "foot_l": {
+     "parent": "body",
+     "pos": [
+      -0.36,
+      0.66,
+      0.05
+     ]
+    },
+    "foot_r": {
+     "parent": "body",
+     "pos": [
+      0.36,
+      0.66,
+      0.05
+     ]
+    },
+    "cam_fp": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      1.78,
+      0.78
+     ]
+    },
+    "seat_pax1": {
+     "parent": "body",
+     "pos": [
+      -0.62,
+      1.42,
+      0.98
+     ]
+    },
+    "hitch": {
+     "parent": "body",
+     "pos": [
+      0.0,
+      0.5,
+      1.74
+     ]
+    }
+   }
+  }
+ }
+}

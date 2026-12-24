@@ -1,0 +1,424 @@
+{
+ "version": 1,
+ "station": {
+  "hi": "रेडियो भौकाल, चार सौ बीस एफएम",
+  "ro": "Radio Bhaukaal 420 FM",
+  "note": "Fictional station; 420 FM is not a real broadcast frequency."
+ },
+ "rj": {
+  "name": "RJ Labhed",
+  "hi": "आरजे लभेड़",
+  "gender": "m"
+ },
+ "links": [
+  {
+   "id": "radio_link_01",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "नमस्कार कानपुर! आप सुन रहे हैं रेडियो भौकाल, चार सौ बीस एफएम, और हम हैं आरजे लभेड़। काम कुछ नहीं है, पर बोलने का पैसा मिलता है।",
+   "ro": "Namaskaar Kanpur! Aap sun rahe hain Radio Bhaukaal, chaar sau bees FM, aur hum hain RJ Labhed. Kaam kuchh nahin hai, par bolne ka paisa milta hai.",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 11
+  },
+  {
+   "id": "radio_link_02",
+   "when": "morning",
+   "speaker": "rj",
+   "hi": "सुप्रभात! सूरज निकल आया है, दूध वाला निकल चुका है, और आप अभी भी रजाई में हैं। उठो गुरु, मोती झील आपके पेट का इंतज़ार कर रही है।",
+   "ro": "Suprabhaat! Sooraj nikal aaya hai, doodh waala nikal chuka hai, aur aap abhi bhi razaai mein hain. Utho guru, Moti Jheel aapke pet ka intezaar kar rahi hai.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 12
+  },
+  {
+   "id": "radio_link_03",
+   "when": "morning",
+   "speaker": "rj",
+   "hi": "आज का ट्रैफिक अपडेट: घंटाघर जाम, मूलगंज जाम, जरीब चौकी फाटक बंद। जो निकल गए हैं उनको शुभकामना, जो नहीं निकले, वो समझदार हैं।",
+   "ro": "Aaj ka traffic update: Ghantaghar jaam, Moolganj jaam, Jarib Chowki phaatak band. Jo nikal gaye hain unko shubhkaamna, jo nahin nikle, wo samajhdaar hain.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 10
+  },
+  {
+   "id": "radio_link_04",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "एक श्रोता ने पूछा है, लेन ड्राइविंग का होता है? भइया, लेन वो सफेद लाइन है जिसके ऊपर हम चलते हैं।",
+   "ro": "Ek shrota ne poochha hai, lane driving ka hota hai? Bhaiya, lane wo safed line hai jiske oopar hum chalte hain.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 9
+  },
+  {
+   "id": "radio_link_05",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "आज का ज्ञान: कंटाप थप्पड़ नहीं होता। थप्पड़ गाल पे पड़ता है, कंटाप कान के नीचे। और बचपन याद आ जाता है।",
+   "ro": "Aaj ka gyaan: kantaap thappad nahin hota. Thappad gaal pe padta hai, kantaap kaan ke neeche. Aur bachpan yaad aa jaata hai.",
+   "mood": "calm",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 11
+  },
+  {
+   "id": "radio_link_06",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "लोग पूछते हैं, भौकाल का मतलब का है? जेब में बीस रुपये, और चाल ऐसी जैसे शहर अपना हो।",
+   "ro": "Log poochhte hain, bhaukaal ka matlab ka hai? Jeb mein bees rupaye, aur chaal aisi jaise shehar apna ho.",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 9
+  },
+  {
+   "id": "radio_link_07",
+   "when": "day",
+   "speaker": "rj",
+   "hi": "काकादेव वालों, ये गाना आपके लिए नहीं है। आप पढ़ो। बाकी सब सुनो।",
+   "ro": "Kakadeo waalon, ye gaana aapke liye nahin hai. Aap padho. Baaki sab suno.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 5
+  },
+  {
+   "id": "radio_link_08",
+   "when": "day",
+   "speaker": "rj",
+   "hi": "काकादेव से रिंकू ने मैसेज भेजा है, 'भइया, मोटिवेशन दे दो।' रिंकू, फोन नीचे रखो। यही मोटिवेशन है।",
+   "ro": "Kakadeo se Rinku ne message bheja hai, 'Bhaiya, motivation de do.' Rinku, phone neeche rakho. Yahi motivation hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 8
+  },
+  {
+   "id": "radio_link_09",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "लाल इमली के सामने से निकलो तो घड़ी को एक बार देख लेना। वो मिल सिर्फ कंबल नहीं बनाती थी, इस शहर की सुबह बनाती थी।",
+   "ro": "Lal Imli ke saamne se niklo to ghadi ko ek baar dekh lena. Wo mill sirf kambal nahin banaati thi, is shehar ki subah banaati thi.",
+   "mood": "calm",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 11
+  },
+  {
+   "id": "radio_link_10",
+   "when": "evening",
+   "speaker": "rj",
+   "hi": "शाम हो गई है। बताशे वाले भइया ठेला लगा चुके हैं। डाइट वाले लोग कृपया दूसरी गली से निकलें।",
+   "ro": "Shaam ho gayi hai. Bataashe waale bhaiya thela laga chuke hain. Diet waale log kripya doosri gali se niklein.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 8
+  },
+  {
+   "id": "radio_link_11",
+   "when": "evening",
+   "speaker": "rj",
+   "hi": "बैराज पे इत्ती भीड़ है कि गंगा जी भी सोच रही हैं, मैगी खाने आए हैं या हमसे मिलने।",
+   "ro": "Barrage pe itti bheed hai ki Ganga ji bhi soch rahi hain, Maggi khaane aaye hain ya hamse milne.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 8
+  },
+  {
+   "id": "radio_link_12",
+   "when": "night",
+   "speaker": "rj",
+   "hi": "रात के साथी हैं आप, और हम हैं आरजे लभेड़। सड़क खाली है, कुत्ते ड्यूटी पे हैं, चाय अभी मिल जाएगी। आराम से चलाइए, घर कहीं नहीं जा रहा।",
+   "ro": "Raat ke saathi hain aap, aur hum hain RJ Labhed. Sadak khaali hai, kutte duty pe hain, chai abhi mil jaayegi. Aaraam se chalaaiye, ghar kahin nahin ja raha.",
+   "mood": "calm",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 12
+  },
+  {
+   "id": "radio_link_13",
+   "when": "night",
+   "speaker": "rj",
+   "hi": "कोहरा इत्ता है कि हमको अपना माइक नहीं दिख रहा। गाड़ी धीरे चलाओ, डिपर मारो, और सामने वाले को भी इंसान समझो।",
+   "ro": "Kohra itta hai ki hamko apna mic nahin dikh raha. Gaadi dheere chalao, dipper maaro, aur saamne waale ko bhi insaan samjho.",
+   "mood": "scared",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 9
+  },
+  {
+   "id": "radio_link_14",
+   "when": "rain",
+   "speaker": "rj",
+   "hi": "बारिश हो रही है। जिनके मोहल्ले में पानी भर गया है उनको बधाई, आपका घर अब रिवर-फेसिंग है। किराया बढ़ा दीजिए।",
+   "ro": "Baarish ho rahi hai. Jinke mohalle mein paani bhar gaya hai unko badhaai, aapka ghar ab river-facing hai. Kiraaya badha dijiye.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 9
+  },
+  {
+   "id": "radio_link_15",
+   "when": "rain",
+   "speaker": "rj",
+   "hi": "पकौड़ी, चाय और बहाना। ऑफिस में बोलो गाड़ी बंद हो गई। गाड़ी नहीं है? तो बोलो, पड़ोसी की बंद हो गई।",
+   "ro": "Pakaudi, chai aur bahaana. Office mein bolo gaadi band ho gayi. Gaadi nahin hai? To bolo, padosi ki band ho gayi.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 9
+  },
+  {
+   "id": "radio_link_16",
+   "when": "power_cut",
+   "speaker": "rj",
+   "hi": "जिनके यहाँ लाइट गई है, वो हमको सुन रहे हैं बैटरी से। जिनके यहाँ आ रही है, वो आवाज कम रखें, नज़र लग जाएगी।",
+   "ro": "Jinke yahaan light gayi hai, wo hamko sun rahe hain battery se. Jinke yahaan aa rahi hai, wo aawaaz kam rakhein, nazar lag jaayegi.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 10
+  },
+  {
+   "id": "radio_link_17",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "फरमाइश आई है गोविंद नगर से बिट्टन आंटी की। बोली हैं गाना कोई भी चलाओ, पर बगल वाली मिश्राइन को मत सुनाना।",
+   "ro": "Farmaaish aayi hai Govind Nagar se Bittan aunty ki. Boli hain gaana koi bhi chalao, par bagal waali Mishraain ko mat sunaana.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 9
+  },
+  {
+   "id": "radio_link_18",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "होली का ऐलान! बाकी देश रंग धो चुका है, हम अभी शुरू हुए हैं। गंगा मेला तक सफेद कपड़ा पहनना आपकी अपनी ज़िम्मेदारी है।",
+   "ro": "Holi ka ailaan! Baaki desh rang dho chuka hai, hum abhi shuru hue hain. Ganga Mela tak safed kapda pehenna aapki apni zimmedaari hai.",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 10
+  },
+  {
+   "id": "radio_link_19",
+   "when": "day",
+   "speaker": "rj",
+   "hi": "ग्रीन पार्क में मैच है! जिनके पास टिकट है वो अंदर जाएँ, जिनके पास नहीं है वो पौवा भाई को ढूँढें, और पौवा भाई खुद टिकट ढूँढ रहे हैं।",
+   "ro": "Green Park mein match hai! Jinke paas ticket hai wo andar jaayein, jinke paas nahin hai wo Pauwa bhai ko dhoondhein, aur Pauwa bhai khud ticket dhoondh rahe hain.",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 12
+  },
+  {
+   "id": "radio_link_20",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "आज का विज्ञापन: भौकाल पान मसाला। खाने से कुछ नहीं होता। सच में कुछ नहीं होता, बस दाँत जाते हैं।",
+   "ro": "Aaj ka vigyaapan: Bhaukaal Pan Masala. Khaane se kuchh nahin hota. Sach mein kuchh nahin hota, bas daant jaate hain.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 8
+  },
+  {
+   "id": "radio_link_21",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "थूकने से पहले सोचिए। वो दीवार किसी ने रंगी है, वो सड़क किसी ने झाड़ी है। गला साफ करना है तो गाना गा लीजिए।",
+   "ro": "Thookne se pehle sochiye. Wo deewar kisi ne rangi hai, wo sadak kisi ne jhaadi hai. Gala saaf karna hai to gaana ga lijiye.",
+   "mood": "calm",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 10
+  },
+  {
+   "id": "radio_link_22",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "हेलमेट कोहनी पे नहीं, सर पे पहनो भइया। कोहनी का इलाज सस्ता है।",
+   "ro": "Helmet kohni pe nahin, sar pe pehno bhaiya. Kohni ka ilaaj sasta hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 8
+  },
+  {
+   "id": "radio_link_23",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "आज का सवाल: गुमटी नंबर पाँच है, तो एक से चार कहाँ हैं? सही जवाब वाले को मिलेगा एक समोसा। समोसा भी वहीं मिलेगा, ढूँढ लीजिए।",
+   "ro": "Aaj ka sawaal: Gumti number paanch hai, to ek se chaar kahaan hain? Sahi jawaab waale ko milega ek samosa. Samosa bhi wahin milega, dhoondh lijiye.",
+   "mood": "cheerful",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 11
+  },
+  {
+   "id": "radio_link_24",
+   "when": "evening",
+   "speaker": "rj",
+   "hi": "शादी का सीज़न है। फूफा जी लोग कृपया नाराज़ होने का समय पहले से बुक करा लें, भीड़ ज़्यादा है।",
+   "ro": "Shaadi ka season hai. Phupha ji log kripya naaraaz hone ka samay pehle se book kara lein, bheed zyada hai.",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 8
+  },
+  {
+   "id": "radio_link_25",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "किसी साले ने हमाए स्टूडियो के आगे गाड़ी लगा दी है। नंबर प्लेट पे लिखा है 'प्यार से'। प्यार से ही बोल रहे हैं, हटा लो।",
+   "ro": "Kisi saale ne hamaaye studio ke aage gaadi laga di hai. Number plate pe likha hai 'pyaar se'. Pyaar se hi bol rahe hain, hata lo.",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 1,
+   "est_seconds": 11
+  },
+  {
+   "id": "radio_link_26",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "जो कानपुर छोड़ के बंबई, बैंगलोर, दिल्ली चले गए, ये गाना उनके लिए। भइया, यहाँ सब वैसा ही है। गड्ढा भी। आ जाओ कभी।",
+   "ro": "Jo Kanpur chhod ke Bambai, Bangalore, Dilli chale gaye, ye gaana unke liye. Bhaiya, yahaan sab waisa hi hai. Gaddha bhi. Aa jao kabhi.",
+   "mood": "proud",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 10
+  },
+  {
+   "id": "radio_link_27",
+   "when": "any",
+   "speaker": "rj",
+   "hi": "चलते-चलते, सब लोग एक साथ बोलो, शीशा नीचे करके: झाड़े रहो कलट्टरगंज!",
+   "ro": "Chalte-chalte, sab log ek saath bolo, sheesha neeche karke: jhaade raho Collectorganj!",
+   "mood": "excited",
+   "gender": "m",
+   "spice": 0,
+   "est_seconds": 5
+  }
+ ],
+ "news": [
+  {
+   "id": "radio_news_01",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। मूलगंज चौराहे पर सांड़ ने ढाई घंटे तक यातायात संभाला। चश्मदीदों के अनुसार पहली बार सब कतार में थे।",
+   "ro": "News flash. Moolganj chauraahe par saand ne dhaai ghante tak yaataayaat sambhaala. Chashmadeedon ke anusaar pehli baar sab kataar mein the.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 9
+  },
+  {
+   "id": "radio_news_02",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। पनकी में बंदर ने मोबाइल छीना, और मालिक की प्रोफाइल फोटो बदल दी। लाइक पहले से ज़्यादा आए हैं।",
+   "ro": "News flash. Panki mein bandar ne mobile chheena, aur maalik ki profile photo badal di. Like pehle se zyada aaye hain.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 9
+  },
+  {
+   "id": "radio_news_03",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। एक सड़क का उद्घाटन हुआ। सड़क की तलाश जारी है।",
+   "ro": "News flash. Ek sadak ka udghaatan hua. Sadak ki talaash jaari hai.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 5
+  },
+  {
+   "id": "radio_news_04",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। वार्ड चार सौ बीस के गप्पू भइया ने गड्ढे में बैठ कर धरना दिया। गड्ढा गहरा था, धरना अभी जारी माना जा रहा है।",
+   "ro": "News flash. Ward chaar sau bees ke Gappu bhaiya ne gaddhe mein baith kar dharna diya. Gaddha gehra tha, dharna abhi jaari maana ja raha hai.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 11
+  },
+  {
+   "id": "radio_news_05",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। काकादेव में एक छात्र ने पूरी नींद ली। कोचिंग संस्थानों ने इसे चिंताजनक बताया है।",
+   "ro": "News flash. Kakadeo mein ek chhaatr ne poori neend li. Coaching sansthaanon ne ise chintaajanak bataaya hai.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 7
+  },
+  {
+   "id": "radio_news_06",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। सेंट्रल पर एक ट्रेन समय से आ गई। यात्री तैयार नहीं थे, ट्रेन खाली चली गई।",
+   "ro": "News flash. Central par ek train samay se aa gayi. Yaatri taiyaar nahin the, train khaali chali gayi.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 8
+  },
+  {
+   "id": "radio_news_07",
+   "when": "power_cut",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। बिजली विभाग ने बताया है कि बिजली गई नहीं है, बस टहलने निकली है।",
+   "ro": "News flash. Bijli vibhaag ne bataaya hai ki bijli gayi nahin hai, bas tehelne nikli hai.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 7
+  },
+  {
+   "id": "radio_news_08",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। शादी में लड्डू कम पड़ने पर फूफा जी तीसरी बार नाराज़। समझौता वार्ता रसगुल्लों के साथ जारी।",
+   "ro": "News flash. Shaadi mein laddu kam padne par phupha ji teesri baar naaraaz. Samjhauta vaarta rasgullon ke saath jaari.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 8
+  },
+  {
+   "id": "radio_news_09",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "मौसम। आज धूप रहेगी, या बादल, या दोनों। छाता रख लें, चश्मा भी, और थोड़ा भौकाल।",
+   "ro": "Mausam. Aaj dhoop rahegi, ya baadal, ya donon. Chhaata rakh lein, chashma bhi, aur thoda bhaukaal.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 7
+  },
+  {
+   "id": "radio_news_10",
+   "when": "any",
+   "speaker": "newsreader",
+   "hi": "न्यूज़ फ्लैश। बाज़ार में टीटू भौकाली की बुलेट का पेट्रोल खतम हो गया। भीड़ ने धक्का लगाया, भौकाल को भी।",
+   "ro": "News flash. Baazaar mein Titu Bhaukaali ki Bullet ka petrol khatam ho gaya. Bheed ne dhakka lagaaya, bhaukaal ko bhi.",
+   "mood": "calm",
+   "gender": "f",
+   "spice": 0,
+   "est_seconds": 8
+  }
+ ]
+}

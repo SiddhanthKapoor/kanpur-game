@@ -1,0 +1,47 @@
+{
+ "note": "Checked 23 Dec 2026. Kanpur items: Wikipedia 'Kanpur', 'Kanpur Metro', 'Shyamlal Gupta'; PIB release 1785815. The rest is school textbook knowledge. a = index of the right answer.",
+ "school": [
+  {"q": "Kanpur stands on the bank of which river?", "o": ["Ganga", "Yamuna", "Gomti"], "a": 0},
+  {"q": "Kanpur was called the Manchester of which place?", "o": ["The East", "The Moon", "Unnao"], "a": 0},
+  {"q": "In which year was IIT Kanpur set up?", "o": ["1947", "1959", "1984"], "a": 1},
+  {"q": "The first stretch of Kanpur Metro ran from IIT Kanpur to...", "o": ["Motijheel", "Jajmau", "Bithoor"], "a": 0},
+  {"q": "In which year did Kanpur Metro open?", "o": ["2011", "2021", "Next year, for sure"], "a": 1},
+  {"q": "What is Green Park in Kanpur famous for?", "o": ["Cricket", "Dinosaurs", "Free parking"], "a": 0},
+  {"q": "What is the station code of Kanpur Central?", "o": ["KNP", "CNB", "LATE"], "a": 1},
+  {"q": "Number plates from Kanpur Nagar start with...", "o": ["UP 32", "UP 78", "UP 16"], "a": 1},
+  {"q": "Which leader is linked with the 1857 revolt in Kanpur?", "o": ["Nana Saheb", "Tipu Sultan", "Akbar"], "a": 0},
+  {"q": "Which Kanpur poet wrote 'Vijayi Vishwa Tiranga Pyara'?", "o": ["Shyamlal Gupta 'Parshad'", "Mirza Ghalib", "Tulsidas"], "a": 0},
+  {"q": "Which town near Kanpur has Brahmavart Ghat?", "o": ["Bithoor", "Noida", "Jhansi"], "a": 0},
+  {"q": "Which goods made Kanpur the 'Leather City'?", "o": ["Shoes, belts and saddles", "Umbrellas", "Paper boats"], "a": 0},
+  {"q": "Which is the largest planet of the solar system?", "o": ["Saturn", "Jupiter", "Earth"], "a": 1},
+  {"q": "The angles of a triangle add up to...", "o": ["90 degrees", "180 degrees", "360 degrees"], "a": 1},
+  {"q": "What is 15% of 200?", "o": ["15", "30", "45"], "a": 1},
+  {"q": "Which gas do plants take in to make food?", "o": ["Oxygen", "Carbon dioxide", "LPG"], "a": 1},
+  {"q": "Na is the symbol of which element?", "o": ["Nitrogen", "Sodium", "Nahin pata"], "a": 1},
+  {"q": "What is the capital of Uttar Pradesh?", "o": ["Lucknow", "Kanpur, obviously", "Agra"], "a": 0},
+  {"q": "Who wrote the novel Godan?", "o": ["Premchand", "Kabir", "R. K. Narayan"], "a": 0},
+  {"q": "On which date did the Constitution of India come into force?", "o": ["15 August 1947", "26 January 1950", "2 October 1950"], "a": 1}
+ ],
+ "small": [
+  {"q": "How many legs do two cows have?", "o": ["6", "8", "Depends on the traffic"], "a": 1},
+  {"q": "What comes after Wednesday?", "o": ["Thursday", "Sunday, please", "Tuesday"], "a": 0},
+  {"q": "7 times 8 is...", "o": ["54", "56", "78"], "a": 1},
+  {"q": "Which is the national animal of India?", "o": ["Tiger", "Cow on the road", "Lion"], "a": 0},
+  {"q": "How many colours does a rainbow have?", "o": ["5", "7", "12"], "a": 1},
+  {"q": "Which river flows past Kanpur?", "o": ["Ganga", "Kaveri", "The drain"], "a": 0},
+  {"q": "How many months have 31 days?", "o": ["6", "7", "12"], "a": 1},
+  {"q": "What do we call a baby dog?", "o": ["Kitten", "Puppy", "Calf"], "a": 1}
+ ],
+ "coaching": [
+  {"q": "A tempo starts from rest at 2 m/s2. Speed after 5 seconds?", "o": ["7 m/s", "10 m/s", "It is stuck at Rawatpur"], "a": 1},
+  {"q": "Force equals mass times...", "o": ["Acceleration", "Velocity", "Fees"], "a": 0},
+  {"q": "The unit of electric current is...", "o": ["Volt", "Ampere", "Power cut"], "a": 1},
+  {"q": "What is the derivative of x squared?", "o": ["x", "2x", "x cubed"], "a": 1},
+  {"q": "The pH of pure water at 25 degrees C is...", "o": ["1", "7", "14"], "a": 1},
+  {"q": "sin 30 degrees is...", "o": ["1/2", "1", "0"], "a": 0},
+  {"q": "Roots of x2 - 5x + 6 = 0 are...", "o": ["2 and 3", "1 and 6", "Not found"], "a": 0},
+  {"q": "How many electrons does a neutral carbon atom have?", "o": ["4", "6", "12"], "a": 1},
+  {"q": "The SI unit of power is...", "o": ["Watt", "Joule", "Setting"], "a": 0},
+  {"q": "log 1000 to the base 10 is...", "o": ["3", "10", "100"], "a": 0}
+ ]
+}

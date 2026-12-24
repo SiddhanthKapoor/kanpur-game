@@ -1,0 +1,1784 @@
+{
+ "version": 1,
+ "generated": "2026-12-23",
+ "how_to_read": "Hours are 0-24 local time and may be decimals. level is 0 free to 1 standing still. Every level is a game value, not a measurement. inferred:true means the hours, days and radius were set by us from the evidence in hours_evidence; the place comes from the source. cause joins the reported cause with a short description of the place.",
+ "hourly": {
+  "values": [0.1, 0.07, 0.05, 0.05, 0.07, 0.14, 0.28, 0.48, 0.7, 0.84, 0.92, 0.86, 0.82, 0.9, 0.88, 0.78, 0.8, 0.88, 0.98, 1.0, 0.9, 0.66, 0.4, 0.2],
+  "index": "hour that starts at 0..23",
+  "inferred": true,
+  "derivation": "No measured hourly count for Kanpur was found. Shape set by hand from: (1) the mobility plan, which finds no distinct morning or evening peak at most junctions, so the day is a broad plateau; (2) police check windows at the 14 busiest crossings, 10-11, 13:30-14:30 and 18-20; (3) 2026 school dismissals at 13:00, 13:30 and 14:00; (4) 2026 reports that pressure is highest in the morning and evening. Night values are a guess.",
+  "sources": [
+   {
+    "url": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+    "date": "2011-04-15"
+   },
+   {
+    "url": "https://www.tribuneindia.com/news/archive/nation/kanpur-police-launches-selfie-with-traffic-to-address-jams-185437",
+    "date": "2016-01-19"
+   },
+   {
+    "url": "https://www.etvbharat.com/hi/state/kanpur-to-deal-with-traffic-jams-timings-of-81-schools-were-changed-uttar-pradesh-news-ups26040101020",
+    "date": "2026-04-01"
+   },
+   {
+    "url": "https://www.patrika.com/kanpur-news/e-rickshaw-auto-traffic-jam-problem-20808047",
+    "date": "2026-08-05"
+   }
+  ]
+ },
+ "spots": [
+  {
+   "id": "tatmill",
+   "name": "Tatmill Chauraha",
+   "lat": 26.4486,
+   "lon": 80.34375,
+   "x": 2367,
+   "z": 2371,
+   "radius_m": 350,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [8, 10, 0.8],
+    [10, 11, 1],
+    [11, 13, 0.8],
+    [13, 14.5, 1],
+    [14.5, 18, 0.8],
+    [18, 20, 1],
+    [20, 21, 0.8]
+   ],
+   "cause": "Station, bus stand and GT Road traffic meet here; queue runs to Jhakarkati bridge and Afeem Kothi",
+   "source": "https://www.amritvichar.com/uttar-pradesh/kanpur/kanpur-traffic-jam-tatmill-rto-breath-analyzer-checking-drunk-drivers-challan/article-600177",
+   "source_date": "2026-11-25",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+     "date": "2025-03-27"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+     "date": "2025-12-02"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/450649/kanpur-the-elevated-road-built-from-ghantaghar-to-babupurwa-should",
+     "date": "2024-03-15"
+    },
+    {
+     "url": "https://knocksense.com/kanpur/14-enforcement-teams-deployed-at-major-intersections-in-kanpur",
+     "date": "2024-01-19"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says jammed through the day",
+   "coord_source": "OpenStreetMap road junction, matched by position"
+  },
+  {
+   "id": "jarib_chowki",
+   "name": "Jarib Chowki (GT Road x Kalpi Road, level crossing)",
+   "lat": 26.463,
+   "lon": 80.3227,
+   "x": 269,
+   "z": 776,
+   "radius_m": 350,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [8, 10, 0.8],
+    [10, 11, 1],
+    [11, 13, 0.8],
+    [13, 14.5, 1],
+    [14.5, 18, 0.8],
+    [18, 20, 1],
+    [20, 21, 0.8]
+   ],
+   "cause": "Railway gate closes 40 to 45 times a day, about 5 minutes each; flyover utility work in 2026",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/jaribchowki-underpass-stuck-due-to-non-receipt-of-railway-estimate-setu-nigam-claims-railway-did-not-respond-2024-07-18",
+   "source_date": "2024-07-18",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-jarib-chowki-bridge-utility-shifting-will-cost-48-crores-traffic-may-be-closed-for-a-month-2025-12-03",
+     "date": "2025-12-03"
+    },
+    {
+     "url": "https://parpanch.com/kanpur-the-traffic-jam-at-jarib-chowki-will-be-stopped-a-flyover-will-be-built-at-a-cost-of-rs-320-crore/",
+     "date": "2026-09-09"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+     "date": "2025-03-27"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+     "date": "2026-09-22"
+    },
+    {
+     "url": "https://www.etvbharat.com/hi/state/kanpur-to-deal-with-traffic-jams-timings-of-81-schools-were-changed-uttar-pradesh-news-ups26040101020",
+     "date": "2026-04-01"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "gate closures spread over the day",
+   "coord_source": "OpenStreetMap road junction, matched by position"
+  },
+  {
+   "id": "ghantaghar",
+   "name": "Ghantaghar (Kanpur Central side)",
+   "lat": 26.45638,
+   "lon": 80.34994,
+   "x": 2984,
+   "z": 1509,
+   "radius_m": 300,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [8, 10, 0.7],
+    [10, 11, 1],
+    [11, 13, 0.7],
+    [13, 14.5, 1],
+    [14.5, 18, 0.7],
+    [18, 20, 1],
+    [20, 21, 0.7]
+   ],
+   "cause": "E-rickshaws and autos waiting for station passengers, encroachment",
+   "source": "https://www.amritvichar.com/uttar-pradesh/kanpur/kanpur-traffic-jam-tatmill-rto-breath-analyzer-checking-drunk-drivers-challan/article-600177",
+   "source_date": "2026-11-25",
+   "more_sources": [
+    {
+     "url": "https://www.patrika.com/kanpur-news/e-rickshaw-auto-traffic-jam-problem-20808047",
+     "date": "2026-08-05"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+     "date": "2026-09-22"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+     "date": "2025-12-02"
+    },
+    {
+     "url": "https://knocksense.com/kanpur/14-enforcement-teams-deployed-at-major-intersections-in-kanpur",
+     "date": "2024-01-19"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says morning and evening",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "ramadevi",
+   "name": "Ramadevi Chauraha",
+   "lat": 26.4115,
+   "lon": 80.38675,
+   "x": 6652,
+   "z": 6482,
+   "radius_m": 350,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [8, 10, 0.75],
+    [10, 11, 1],
+    [11, 13, 0.75],
+    [13, 14.5, 1],
+    [14.5, 18, 0.75],
+    [18, 20, 1],
+    [20, 21, 0.75]
+   ],
+   "cause": "Unauthorised bus, e-bus, tempo and auto stands, carts, highway trucks",
+   "source": "https://www.amarujala.com/video/uttar-pradesh/kanpur/video-ramadevi-chauraha-bus-stand-operators-terrorize-traffic-jams-persist-throughout-the-day-2025-12-08",
+   "source_date": "2025-12-08",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/video/uttar-pradesh/kanpur/video-kanpur-massive-traffic-jam-at-ramadevi-intersection-traffic-police-personnel-nowhere-to-be-seen-2026-11-30",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-traffic-jam-from-ramadevi-to-bhauti-vehicles-seen-crawling-transporter-tweets-video-2026-08-04",
+     "date": "2026-08-04"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says jammed through the day; one report is of a Monday evening",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "jhakarkati",
+   "name": "Jhakarkati bus stand and bridge",
+   "lat": 26.45046,
+   "lon": 80.34023,
+   "x": 2016,
+   "z": 2165,
+   "radius_m": 280,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [8, 10, 0.7],
+    [10, 11, 0.95],
+    [11, 13, 0.7],
+    [13, 14.5, 0.95],
+    [14.5, 18, 0.7],
+    [18, 20, 0.95],
+    [20, 21, 0.7]
+   ],
+   "cause": "Buses load on the road; unauthorised stands",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-remove-illegal-stands-from-jhankarkati-bus-stand-trade-board-submitted-a-memorandum-to-dcp-traffic-2026-02-27",
+   "source_date": "2026-02-27",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+     "date": "2025-03-27"
+    },
+    {
+     "url": "https://www.amritvichar.com/uttar-pradesh/kanpur/kanpur-traffic-jam-tatmill-rto-breath-analyzer-checking-drunk-drivers-challan/article-600177",
+     "date": "2026-11-25"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says most of the day",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "afeem_kothi",
+   "name": "Afeem Kothi crossing (GT Road)",
+   "lat": 26.4557,
+   "lon": 80.3339,
+   "x": 1385,
+   "z": 1584,
+   "radius_m": 250,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [8, 10, 0.65],
+    [10, 11, 0.85],
+    [11, 13, 0.65],
+    [13, 14.5, 0.85],
+    [14.5, 18, 0.65],
+    [18, 20, 0.85],
+    [20, 21, 0.65]
+   ],
+   "cause": "Queue from Tatmill and Jhakarkati backs up along GT Road",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+   "source_date": "2025-03-27",
+   "more_sources": [
+    {
+     "url": "https://www.amritvichar.com/uttar-pradesh/kanpur/kanpur-traffic-jam-tatmill-rto-breath-analyzer-checking-drunk-drivers-challan/article-600177",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+     "date": "2025-12-02"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says jammed through the day",
+   "coord_source": "OpenStreetMap road junction, matched by position"
+  },
+  {
+   "id": "kalyanpur",
+   "name": "Kalyanpur crossing",
+   "lat": 26.50128,
+   "lon": 80.25438,
+   "x": -6539,
+   "z": -3466,
+   "radius_m": 350,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [8, 10, 0.65],
+    [10, 11, 0.95],
+    [11, 13, 0.65],
+    [13, 14.5, 0.95],
+    [14.5, 18, 0.65],
+    [18, 20, 0.95],
+    [20, 21, 0.65]
+   ],
+   "cause": "Railway gate beside GT Road, e-rickshaws, sewer work in Dec 2025",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+   "source_date": "2025-03-27",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+     "date": "2025-12-02"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-traffic-polices-homework-incomplete-erickshaw-classes-postponed-adcp-says-qr-will-available-in-10-days-2026-02-11",
+     "date": "2026-02-11"
+    },
+    {
+     "url": "https://www.patrika.com/kanpur-news/e-rickshaw-auto-traffic-jam-problem-20808047",
+     "date": "2026-08-05"
+    },
+    {
+     "url": "https://www.etvbharat.com/hi/state/kanpur-to-deal-with-traffic-jams-timings-of-81-schools-were-changed-uttar-pradesh-news-ups26040101020",
+     "date": "2026-04-01"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says jammed through the day; also morning and evening",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "rawatpur",
+   "name": "Rawatpur crossing",
+   "lat": 26.48181,
+   "lon": 80.30096,
+   "x": -1897,
+   "z": -1309,
+   "radius_m": 320,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [8, 10, 0.65],
+    [10, 11, 0.95],
+    [11, 13, 0.65],
+    [13, 14.5, 0.95],
+    [14.5, 18, 0.65],
+    [18, 20, 0.95],
+    [20, 21, 0.65]
+   ],
+   "cause": "Railway gate, e-rickshaws, GT Road traffic",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+   "source_date": "2025-03-27",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+     "date": "2026-09-22"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+     "date": "2025-12-02"
+    },
+    {
+     "url": "https://www.patrika.com/kanpur-news/e-rickshaw-auto-traffic-jam-problem-20808047",
+     "date": "2026-08-05"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says jammed through the day; also morning and evening",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "hallet",
+   "name": "Hallet hospital road",
+   "lat": 26.47812,
+   "lon": 80.31143,
+   "x": -854,
+   "z": -900,
+   "radius_m": 250,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.75],
+    [13, 14.5, 0.8],
+    [18, 20, 0.8]
+   ],
+   "cause": "Rawatpur to Hallet stretch: e-rickshaws, encroachment, potholes",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+   "source_date": "2026-09-22",
+   "more_sources": [],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says from morning duty time to afternoon school dismissal; evening taken from the police windows",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "gol_chauraha",
+   "name": "Gol Chauraha",
+   "lat": 26.476,
+   "lon": 80.30364,
+   "x": -1630,
+   "z": -665,
+   "radius_m": 220,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.7],
+    [13, 14.5, 0.75],
+    [18, 20, 0.75]
+   ],
+   "cause": "E-rickshaws, potholes; waterlogging in rain",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+   "source_date": "2026-09-22",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-city-reels-under-gridlock-rain-and-waterlogging-bring-traffic-to-a-crawl-vehicles-inch-along-bridges-2026-09-24",
+     "date": "2026-09-24"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says from morning duty time to afternoon school dismissal; evening taken from the police windows",
+   "coord_source": "OpenStreetMap",
+   "rain_boost": true
+  },
+  {
+   "id": "gumti5",
+   "name": "Gumti No. 5 level crossing",
+   "lat": 26.46881,
+   "lon": 80.31656,
+   "x": -343,
+   "z": 132,
+   "radius_m": 220,
+   "days": ["tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.65],
+    [13, 14.5, 0.7],
+    [18, 20, 0.8]
+   ],
+   "cause": "Railway gate jams GT Road and the market road",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+   "source_date": "2025-03-27",
+   "more_sources": [
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "gate named as a jam cause; hours from the citywide pattern",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "cocacola",
+   "name": "Coca-Cola crossing",
+   "lat": 26.47181,
+   "lon": 80.31376,
+   "x": -622,
+   "z": -201,
+   "radius_m": 200,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.65],
+    [13, 14.5, 0.7],
+    [18, 20, 0.75]
+   ],
+   "cause": "Railway gate beside GT Road",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+   "source_date": "2025-03-27",
+   "more_sources": [],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "gate named as a jam cause; hours from the citywide pattern",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "gurudev",
+   "name": "Gurudev crossing",
+   "lat": 26.49176,
+   "lon": 80.28288,
+   "x": -3699,
+   "z": -2411,
+   "radius_m": 250,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.65],
+    [18, 20, 0.7]
+   ],
+   "cause": "Railway gate beside GT Road",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+   "source_date": "2025-03-27",
+   "more_sources": [],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "gate named as a jam cause; hours from the citywide pattern",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "moti_jheel",
+   "name": "Moti Jheel",
+   "lat": 26.47913,
+   "lon": 80.31789,
+   "x": -210,
+   "z": -1012,
+   "radius_m": 250,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.65],
+    [13, 14.5, 0.75],
+    [18, 20, 0.65]
+   ],
+   "cause": "School and office traffic, e-rickshaws, encroachment",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+   "source_date": "2026-09-22",
+   "more_sources": [],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says from morning duty time to afternoon school dismissal; evening taken from the police windows",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "bada_chauraha",
+   "name": "Bada Chauraha",
+   "lat": 26.47269,
+   "lon": 80.3524,
+   "x": 3229,
+   "z": -298,
+   "radius_m": 300,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.75],
+    [13, 14.5, 0.75],
+    [18, 20, 1]
+   ],
+   "cause": "Mall Road, markets and courts; autos and e-rickshaws",
+   "source": "https://www.amritvichar.com/uttar-pradesh/kanpur/kanpur-traffic-jam-tatmill-rto-breath-analyzer-checking-drunk-drivers-challan/article-600177",
+   "source_date": "2026-11-25",
+   "more_sources": [
+    {
+     "url": "https://www.patrika.com/kanpur-news/e-rickshaw-auto-traffic-jam-problem-20808047",
+     "date": "2026-08-05"
+    },
+    {
+     "url": "https://knocksense.com/kanpur/14-enforcement-teams-deployed-at-major-intersections-in-kanpur",
+     "date": "2024-01-19"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/election-related-traffic-diversion-leads-to-gridlock-ambulances-left-stranded-mlc-forced-to-travel-on-foot-kanpur-news-c-362-1-ka11025-163601-2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says morning and evening",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "parade",
+   "name": "Parade",
+   "lat": 26.47385,
+   "lon": 80.34634,
+   "x": 2625,
+   "z": -427,
+   "radius_m": 250,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.65],
+    [13, 14.5, 0.7],
+    [18, 20, 0.85]
+   ],
+   "cause": "Market traffic and diversions from Bada Chauraha",
+   "source": "https://www.amritvichar.com/uttar-pradesh/kanpur/kanpur-traffic-jam-tatmill-rto-breath-analyzer-checking-drunk-drivers-challan/article-600177",
+   "source_date": "2026-11-25",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/election-related-traffic-diversion-leads-to-gridlock-ambulances-left-stranded-mlc-forced-to-travel-on-foot-kanpur-news-c-362-1-ka11025-163601-2026-12-23",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+     "date": "2011-04-15"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "naveen_market",
+   "name": "Naveen Market",
+   "lat": 26.47407,
+   "lon": 80.34545,
+   "x": 2536,
+   "z": -451,
+   "radius_m": 180,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.55],
+    [13, 14.5, 0.6],
+    [18, 20, 0.85]
+   ],
+   "cause": "E-rickshaws and shoppers",
+   "source": "https://www.patrika.com/kanpur-news/e-rickshaw-auto-traffic-jam-problem-20808047",
+   "source_date": "2026-08-05",
+   "more_sources": [
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says morning and evening",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "phoolbagh",
+   "name": "Phool Bagh",
+   "lat": 26.46723,
+   "lon": 80.36073,
+   "x": 4059,
+   "z": 307,
+   "radius_m": 250,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.6],
+    [18, 20, 0.7]
+   ],
+   "cause": "Heavy junction; jammed all day by the December 2026 Green Park diversion",
+   "source": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+   "source_date": "2011-04-15",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/election-related-traffic-diversion-leads-to-gridlock-ambulances-left-stranded-mlc-forced-to-travel-on-foot-kanpur-news-c-362-1-ka11025-163601-2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "moolganj",
+   "name": "Moolganj Chauraha",
+   "lat": 26.46652,
+   "lon": 80.34726,
+   "x": 2716,
+   "z": 386,
+   "radius_m": 250,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [8, 10, 0.7],
+    [10, 11, 0.95],
+    [11, 13, 0.7],
+    [13, 14.5, 0.95],
+    [14.5, 18, 0.7],
+    [18, 20, 0.95],
+    [20, 21, 0.7]
+   ],
+   "cause": "Narrow market roads, e-rickshaws, hand carts, road digging",
+   "source": "https://www.amritvichar.com/uttar-pradesh/kanpur/kanpur-traffic-jam-tatmill-rto-breath-analyzer-checking-drunk-drivers-challan/article-600177",
+   "source_date": "2026-11-25",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+     "date": "2026-09-22"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-traffic-polices-homework-incomplete-erickshaw-classes-postponed-adcp-says-qr-will-available-in-10-days-2026-02-11",
+     "date": "2026-02-11"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/525982/the-debris-of-the-digging-on-the-road-in-kanpur",
+     "date": "2025-03-04"
+    },
+    {
+     "url": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+     "date": "2011-04-15"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "mobility plan: central roads congested by on-street parking almost all day",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "meston_road",
+   "name": "Meston Road",
+   "lat": 26.4697,
+   "lon": 80.34914,
+   "x": 2904,
+   "z": 33,
+   "radius_m": 200,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [8, 10, 0.55],
+    [10, 11, 0.8],
+    [11, 13, 0.55],
+    [13, 14.5, 0.8],
+    [14.5, 18, 0.55],
+    [18, 20, 0.8],
+    [20, 21, 0.55]
+   ],
+   "cause": "Market parking on the road",
+   "source": "https://www.amritvichar.com/uttar-pradesh/kanpur/kanpur-traffic-jam-tatmill-rto-breath-analyzer-checking-drunk-drivers-challan/article-600177",
+   "source_date": "2026-11-25",
+   "more_sources": [
+    {
+     "url": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+     "date": "2011-04-15"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "mobility plan: central roads congested almost all day",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "nayaganj",
+   "name": "Nayaganj",
+   "lat": 26.46416,
+   "lon": 80.3595,
+   "x": 3936,
+   "z": 647,
+   "radius_m": 220,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [8, 10, 0.6],
+    [10, 11, 0.85],
+    [11, 13, 0.6],
+    [13, 14.5, 0.85],
+    [14.5, 18, 0.6],
+    [18, 20, 0.85],
+    [20, 21, 0.6]
+   ],
+   "cause": "Wholesale loading, encroachment, e-rickshaws",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+   "source_date": "2026-09-22",
+   "more_sources": [
+    {
+     "url": "https://www.amritvichar.com/article/450649/kanpur-the-elevated-road-built-from-ghantaghar-to-babupurwa-should",
+     "date": "2024-03-15"
+    },
+    {
+     "url": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+     "date": "2011-04-15"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "mobility plan: central roads congested almost all day",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "badshahi_naka",
+   "name": "Badshahi Naka",
+   "lat": 26.46362,
+   "lon": 80.34898,
+   "x": 2888,
+   "z": 707,
+   "radius_m": 200,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.65],
+    [13, 14.5, 0.75],
+    [18, 20, 0.8]
+   ],
+   "cause": "Encroachment, e-rickshaws, wholesale loading",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+   "source_date": "2026-09-22",
+   "more_sources": [],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says from morning duty time to afternoon school dismissal; evening taken from the police windows",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "collectorganj",
+   "name": "Collectorganj",
+   "lat": 26.45902,
+   "lon": 80.34987,
+   "x": 2977,
+   "z": 1217,
+   "radius_m": 220,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [8, 10, 0.55],
+    [10, 11, 0.8],
+    [11, 13, 0.55],
+    [13, 14.5, 0.8],
+    [14.5, 18, 0.55],
+    [18, 20, 0.8],
+    [20, 21, 0.55]
+   ],
+   "cause": "Wholesale grain market; Tatmill to Ghantaghar jam blocks the approach",
+   "source": "https://www.amritvichar.com/article/450649/kanpur-the-elevated-road-built-from-ghantaghar-to-babupurwa-should",
+   "source_date": "2024-03-15",
+   "more_sources": [
+    {
+     "url": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+     "date": "2011-04-15"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "mobility plan: goods carts almost all day",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "general_ganj",
+   "name": "General Ganj",
+   "lat": 26.46478,
+   "lon": 80.3528,
+   "x": 3269,
+   "z": 578,
+   "radius_m": 180,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [8, 10, 0.5],
+    [10, 11, 0.75],
+    [11, 13, 0.5],
+    [13, 14.5, 0.75],
+    [14.5, 18, 0.5],
+    [18, 20, 0.75],
+    [20, 21, 0.5]
+   ],
+   "cause": "Traders say the Tatmill to Ghantaghar jam hurts it; on-street parking",
+   "source": "https://www.amritvichar.com/article/450649/kanpur-the-elevated-road-built-from-ghantaghar-to-babupurwa-should",
+   "source_date": "2024-03-15",
+   "more_sources": [
+    {
+     "url": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+     "date": "2011-04-15"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "mobility plan: central roads congested almost all day",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "birhana_road",
+   "name": "Birhana Road",
+   "lat": 26.46418,
+   "lon": 80.3569,
+   "x": 3677,
+   "z": 645,
+   "radius_m": 200,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.5],
+    [13, 14.5, 0.55],
+    [18, 20, 0.75]
+   ],
+   "cause": "Traders say the Tatmill to Ghantaghar jam hurts it; diversions at Dhanteras",
+   "source": "https://www.amritvichar.com/article/450649/kanpur-the-elevated-road-built-from-ghantaghar-to-babupurwa-should",
+   "source_date": "2024-03-15",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-route-diversions-effect-today-for-dhanteras-and-diwali-arrangements-remain-in-place-until-november-8-2026-11-06",
+     "date": "2026-11-06"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "p_road",
+   "name": "P Road",
+   "lat": 26.46851,
+   "lon": 80.32823,
+   "x": 820,
+   "z": 165,
+   "radius_m": 220,
+   "days": ["mon", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.65],
+    [18, 20, 0.85]
+   ],
+   "cause": "Market road off Jarib Chowki",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+   "source_date": "2026-09-22",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+     "date": "2025-12-02"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-route-diversions-effect-today-for-dhanteras-and-diwali-arrangements-remain-in-place-until-november-8-2026-11-06",
+     "date": "2026-11-06"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says from morning duty time to afternoon school dismissal; evening taken from the police windows",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "sisamau",
+   "name": "Sisamau market",
+   "lat": 26.46902,
+   "lon": 80.32478,
+   "x": 476,
+   "z": 109,
+   "radius_m": 220,
+   "days": ["mon", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.55],
+    [13, 14.5, 0.65],
+    [18, 20, 0.8]
+   ],
+   "cause": "Market crowd, encroachment",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+   "source_date": "2026-09-22",
+   "more_sources": [
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says from morning duty time to afternoon school dismissal; evening taken from the police windows",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "fazalganj",
+   "name": "Fazalganj Chauraha",
+   "lat": 26.46253,
+   "lon": 80.30911,
+   "x": -1085,
+   "z": 828,
+   "radius_m": 300,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.8],
+    [13, 14.5, 0.7],
+    [18, 20, 0.85]
+   ],
+   "cause": "Industrial area, e-rickshaws; waterlogging in rain",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-on-every-road-the-citys-pace-thrown-off-track-kanpur-news-c-362-1-ka11011-157130-2026-09-22",
+   "source_date": "2026-09-22",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-traffic-polices-homework-incomplete-erickshaw-classes-postponed-adcp-says-qr-will-available-in-10-days-2026-02-11",
+     "date": "2026-02-11"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-city-reels-under-gridlock-rain-and-waterlogging-bring-traffic-to-a-crawl-vehicles-inch-along-bridges-2026-09-24",
+     "date": "2026-09-24"
+    },
+    {
+     "url": "https://knocksense.com/kanpur/14-enforcement-teams-deployed-at-major-intersections-in-kanpur",
+     "date": "2024-01-19"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says morning and evening",
+   "coord_source": "OpenStreetMap",
+   "rain_boost": true
+  },
+  {
+   "id": "vijay_nagar",
+   "name": "Vijay Nagar",
+   "lat": 26.46231,
+   "lon": 80.29397,
+   "x": -2594,
+   "z": 852,
+   "radius_m": 300,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.75],
+    [13, 14.5, 0.65],
+    [18, 20, 0.8]
+   ],
+   "cause": "Industrial traffic; metro work in 2026; waterlogging in rain",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/suddenly-a-diversion-was-imposed-causing-a-jam-kanpur-news-c-362-1-ka11006-148359-2026-05-26",
+   "source_date": "2026-05-26",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-city-reels-under-gridlock-rain-and-waterlogging-bring-traffic-to-a-crawl-vehicles-inch-along-bridges-2026-09-24",
+     "date": "2026-09-24"
+    },
+    {
+     "url": "https://kmc.up.nic.in/PDF_Files/others/CMP%20Kanpur-%20Draft.pdf",
+     "date": "2011-04-15"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "one all-day jam on a Monday; otherwise the citywide pattern",
+   "coord_source": "OpenStreetMap",
+   "rain_boost": true
+  },
+  {
+   "id": "dadanagar",
+   "name": "Dadanagar Chauraha and bridges",
+   "lat": 26.45361,
+   "lon": 80.29399,
+   "x": -2592,
+   "z": 1816,
+   "radius_m": 320,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.75],
+    [13, 14.5, 0.6],
+    [18, 20, 0.8]
+   ],
+   "cause": "Industrial area; metro diversion in 2026; waterlogging in rain",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/suddenly-a-diversion-was-imposed-causing-a-jam-kanpur-news-c-362-1-ka11006-148359-2026-05-26",
+   "source_date": "2026-05-26",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-city-reels-under-gridlock-rain-and-waterlogging-bring-traffic-to-a-crawl-vehicles-inch-along-bridges-2026-09-24",
+     "date": "2026-09-24"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "one all-day jam on a Monday; otherwise the citywide pattern",
+   "coord_source": "OpenStreetMap",
+   "rain_boost": true
+  },
+  {
+   "id": "govindpuri_bridge",
+   "name": "Govindnagar / Govindpuri bridges",
+   "lat": 26.45406,
+   "lon": 80.31156,
+   "x": -841,
+   "z": 1766,
+   "radius_m": 350,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.75],
+    [13, 14.5, 0.75],
+    [18, 20, 0.85]
+   ],
+   "cause": "Few ways across the railway; worst of all in rain",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-city-reels-under-gridlock-rain-and-waterlogging-bring-traffic-to-a-crawl-vehicles-inch-along-bridges-2026-09-24",
+   "source_date": "2026-09-24",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+     "date": "2025-12-02"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-traffic-polices-homework-incomplete-erickshaw-classes-postponed-adcp-says-qr-will-available-in-10-days-2026-02-11",
+     "date": "2026-02-11"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says morning and evening",
+   "coord_source": "OpenStreetMap",
+   "rain_boost": true
+  },
+  {
+   "id": "govind_nagar",
+   "name": "Govind Nagar market",
+   "lat": 26.45202,
+   "lon": 80.30683,
+   "x": -1312,
+   "z": 1992,
+   "radius_m": 250,
+   "days": ["mon", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.65],
+    [18, 20, 0.85]
+   ],
+   "cause": "Market and e-rickshaws",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+   "source_date": "2025-12-02",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-traffic-polices-homework-incomplete-erickshaw-classes-postponed-adcp-says-qr-will-available-in-10-days-2026-02-11",
+     "date": "2026-02-11"
+    },
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/govindnagar-market-will-remain-open-even-during-weekly-closure-till-holi-information-sent-to-administration-2025-03-04",
+     "date": "2025-03-04"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says morning and evening",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "mariampur",
+   "name": "Mariampur Chauraha",
+   "lat": 26.46555,
+   "lon": 80.30641,
+   "x": -1354,
+   "z": 493,
+   "radius_m": 200,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.5],
+    [13, 14.5, 0.55],
+    [18, 20, 0.6]
+   ],
+   "cause": "Named in the September 2026 rain jam",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-city-reels-under-gridlock-rain-and-waterlogging-bring-traffic-to-a-crawl-vehicles-inch-along-bridges-2026-09-24",
+   "source_date": "2026-09-24",
+   "more_sources": [],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "OpenStreetMap",
+   "rain_boost": true
+  },
+  {
+   "id": "jk_temple",
+   "name": "JK Temple road",
+   "lat": 26.47355,
+   "lon": 80.30533,
+   "x": -1462,
+   "z": -393,
+   "radius_m": 200,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.4],
+    [13, 14.5, 0.45],
+    [18, 20, 0.55]
+   ],
+   "cause": "Named in the September 2026 rain jam",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-city-reels-under-gridlock-rain-and-waterlogging-bring-traffic-to-a-crawl-vehicles-inch-along-bridges-2026-09-24",
+   "source_date": "2026-09-24",
+   "more_sources": [],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "OpenStreetMap",
+   "rain_boost": true
+  },
+  {
+   "id": "kakadeo",
+   "name": "Kakadeo",
+   "lat": 26.47639,
+   "lon": 80.29327,
+   "x": -2664,
+   "z": -708,
+   "radius_m": 280,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.7],
+    [18, 20, 0.75]
+   ],
+   "cause": "Named in the 1 Dec 2025 jam, worst at school dismissal",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+   "source_date": "2025-12-02",
+   "more_sources": [
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "double_pulia",
+   "name": "Double Pulia",
+   "lat": 26.47081,
+   "lon": 80.28995,
+   "x": -2994,
+   "z": -90,
+   "radius_m": 220,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.7],
+    [18, 20, 0.75]
+   ],
+   "cause": "Named in the 1 Dec 2025 jam, worst at school dismissal",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+   "source_date": "2025-12-02",
+   "more_sources": [],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "Overture place in project data"
+  },
+  {
+   "id": "kidwai_nagar",
+   "name": "Kidwai Nagar Chauraha",
+   "lat": 26.43306,
+   "lon": 80.33669,
+   "x": 1663,
+   "z": 4093,
+   "radius_m": 280,
+   "days": ["mon", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.75],
+    [18, 20, 0.8]
+   ],
+   "cause": "Schools, market, e-rickshaws",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+   "source_date": "2025-12-02",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-traffic-polices-homework-incomplete-erickshaw-classes-postponed-adcp-says-qr-will-available-in-10-days-2026-02-11",
+     "date": "2026-02-11"
+    },
+    {
+     "url": "https://www.etvbharat.com/hi/state/kanpur-to-deal-with-traffic-jams-timings-of-81-schools-were-changed-uttar-pradesh-news-ups26040101020",
+     "date": "2026-04-01"
+    },
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says morning and evening",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "naubasta",
+   "name": "Naubasta Chauraha",
+   "lat": 26.42035,
+   "lon": 80.31914,
+   "x": -86,
+   "z": 5501,
+   "radius_m": 320,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.65],
+    [13, 14.5, 0.6],
+    [18, 20, 0.8]
+   ],
+   "cause": "Highway bypass meets Hamirpur Road",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+   "source_date": "2025-12-02",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-traffic-jam-from-ramadevi-to-bhauti-vehicles-seen-crawling-transporter-tweets-video-2026-08-04",
+     "date": "2026-08-04"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "barra_bypass",
+   "name": "Barra Bypass Chauraha",
+   "lat": 26.42738,
+   "lon": 80.30618,
+   "x": -1377,
+   "z": 4722,
+   "radius_m": 250,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.55],
+    [13, 14.5, 0.5],
+    [18, 20, 0.7]
+   ],
+   "cause": "Highway crossing with a police enforcement team in 2024",
+   "source": "https://knocksense.com/kanpur/14-enforcement-teams-deployed-at-major-intersections-in-kanpur",
+   "source_date": "2024-01-19",
+   "more_sources": [
+    {
+     "url": "https://www.amritvichar.com/uttar-pradesh/kanpur/chhath-puja-2026--kanpur-traffic-police-issues-route-diversion-advisory-for-november-15-and-16/article-598848",
+     "date": "2026-11-15"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "enforcement point, not a jam report; hours from the citywide pattern",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "lal_bangla",
+   "name": "Lal Bangla",
+   "lat": 26.41619,
+   "lon": 80.3923,
+   "x": 7205,
+   "z": 5962,
+   "radius_m": 240,
+   "days": ["tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.55],
+    [13, 14.5, 0.65],
+    [18, 20, 0.75]
+   ],
+   "cause": "Market road",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-jams-in-kalyanpur-rawatpur-govindnagar-vehicles-kept-crawling-kanpur-news-c-12-1-knp1088-1346910-2025-12-02",
+   "source_date": "2025-12-02",
+   "more_sources": [
+    {
+     "url": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+     "date": "2024-12-27"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "place named in a jam report; hours from the citywide pattern only",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "jajmau_bridge",
+   "name": "Jajmau Ganga bridge",
+   "lat": 26.43674,
+   "lon": 80.41043,
+   "x": 9011,
+   "z": 3685,
+   "radius_m": 450,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.5],
+    [18, 20, 0.7]
+   ],
+   "cause": "Lucknow highway bridge; repair work 11/12 Sep to 22 Dec 2026",
+   "source": "https://www.etvbharat.com/hi/state/heavy-traffic-jam-on-jajmau-ganga-bridge-kanpur-massive-traffic-jam-from-jajmau-to-ramadevi-and-tatmill-ups26120701386",
+   "source_date": "2026-12-07",
+   "more_sources": [
+    {
+     "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-repair-work-on-jajmau-ganga-bridge-causes-traffic-jam-3-km-long-queue-of-vehicles-forms-2026-09-12",
+     "date": "2026-09-12"
+    },
+    {
+     "url": "https://www.amarujala.com/video/uttar-pradesh/kanpur/video-kanpur-jajmau-ganga-bridge-reopens-following-completion-of-repairs-2026-12-22",
+     "date": "2026-12-22"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "dated jams are known (see dated_events); the normal pattern is inferred",
+   "coord_source": "OpenStreetMap"
+  },
+  {
+   "id": "panki",
+   "name": "Panki railway crossing",
+   "lat": 26.46108,
+   "lon": 80.22424,
+   "x": -9542,
+   "z": 988,
+   "radius_m": 280,
+   "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+   "peaks": [
+    [9, 11, 0.6],
+    [13, 14.5, 0.65],
+    [18, 20, 0.7]
+   ],
+   "cause": "Railway gate, schools, e-rickshaws",
+   "source": "https://www.patrika.com/kanpur-news/e-rickshaw-auto-traffic-jam-problem-20808047",
+   "source_date": "2026-08-05",
+   "more_sources": [
+    {
+     "url": "https://www.etvbharat.com/hi/state/kanpur-to-deal-with-traffic-jams-timings-of-81-schools-were-changed-uttar-pradesh-news-ups26040101020",
+     "date": "2026-04-01"
+    }
+   ],
+   "inferred": true,
+   "inferred_fields": ["peaks", "radius_m", "days"],
+   "hours_evidence": "source says morning and evening",
+   "coord_source": "OpenStreetMap"
+  }
+ ],
+ "level_crossings": {
+  "line": "Kanpur Anwarganj to Kalyanpur and Mandhana, beside GT Road",
+  "facts": [
+   {
+    "text": "17 crossings between Anwarganj and Kalyanpur, more than 50 trains a day; each closure backs traffic onto GT Road",
+    "source": "https://www.themidpost.in/uttar-pradesh/kanpur-relief-from-jam15-kilometer-long-elevated-track-built-17-railway-crossings-tender-process-soon/130833/",
+    "source_date": "2024-11-07",
+    "inferred": false
+   },
+   {
+    "text": "Jarib Chowki: 40 to 45 trains a day, about 5 minutes per closure, shut 3 h 20 min to 3 h 45 min a day",
+    "source": "https://www.amarujala.com/uttar-pradesh/kanpur/jaribchowki-underpass-stuck-due-to-non-receipt-of-railway-estimate-setu-nigam-claims-railway-did-not-respond-2024-07-18",
+    "source_date": "2024-07-18",
+    "inferred": false
+   }
+  ],
+  "game_timing": {
+   "inferred": true,
+   "closure_min": 5,
+   "mean_gap_min": 34,
+   "note": "mean gap = 24 h / 42.5 trains. An even spread over 24 h is an assumption; no timetable of closures was found. Counts for gates other than Jarib Chowki are not published in the sources used."
+  },
+  "gates": [
+   {
+    "name": "(unnamed, near Anwarganj)",
+    "lat": 26.45984,
+    "lon": 80.3248,
+    "x": 478,
+    "z": 1126,
+    "name_inferred": true
+   },
+   {
+    "name": "Jarib Chowki",
+    "lat": 26.46297,
+    "lon": 80.32232,
+    "x": 231,
+    "z": 779,
+    "name_inferred": false,
+    "trains_per_day": [40, 45],
+    "closure_min": 5,
+    "closed_h_per_day": [3.33, 3.75],
+    "inferred": false,
+    "source": "https://www.amarujala.com/uttar-pradesh/kanpur/jaribchowki-underpass-stuck-due-to-non-receipt-of-railway-estimate-setu-nigam-claims-railway-did-not-respond-2024-07-18",
+    "source_date": "2024-07-18"
+   },
+   {
+    "name": "Gumti No. 5",
+    "lat": 26.46881,
+    "lon": 80.31656,
+    "x": -343,
+    "z": 132,
+    "name_inferred": false,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Coca-Cola",
+    "lat": 26.47181,
+    "lon": 80.31376,
+    "x": -622,
+    "z": -201,
+    "name_inferred": false,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Gutaiya",
+    "lat": 26.47702,
+    "lon": 80.30857,
+    "x": -1139,
+    "z": -778,
+    "name_inferred": true,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Rawatpur",
+    "lat": 26.48181,
+    "lon": 80.30096,
+    "x": -1897,
+    "z": -1309,
+    "name_inferred": false,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Geeta Nagar / No. 9",
+    "lat": 26.48722,
+    "lon": 80.29139,
+    "x": -2851,
+    "z": -1908,
+    "name_inferred": false,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Sharda Nagar",
+    "lat": 26.49089,
+    "lon": 80.28543,
+    "x": -3445,
+    "z": -2315,
+    "name_inferred": true,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Gurudev",
+    "lat": 26.49176,
+    "lon": 80.28288,
+    "x": -3699,
+    "z": -2411,
+    "name_inferred": false,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Dalhan",
+    "lat": 26.49503,
+    "lon": 80.27175,
+    "x": -4808,
+    "z": -2773,
+    "name_inferred": false,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "(unnamed)",
+    "lat": 26.49638,
+    "lon": 80.26682,
+    "x": -5299,
+    "z": -2923,
+    "name_inferred": true,
+    "jam_source": null,
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Bagiya",
+    "lat": 26.49896,
+    "lon": 80.25796,
+    "x": -6182,
+    "z": -3209,
+    "name_inferred": true,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Kalyanpur",
+    "lat": 26.50128,
+    "lon": 80.25438,
+    "x": -6539,
+    "z": -3466,
+    "name_inferred": false,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "Gooba Garden",
+    "lat": 26.50716,
+    "lon": 80.24936,
+    "x": -7039,
+    "z": -4117,
+    "name_inferred": true,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   },
+   {
+    "name": "IIT",
+    "lat": 26.51074,
+    "lon": 80.24628,
+    "x": -7346,
+    "z": -4514,
+    "name_inferred": false,
+    "jam_source": "https://www.amarujala.com/uttar-pradesh/kanpur/there-will-be-relief-from-jam-on-gt-road-widening-will-be-done-with-200-crores-proposal-sent-to-the-government-2025-03-27",
+    "source_date": "2025-03-27"
+   }
+  ]
+ },
+ "dated_events": [
+  {
+   "name": "Jajmau bridge repair begins",
+   "dates": ["2026-09-11"],
+   "hours": [12, 18],
+   "places": ["jajmau_bridge"],
+   "cause": "Half the carriageway barricaded; 3 km queue",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-repair-work-on-jajmau-ganga-bridge-causes-traffic-jam-3-km-long-queue-of-vehicles-forms-2026-09-12",
+   "source_date": "2026-09-12",
+   "inferred": false,
+   "date_note": "Published Saturday 12 Sep; the text says Friday. A later report dates the closure from 12 Sep."
+  },
+  {
+   "name": "Jajmau bridge jam to Ramadevi and Tatmill",
+   "dates": ["2026-12-07"],
+   "hours": null,
+   "places": ["jajmau_bridge", "ramadevi", "tatmill"],
+   "cause": "Bridge repair",
+   "source": "https://www.etvbharat.com/hi/state/heavy-traffic-jam-on-jajmau-ganga-bridge-kanpur-massive-traffic-jam-from-jajmau-to-ramadevi-and-tatmill-ups26120701386",
+   "source_date": "2026-12-07",
+   "inferred": false
+  },
+  {
+   "name": "Jajmau bridge reopens",
+   "dates": ["2026-12-22"],
+   "hours": [11, 13.5],
+   "places": ["jajmau_bridge"],
+   "cause": "Boulders on the approach not cleared in time",
+   "source": "https://www.amarujala.com/video/uttar-pradesh/kanpur/video-kanpur-jajmau-ganga-bridge-reopens-following-completion-of-repairs-2026-12-22",
+   "source_date": "2026-12-22",
+   "inferred": false
+  },
+  {
+   "name": "Bhai Dooj",
+   "dates": ["2026-11-11"],
+   "hours": [12, 19],
+   "places": ["Rajdhani Marg to Naveen Ganga Bridge, Shuklaganj"],
+   "cause": "Festival travel",
+   "source": "https://www.amarujala.com/video/uttar-pradesh/kanpur/video-commuters-grapple-with-traffic-jams-throughout-the-day-during-the-festival-2026-11-11",
+   "source_date": "2026-11-11",
+   "inferred": false
+  },
+  {
+   "name": "Bhai Dooj, Jajmau bridge",
+   "dates": ["2026-11-11"],
+   "hours": [14, 17],
+   "places": ["jajmau_bridge"],
+   "cause": "Festival travel on a narrowed bridge",
+   "source": "https://www.amarujala.com/video/uttar-pradesh/kanpur/video-commuters-grapple-with-traffic-jams-throughout-the-day-during-the-festival-2026-11-11",
+   "source_date": "2026-11-11",
+   "inferred": false
+  },
+  {
+   "name": "Ganesh immersion",
+   "dates": ["2026-09-18"],
+   "hours": [19, 23],
+   "places": ["Naveen Ganga Bridge, Shuklaganj"],
+   "cause": "Immersion crowd",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-four-hour-traffic-jam-on-naveen-ganga-bridge-crowds-gathered-for-ganesh-idol-immersion-relief-at-11-pm-2026-09-19",
+   "source_date": "2026-09-19",
+   "inferred": false
+  },
+  {
+   "name": "Dhanteras and Diwali",
+   "dates": ["2026-11-06", "2026-11-07", "2026-11-08"],
+   "hours": null,
+   "places": ["birhana_road", "ghantaghar", "nayaganj", "bada_chauraha", "moolganj", "p_road", "govind_nagar"],
+   "cause": "Market diversions until midnight; start hour not recorded here",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-route-diversions-effect-today-for-dhanteras-and-diwali-arrangements-remain-in-place-until-november-8-2026-11-06",
+   "source_date": "2026-11-06",
+   "inferred": false
+  },
+  {
+   "name": "Navratri",
+   "dates": ["2026-10-11", "to", "2026-10-20"],
+   "hours": null,
+   "places": ["Baradevi temple (26.43937, 80.32487, Overture)"],
+   "cause": "Diversions from 4 am between Baradevi and Goshala",
+   "source": "https://www.etvbharat.com/hi/state/kanpur-route-diversions-navratri-2026-traffic-advisory-avoid-getting-stuck-traffic-jam-ups26101100400",
+   "source_date": "2026-10-11",
+   "inferred": false
+  },
+  {
+   "name": "Chhath",
+   "dates": ["2026-11-15", "2026-11-16"],
+   "hours": null,
+   "places": ["Ganga Barrage", "Company Bagh", "Sarsaiya Ghat", "panki", "barra_bypass"],
+   "cause": "Diversions from 2 pm on the 15th",
+   "source": "https://www.amritvichar.com/uttar-pradesh/kanpur/chhath-puja-2026--kanpur-traffic-police-issues-route-diversion-advisory-for-november-15-and-16/article-598848",
+   "source_date": "2026-11-15",
+   "inferred": false
+  },
+  {
+   "name": "Ganga Mela",
+   "dates": ["2026-03-10"],
+   "hours": null,
+   "places": ["Sarsaiya Ghat", "VIP Road"],
+   "cause": "Diversions from 8 am",
+   "source": "https://www.patrika.com/kanpur-news/kanpur-ganga-mela-traffic-diversion-vip-road-route-plan-20409630",
+   "source_date": "2026-03-10",
+   "inferred": false
+  },
+  {
+   "name": "New Year eve",
+   "dates": ["2024-12-31"],
+   "hours": [14, 26],
+   "places": ["bada_chauraha", "Ganga Barrage"],
+   "cause": "Diversions; hour 26 means 2 am next day",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/diversion-at-bada-chauraha-and-ganga-barrage-on-new-year-will-be-effective-today-and-tomorrow-2024-12-31",
+   "source_date": "2024-12-31",
+   "inferred": false
+  },
+  {
+   "name": "New Year day",
+   "dates": ["2025-01-01"],
+   "hours": [10, 24],
+   "places": ["bada_chauraha", "Ganga Barrage"],
+   "cause": "Diversions",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/diversion-at-bada-chauraha-and-ganga-barrage-on-new-year-will-be-effective-today-and-tomorrow-2024-12-31",
+   "source_date": "2024-12-31",
+   "inferred": false
+  },
+  {
+   "name": "Company Bagh to Rawatpur road closed",
+   "dates": ["2026-12-07", "until sewer work ends"],
+   "hours": [0, 24],
+   "places": ["rawatpur", "Company Bagh"],
+   "cause": "Sewer work",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-on-the-companybag-rawatpur-route-closed-starting-today-vehicles-to-be-diverted-via-this-path-kanpur-news-c-362-1-ka11025-162383-2026-12-07",
+   "source_date": "2026-12-07",
+   "inferred": false
+  },
+  {
+   "name": "Green Park to Phoolbagh diversion",
+   "dates": ["2026-12-22"],
+   "hours": null,
+   "places": ["phoolbagh", "bada_chauraha", "parade", "ghantaghar"],
+   "cause": "Election diversion; jam all day. Published 23 Dec; the 22nd is assumed",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/election-related-traffic-diversion-leads-to-gridlock-ambulances-left-stranded-mlc-forced-to-travel-on-foot-kanpur-news-c-362-1-ka11025-163601-2026-12-23",
+   "source_date": "2026-12-23",
+   "inferred": true
+  },
+  {
+   "name": "Metro diversion",
+   "dates": ["2026-05-25"],
+   "hours": null,
+   "places": ["vijay_nagar", "dadanagar"],
+   "cause": "Metro work; jam all day",
+   "source": "https://www.amarujala.com/uttar-pradesh/kanpur/suddenly-a-diversion-was-imposed-causing-a-jam-kanpur-news-c-362-1-ka11006-148359-2026-05-26",
+   "source_date": "2026-05-26",
+   "inferred": false
+  }
+ ],
+ "weekly_closing": {
+  "note": "District order for January to December 2025. No 2026 order was found, so treat as the last known rule. Only areas used by the game are listed.",
+  "source": "https://www.amritvichar.com/article/513517/weekly-closure-of-markets-in-kanpur-is-scheduled-the-order",
+  "source_date": "2024-12-27",
+  "more_sources": [
+   {
+    "url": "https://www.etvbharat.com/hi/!state/kanpur-markets-closed-on-monday-tuesday-sunday-from-new-year-2025-dm-issued-order-for-weekly-closure-uttar-pradesh-news-ups24122802440",
+    "date": "2024-12-28"
+   }
+  ],
+  "inferred": false,
+  "sun": ["Nayaganj", "Chunniganj", "Dadanagar industrial area", "Fazalganj", "Mall Road", "Lal Imli", "Meston Road", "Birhana Road", "Arya Nagar", "Swaroop Nagar", "80 Feet Road", "Old Sisamau", "Moolganj", "Hatia", "Collectorganj", "Cooperganj", "Latouche Road", "Nai Sadak", "Naveen Market", "PPN Market", "Somdutt Plaza", "Chamanganj", "Kakadeo", "Pandu Nagar", "Nawabganj", "Harbans Mohal"],
+  "mon": ["Kalyanpur", "Jajmau", "Lal Bangla", "Gumti No. 5 crossing to Kalpi Road", "Nazirabad", "Kaushalpuri", "Darshanpurwa", "Sarojini Nagar", "JK Temple shops"],
+  "tue": ["Kidwai Nagar", "Govind Nagar", "Sisamau", "P Road", "Jawahar Nagar", "Shastri Nagar", "Vijay Nagar", "Gwaltoli", "Saket Nagar", "Baradevi", "Barra", "Dabauli", "Gujaini", "Juhi", "Yashoda Nagar", "all salons"],
+  "wed": ["Bithoor", "Ghatampur", "Bilhaur"]
+ },
+ "school": {
+  "starts": [7, 7.5, 8],
+  "dismissals": [13, 13.5, 14],
+  "valid": ["2026-04-01", "2026-09-30"],
+  "schools": 81,
+  "hotspots": ["Panki", "Nazirabad", "Kalyanpur", "Jarib Chowki", "Kidwai Nagar"],
+  "source": "https://www.etvbharat.com/hi/state/kanpur-to-deal-with-traffic-jams-timings-of-81-schools-were-changed-uttar-pradesh-news-ups26040101020",
+  "source_date": "2026-04-01",
+  "inferred": false,
+  "note": "Winter timings were not found."
+ },
+ "rain": {
+  "places": ["gol_chauraha", "fazalganj", "vijay_nagar", "dadanagar", "govindpuri_bridge", "mariampur", "jk_temple"],
+  "source": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-city-reels-under-gridlock-rain-and-waterlogging-bring-traffic-to-a-crawl-vehicles-inch-along-bridges-2026-09-24",
+  "source_date": "2026-09-24",
+  "inferred": false,
+  "suggested_level_boost": 0.25,
+  "boost_inferred": true
+ },
+ "truck_no_entry": {
+  "verified": false,
+  "city_hours": null,
+  "note": "Reports confirm that Kanpur has a no-entry time and passes, but none gives the regular hours.",
+  "evidence": [
+   {
+    "text": "Exam days 30 and 31 Aug 2024: 05:00 to 19:00, heavy and medium vehicles",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/traffic-will-be-diverted-for-two-days-due-to-police-recruitment-entry-of-heavy-and-medium-vehicles-prohibited-2024-08-30",
+    "date": "2024-08-30"
+   },
+   {
+    "text": "Heavy vehicles barred between Gurudev and the Zoo from 8 Oct 2026, road work",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/no-entry-for-heavy-vehicles-from-gurudev-crossing-to-the-zoo-starting-today-kanpur-news-c-362-1-ka11025-158242-2026-10-08",
+    "date": "2026-10-08"
+   },
+   {
+    "text": "Unnao, not Kanpur: 06:00 to 22:00 (the same report also quotes an officer saying the ban is round the clock)",
+    "url": "https://www.amarujala.com/uttar-pradesh/unnao/authorities-take-action-heavy-vehicles-barred-from-entering-the-city-barriers-installed-unnao-news-c-221-1-sknp1054-163562-2026-12-23",
+    "date": "2026-12-23"
+   }
+  ],
+  "suggested_game_window": [6, 22],
+  "suggested_inferred": true,
+  "suggested_basis": "borrowed from neighbouring Unnao; not a Kanpur rule"
+ }
+}

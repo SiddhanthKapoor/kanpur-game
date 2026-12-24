@@ -1,0 +1,3124 @@
+{
+ "version": 1,
+ "stat": {
+  "id": "bhaukaal",
+  "hi": "भौकाल",
+  "ro": "Bhaukaal",
+  "ranks": [
+   {
+    "min": 0,
+    "hi": "नया लौंडा",
+    "ro": "Naya Launda"
+   },
+   {
+    "min": 20,
+    "hi": "चाय वाला यार",
+    "ro": "Chai Waala Yaar"
+   },
+   {
+    "min": 50,
+    "hi": "मोहल्ले का पौवा",
+    "ro": "Mohalle ka Pauwa"
+   },
+   {
+    "min": 90,
+    "hi": "जुगाड़ू इंजीनियर",
+    "ro": "Jugaadu Engineer"
+   },
+   {
+    "min": 140,
+    "hi": "रंगबाज",
+    "ro": "Rangbaaz"
+   },
+   {
+    "min": 210,
+    "hi": "खलीफा",
+    "ro": "Khalifa"
+   },
+   {
+    "min": 300,
+    "hi": "भौकाल सम्राट",
+    "ro": "Bhaukaal Samraat"
+   },
+   {
+    "min": 420,
+    "hi": "कलट्टरगंज का कलट्टर",
+    "ro": "Collectorganj ka Collector"
+   }
+  ],
+  "gain": "missions, eggs, stunts",
+  "loss": "hitting people or cows, police challan"
+ },
+ "schema": "Steps: see the head of src/game/mission.js. Built by tools/missions_build.py.",
+ "cast": [
+  {
+   "id": "player",
+   "name": "Player",
+   "name_hi": "तुम",
+   "desc": "New in the mohalla, back in Kanpur after years outside.",
+   "gender": "m"
+  },
+  {
+   "id": "guddu",
+   "name": "Guddu Bhaiya",
+   "name_hi": "गुड्डू भइया",
+   "desc": "Runs a tea bench near Gumti. Knows everyone, owes everyone.",
+   "gender": "m"
+  },
+  {
+   "id": "bittan",
+   "name": "Bittan Aunty",
+   "name_hi": "बिट्टन आंटी",
+   "desc": "Mohalla CCTV with a slipper. Heart of gold, volume of a DJ.",
+   "gender": "f"
+  },
+  {
+   "id": "rinku",
+   "name": "Rinku",
+   "name_hi": "रिंकू",
+   "desc": "Third-year dropper in Kakadeo. Allergic to organic chemistry.",
+   "gender": "m"
+  },
+  {
+   "id": "munna",
+   "name": "Munna Lineman",
+   "name_hi": "मुन्ना लाइनमैन",
+   "desc": "The only man who can bring the light back. Knows it.",
+   "gender": "m"
+  },
+  {
+   "id": "rashid",
+   "name": "Rashid Chacha",
+   "name_hi": "राशिद चाचा",
+   "desc": "Third-generation leather man in Jajmau. Dry humour, perfect belts.",
+   "gender": "m"
+  },
+  {
+   "id": "pinky",
+   "name": "Pinky",
+   "name_hi": "पिंकी",
+   "desc": "Runs a mobile repair counter and drives better than you.",
+   "gender": "f"
+  },
+  {
+   "id": "pauwa",
+   "name": "Pauwa Bhai",
+   "name_hi": "पौवा भाई",
+   "desc": "Has a source everywhere. Has never seen the source himself.",
+   "gender": "m"
+  },
+  {
+   "id": "titu",
+   "name": "Titu Bhaukaali",
+   "name_hi": "टीटू भौकाली",
+   "desc": "Self-declared rangbaaz of P Road. Bullet on EMI, chain on rent.",
+   "gender": "m"
+  },
+  {
+   "id": "daroga",
+   "name": "Daroga Ji",
+   "name_hi": "दरोगा जी",
+   "desc": "Tired traffic sub-inspector who has heard every excuse.",
+   "gender": "m"
+  },
+  {
+   "id": "dulha",
+   "name": "Dulha",
+   "name_hi": "दूल्हा",
+   "desc": "Groom. Hungry since morning.",
+   "gender": "m"
+  },
+  {
+   "id": "phupha",
+   "name": "Phupha Ji",
+   "name_hi": "फूफा जी",
+   "desc": "The angry uncle every wedding is issued.",
+   "gender": "m"
+  },
+  {
+   "id": "madam",
+   "name": "Exam Madam",
+   "name_hi": "मैडम",
+   "desc": "Invigilator. Shuts the gate to the second.",
+   "gender": "f"
+  },
+  {
+   "id": "announcer",
+   "name": "Station Announcer",
+   "name_hi": "उद्घोषक",
+   "desc": "Regrets the inconvenience, professionally.",
+   "gender": "f"
+  },
+  {
+   "id": "commentator",
+   "name": "Mohalla Commentator",
+   "name_hi": "कमेंटेटर",
+   "desc": "Has a mic, needs no reason.",
+   "gender": "m"
+  },
+  {
+   "id": "sevadar",
+   "name": "Sevadar Ji",
+   "name_hi": "सेवादार जी",
+   "desc": "Gurudwara volunteer",
+   "gender": "m"
+  },
+  {
+   "id": "morning_walker",
+   "name": "Morning Walker",
+   "name_hi": "मॉर्निंग वॉक अंकल",
+   "desc": "Walks for health, eats for joy",
+   "gender": "m"
+  },
+  {
+   "id": "neighbour",
+   "name": "Padosi",
+   "name_hi": "पड़ोसी",
+   "desc": "Govind Nagar neighbour",
+   "gender": "m"
+  },
+  {
+   "id": "gate_uncle",
+   "name": "Gate Uncle",
+   "name_hi": "गेट वाले अंकल",
+   "desc": "Stadium gate",
+   "gender": "m"
+  },
+  {
+   "id": "aunty_chorus",
+   "name": "Aunty Mandali",
+   "name_hi": "आंटी मंडली",
+   "desc": "Three bhajan-singing aunties",
+   "gender": "f"
+  }
+ ],
+ "missions": [
+  {
+   "id": "m01",
+   "title": {
+    "hi": "पहली चाय",
+    "ro": "Pehli Chai",
+    "en": "First Chai"
+   },
+   "giver": "guddu",
+   "giver_at": {
+    "lat": 26.47214,
+    "lon": 80.321619,
+    "place": "banarsi_tea",
+    "src": "osm",
+    "snap_m": 5.3
+   },
+   "time_of_day": "morning",
+   "reward_inr": 60,
+   "bhaukaal": 5,
+   "unlock": {
+    "after": [],
+    "bhaukaal": 0
+   },
+   "intro": [
+    {
+     "id": "m01_intro_03",
+     "npc": "guddu",
+     "hi": "आ गए वापस? शहर छोड़ के गए थे, शहर ने नहीं छोड़ा।",
+     "ro": "Aa gaye waapas? Shehar chhod ke gaye the, shehar ne nahin chhoda.",
+     "mood": "cheerful",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m01_intro_04",
+     "npc": "player",
+     "hi": "गुड्डू भइया, कोई काम हो तो बताओ।",
+     "ro": "Guddu bhaiya, koi kaam ho to batao.",
+     "mood": "neutral",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m01_intro_05",
+     "npc": "guddu",
+     "hi": "काम? ये छह कुल्हड़ हैं। गिराए बिना पहुँचा दो बस।",
+     "ro": "Kaam? Ye chheh kulhad hain. Giraaye bina pahuncha do bas.",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m01_intro_06",
+     "npc": "guddu",
+     "hi": "और गड्ढे देख के जाना। रास्ते भर वही हैं।",
+     "ro": "Aur gaddhe dekh ke jaana. Raaste bhar wahi hain.",
+     "mood": "neutral",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m01_outro_07",
+     "npc": "guddu",
+     "hi": "चौकस! कुल्हड़ बच गए।",
+     "ro": "Chaukas! Kulhad bach gaye.",
+     "mood": "proud",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m01_outro_08",
+     "npc": "guddu",
+     "hi": "ये लो पचास रुपये। पापा वाला उधार काट लिए हैं।",
+     "ro": "Ye lo pachaas rupaye. Papa waala udhaar kaat liye hain.",
+     "mood": "cheerful",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m01_fail_09",
+     "npc": "guddu",
+     "hi": "चाय कहाँ है? पैंट पे?",
+     "ro": "Chai kahaan hai? Pant pe?",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m01_fail_10",
+     "npc": "guddu",
+     "hi": "साले, डिलीवरी बोले थे, नहलाने को नहीं!",
+     "ro": "Saale, delivery bole the, nehlaane ko nahin!",
+     "mood": "angry",
+     "gender": "m",
+     "spice": 1
+    }
+   ],
+   "steps": [
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Take the tea from Guddu"
+     },
+     "npc": "guddu",
+     "lat": 26.47214,
+     "lon": 80.321619,
+     "place": "banarsi_tea",
+     "take": {
+      "item": "chai",
+      "name": "Six cups of chai"
+     }
+    },
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get on the cycle"
+     },
+     "kinds": [
+      "cycle",
+      "bike"
+     ],
+     "lend": "cycle"
+    },
+    {
+     "type": "care",
+     "hint": {
+      "en": "Ride smoothly. Hard braking, sharp turns and potholes spill the tea."
+     },
+     "item": "chai",
+     "n": 6,
+     "need": 3
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Two cups for Sevadar Ji, near the Gurudwara"
+     },
+     "npc": "sevadar",
+     "lat": 26.469166,
+     "lon": 80.3171,
+     "place": "gumti",
+     "give": {
+      "item": "chai",
+      "n": 2
+     },
+     "lines": [
+      {
+       "id": "m01_talk_01",
+       "npc": "sevadar",
+       "hi": "जीते रहो पुत्तर! अरे वाह, चाय तो गरम है!",
+       "ro": "Jeete raho puttar! Arre waah, chai to garam hai!",
+       "mood": "cheerful",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "The rest to the morning walkers at Kargil Park, before it goes cold"
+     },
+     "npc": "morning_walker",
+     "lat": 26.475964,
+     "lon": 80.314911,
+     "place": "kargil",
+     "seconds": 240,
+     "give": {
+      "item": "chai",
+      "n": 0,
+      "last": 1
+     },
+     "lines": [
+      {
+       "id": "m01_talk_02",
+       "npc": "morning_walker",
+       "hi": "शुगर है बेटा, इसलिए सिर्फ चार चम्मच चीनी।",
+       "ro": "Sugar hai beta, isliye sirf chaar chammach cheeni.",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    }
+   ],
+   "per_left": 10
+  },
+  {
+   "id": "m02",
+   "title": {
+    "hi": "लड्डू एक्सप्रेस",
+    "ro": "Laddu Express",
+    "en": "Laddu Express"
+   },
+   "giver": "bittan",
+   "giver_at": {
+    "lat": 26.469166,
+    "lon": 80.3171,
+    "place": "gumti",
+    "src": "osm",
+    "snap_m": 10.2
+   },
+   "time_of_day": "evening",
+   "reward_inr": 250,
+   "bhaukaal": 8,
+   "unlock": {
+    "after": [
+     "m01"
+    ],
+    "bhaukaal": 0
+   },
+   "intro": [
+    {
+     "id": "m02_intro_03",
+     "npc": "bittan",
+     "hi": "भतीजे की बरात है और हलवाई भाग गया! तुम जाओ, अभी!",
+     "ro": "Bhateeje ki baraat hai aur halwaai bhaag gaya! Tum jao, abhi!",
+     "mood": "shouting",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m02_intro_04",
+     "npc": "player",
+     "hi": "आंटी, इत्ता टाइम तो जाम में ही निकल जाएगा।",
+     "ro": "Aunty, itta time to jaam mein hi nikal jaayega.",
+     "mood": "worried",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m02_intro_05",
+     "npc": "bittan",
+     "hi": "बेटा, कानपुर के हो और जाम से डरते हो?",
+     "ro": "Beta, Kanpur ke ho aur jaam se darte ho?",
+     "mood": "sarcastic",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m02_intro_06",
+     "npc": "bittan",
+     "hi": "और लड्डू गिन के लाना, एक भी कम न हो!",
+     "ro": "Aur laddu gin ke laana, ek bhi kam na ho!",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m02_outro_07",
+     "npc": "bittan",
+     "hi": "जुग-जुग जियो! अब तुमाई शादी की बात चलाएँ?",
+     "ro": "Jug-jug jiyo! Ab tumaai shaadi ki baat chalaayein?",
+     "mood": "cheerful",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m02_outro_08",
+     "npc": "player",
+     "hi": "आंटी, गाड़ी ग़लत खड़ी है, हम निकलते हैं!",
+     "ro": "Aunty, gaadi galat khadi hai, hum nikalte hain!",
+     "mood": "scared",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m02_fail_09",
+     "npc": "phupha",
+     "hi": "हम पहले ही बोले थे! कोई सुनता है हमाई?",
+     "ro": "Hum pehle hi bole the! Koi sunta hai hamaai?",
+     "mood": "angry",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m02_fail_10",
+     "npc": "bittan",
+     "hi": "नालायक, बरात बिना मीठे के चली गई!",
+     "ro": "Naalaayak, baraat bina meethe ke chali gayi!",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 1
+    }
+   ],
+   "steps": [
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get on a bike"
+     },
+     "kinds": [
+      "bike",
+      "cycle"
+     ],
+     "lend": "bike"
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Collect the laddus at Bada Chauraha"
+     },
+     "npc": "dukandar",
+     "lat": 26.472646,
+     "lon": 80.352382,
+     "place": "bada",
+     "as": "Halwai",
+     "take": {
+      "item": "laddu",
+      "name": "Eleven boxes of laddu"
+     }
+    },
+    {
+     "type": "choice",
+     "hint": {
+      "en": "One box is open and it smells good"
+     },
+     "options": [
+      {
+       "hi": "एक चख लो",
+       "ro": "Ek chakh lo",
+       "effect": {
+        "bhaukaal": -1,
+        "stamina": 20,
+        "flag": "ate_laddu"
+       },
+       "en": "Taste one"
+      },
+      {
+       "hi": "ईमानदार रहो",
+       "ro": "Imaandaar raho",
+       "effect": {
+        "bhaukaal": 2
+       },
+       "en": "Stay honest"
+      }
+     ]
+    },
+    {
+     "type": "care",
+     "hint": {
+      "en": "Do not crush the boxes. Brake early."
+     },
+     "item": "laddu",
+     "n": 11,
+     "need": 7
+    },
+    {
+     "type": "block",
+     "hint": {
+      "en": "The band is blocking the road. Honk (H) to move them."
+     },
+     "n": 8,
+     "lat": 26.475964,
+     "lon": 80.314911,
+     "place": "kargil"
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Get to Moti Jheel before the procession leaves"
+     },
+     "npc": "phupha",
+     "lat": 26.47916,
+     "lon": 80.317892,
+     "place": "moti_metro",
+     "seconds": 300,
+     "give": {
+      "item": "laddu",
+      "n": 0,
+      "last": 1
+     },
+     "lines": [
+      {
+       "id": "m02_talk_01",
+       "npc": "phupha",
+       "hi": "लड्डू मँगवाए, हमसे किसी ने पूछा तक नहीं!",
+       "ro": "Laddu mangwaaye, hamse kisi ne poochha tak nahin!",
+       "mood": "angry",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m02_talk_02",
+       "npc": "dulha",
+       "hi": "फूफा जी, बाद में नाराज़ होना। एक लड्डू दो पहले।",
+       "ro": "Phupha ji, baad mein naaraaz hona. Ek laddu do pehle.",
+       "mood": "tired",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "title": {
+    "hi": "काकादेव फास्ट पैसेंजर",
+    "ro": "Kakadeo Fast Passenger",
+    "en": "Kakadeo Fast Passenger"
+   },
+   "giver": "rinku",
+   "giver_at": {
+    "lat": 26.48304,
+    "lon": 80.29808,
+    "place": "rawatpur",
+    "src": "osm",
+    "snap_m": 26.6
+   },
+   "time_of_day": "morning",
+   "reward_inr": 250,
+   "bhaukaal": 8,
+   "unlock": {
+    "after": [
+     "m02"
+    ],
+    "bhaukaal": 10
+   },
+   "intro": [
+    {
+     "id": "m03_intro_03",
+     "npc": "rinku",
+     "hi": "भइया! टेस्ट है साढ़े नौ पे, और हम गलत स्टेशन पे उतर गए!",
+     "ro": "Bhaiya! Test hai saadhe nau pe, aur hum galat station pe utar gaye!",
+     "mood": "scared",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m03_intro_04",
+     "npc": "player",
+     "hi": "बैठो। पढ़ाई हुई है?",
+     "ro": "Baitho. Padhaai hui hai?",
+     "mood": "neutral",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m03_intro_05",
+     "npc": "rinku",
+     "hi": "फ़िज़िक्स आधी हुई है। मैथ्स भगवान के नाम।",
+     "ro": "Physics aadhi hui hai. Maths bhagwaan ke naam.",
+     "mood": "worried",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m03_outro_06",
+     "npc": "madam",
+     "hi": "दो सेकंड और लगते तो गेट बंद था। जाओ, अंदर!",
+     "ro": "Do second aur lagte to gate band tha. Jao, andar!",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m03_outro_07",
+     "npc": "rinku",
+     "hi": "थैंक यू भइया! सिलेक्शन हुआ तो मिठाई पक्की!",
+     "ro": "Thank you bhaiya! Selection hua to mithai pakki!",
+     "mood": "excited",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m03_fail_08",
+     "npc": "madam",
+     "hi": "गेट बंद। अगले साल आना।",
+     "ro": "Gate band. Agle saal aana.",
+     "mood": "calm",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m03_fail_09",
+     "npc": "rinku",
+     "hi": "गया साला। चौथा ड्रॉप पक्का अब।",
+     "ro": "Gaya saala. Chautha drop pakka ab.",
+     "mood": "sad",
+     "gender": "m",
+     "spice": 1
+    }
+   ],
+   "steps": [
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get a bike. Rinku rides behind you."
+     },
+     "kinds": [
+      "bike"
+     ],
+     "lend": "bike"
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Pick up Rinku"
+     },
+     "npc": "rinku",
+     "lat": 26.48304,
+     "lon": 80.29808,
+     "place": "rawatpur",
+     "board": [
+      "rinku"
+     ]
+    },
+    {
+     "type": "gather",
+     "hint": {
+      "en": "Collect his things: admit card, pen and photo"
+     },
+     "item": null,
+     "label": "Exam things",
+     "count": 3,
+     "seconds": 420,
+     "lat": 26.470821,
+     "lon": 80.289975,
+     "place": "doublepulia",
+     "points": [
+      {
+       "lat": 26.470821,
+       "lon": 80.289975,
+       "place": "doublepulia",
+       "npc": "didi_cardigan",
+       "name": "Hostel warden",
+       "say": "Admit card bistar ke neeche tha."
+      },
+      {
+       "lat": 26.473486,
+       "lon": 80.293065,
+       "npc": "dukandar",
+       "name": "Stationery shop",
+       "say": "Pen le jao. Paise baad mein."
+      },
+      {
+       "lat": 26.476354,
+       "lon": 80.293319,
+       "npc": "clerk",
+       "name": "Photo studio",
+       "say": "Photo taiyaar hai."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "lines": [
+      {
+       "id": "m03_talk_01",
+       "npc": "rinku",
+       "hi": "भइया, एडमिट कार्ड मिल गया! फोटो में हम ही हैं ना?",
+       "ro": "Bhaiya, admit card mil gaya! Photo mein hum hi hain na?",
+       "mood": "worried",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m03_talk_02",
+       "npc": "player",
+       "hi": "तीन साल पुरानी फ़ोटो है। बाल थे तब।",
+       "ro": "Teen saal puraani photo hai. Baal the tab.",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Reach the exam centre at Gurudev before the gate closes"
+     },
+     "npc": "madam",
+     "lat": 26.491617,
+     "lon": 80.284393,
+     "place": "gurudev",
+     "seconds": 240,
+     "leave": "rinku"
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "title": {
+    "hi": "बत्ती गुल",
+    "ro": "Batti Gul",
+    "en": "Lights Out"
+   },
+   "giver": "bittan",
+   "giver_at": {
+    "lat": 26.452034,
+    "lon": 80.306591,
+    "place": "govind",
+    "src": "osm",
+    "snap_m": 23.9
+   },
+   "time_of_day": "night",
+   "world": {
+    "power_cut_radius_m": 400,
+    "lat": 26.452034,
+    "lon": 80.306591,
+    "place": "govind",
+    "src": "osm",
+    "snap_m": 23.9
+   },
+   "reward_inr": 300,
+   "bhaukaal": 10,
+   "unlock": {
+    "after": [
+     "m02"
+    ],
+    "bhaukaal": 15
+   },
+   "intro": [
+    {
+     "id": "m04_intro_06",
+     "npc": "bittan",
+     "hi": "चार घंटे से लाइट नहीं है! मोबाइल भी जाने वाला है!",
+     "ro": "Chaar ghante se light nahin hai! Mobile bhi jaane waala hai!",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m04_intro_07",
+     "npc": "player",
+     "hi": "शिकायत लिखवाई?",
+     "ro": "Shikaayat likhwaai?",
+     "mood": "neutral",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m04_intro_08",
+     "npc": "bittan",
+     "hi": "तीन बार! हर बार बोलते हैं, टीम निकल गई है। कहाँ निकल गई?",
+     "ro": "Teen baar! Har baar bolte hain, team nikal gayi hai. Kahaan nikal gayi?",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m04_outro_09",
+     "npc": "commentator",
+     "hi": "आ गई! लाइट आ गई!",
+     "ro": "Aa gayi! Light aa gayi!",
+     "mood": "excited",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m04_outro_10",
+     "npc": "bittan",
+     "hi": "जियो बेटा! आओ, पंखे के नीचे खाना खाओ।",
+     "ro": "Jiyo beta! Aao, pankhe ke neeche khaana khao.",
+     "mood": "cheerful",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m04_outro_11",
+     "npc": "munna",
+     "hi": "हमाई आ गई, बग़ल वाली गली की गई।",
+     "ro": "Hamaai aa gayi, bagal waali gali ki gayi.",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m04_fail_12",
+     "npc": "munna",
+     "hi": "आज नहीं होगा, कल आना।",
+     "ro": "Aaj nahin hoga, kal aana.",
+     "mood": "angry",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m04_fail_13",
+     "npc": "bittan",
+     "hi": "नालायक! अब मोमबत्ती लाओ, खड़े का हो!",
+     "ro": "Naalaayak! Ab mombatti laao, khade ka ho!",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 1
+    }
+   ],
+   "steps": [
+    {
+     "type": "gather",
+     "hint": {
+      "en": "Get five neighbours to sign the complaint"
+     },
+     "item": "papers",
+     "label": "Signatures",
+     "count": 5,
+     "points": [
+      {
+       "lat": 26.452034,
+       "lon": 80.306591,
+       "npc": "babu_paan",
+       "name": "Padosi",
+       "say": "Laao, kahaan sign karna hai?"
+      },
+      {
+       "lat": 26.450646,
+       "lon": 80.309547,
+       "npc": "aunty_sweater",
+       "name": "Aunty",
+       "say": "Fridge ka doodh phat gaya!"
+      },
+      {
+       "lat": 26.4479,
+       "lon": 80.309401,
+       "npc": "dadaji",
+       "name": "Dadaji",
+       "say": "Chashma kahaan hai hamaara?"
+      },
+      {
+       "lat": 26.447411,
+       "lon": 80.309282,
+       "npc": "student_m",
+       "name": "Student",
+       "say": "Kal paper hai bhaiya, light laao."
+      },
+      {
+       "lat": 26.452571,
+       "lon": 80.307918,
+       "npc": "majdoor",
+       "name": "Padosi",
+       "say": "Angootha chalega?"
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Find Munna the lineman at Vijay Nagar crossing"
+     },
+     "npc": "munna",
+     "lat": 26.462297,
+     "lon": 80.29397,
+     "place": "vijay",
+     "clip": "chai",
+     "lines": [
+      {
+       "id": "m04_talk_03",
+       "npc": "munna",
+       "hi": "फ़ॉल्ट पता है। सीढ़ी भी है। चाय पी लें पहले।",
+       "ro": "Fault pata hai. Seedhi bhi hai. Chai pi lein pehle.",
+       "mood": "calm",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m04_talk_04",
+       "npc": "player",
+       "hi": "आंटी भेजी हैं। नहीं चलोगे तो वो ख़ुद आएँगी।",
+       "ro": "Aunty bheji hain. Nahin chaloge to wo khud aayengi.",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m04_talk_05",
+       "npc": "munna",
+       "hi": "बिट्टन आंटी?! सीढ़ी पकड़ो, चलो!",
+       "ro": "Bittan aunty?! Seedhi pakdo, chalo!",
+       "mood": "scared",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "hint": {
+      "en": "How will you convince Munna?"
+     },
+     "options": [
+      {
+       "hi": "समोसा खिलाओ",
+       "ro": "Samosa khilao",
+       "effect": {
+        "money": -30,
+        "bhaukaal": 1
+       },
+       "en": "Buy him samosas"
+      },
+      {
+       "hi": "शिकायत का कागज़ दिखाओ",
+       "ro": "Shikaayat ka kaagaz dikhao",
+       "effect": {
+        "bhaukaal": 3
+       },
+       "en": "Show him the signed complaint"
+      },
+      {
+       "hi": "आंटी को फोन लगाओ",
+       "ro": "Aunty ko phone lagao",
+       "effect": {
+        "bhaukaal": 2,
+        "time": -20
+       },
+       "en": "Call Aunty"
+      }
+     ]
+    },
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get something with a second seat"
+     },
+     "kinds": [
+      "bike",
+      "car",
+      "auto"
+     ],
+     "lend": "bike",
+     "seats": 1
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Take Munna and his ladder with you"
+     },
+     "npc": "munna",
+     "lat": 26.462297,
+     "lon": 80.29397,
+     "place": "vijay",
+     "board": [
+      "munna"
+     ],
+     "take": {
+      "item": "ladder",
+      "name": "Munna and his ladder"
+     }
+    },
+    {
+     "type": "care",
+     "hint": {
+      "en": "The ladder sticks out. Slow down before you turn."
+     },
+     "item": "ladder",
+     "n": 5,
+     "need": 2
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Take Munna to the transformer in Govind Nagar"
+     },
+     "npc": "bittan",
+     "lat": 26.452034,
+     "lon": 80.306591,
+     "place": "govind",
+     "seconds": 300,
+     "give": {
+      "item": "ladder",
+      "n": 0,
+      "last": 1
+     },
+     "leave": "munna"
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "title": {
+    "hi": "बंदर के हाथ मोबाइल",
+    "ro": "Bandar ke Haath Mobile",
+    "en": "The Monkey Has My Phone"
+   },
+   "giver": "pinky",
+   "giver_at": {
+    "lat": 26.469229,
+    "lon": 80.238149,
+    "place": "panki_h",
+    "src": "osm",
+    "snap_m": 24.4
+   },
+   "time_of_day": "day",
+   "reward_inr": 350,
+   "bhaukaal": 10,
+   "unlock": {
+    "after": [
+     "m03"
+    ],
+    "bhaukaal": 25
+   },
+   "intro": [
+    {
+     "id": "m05_intro_04",
+     "npc": "pinky",
+     "hi": "अरे पकड़ो उसको! फ़ोन ले के भागा है!",
+     "ro": "Arre pakdo usko! Phone le ke bhaaga hai!",
+     "mood": "shouting",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m05_intro_05",
+     "npc": "player",
+     "hi": "चोर?",
+     "ro": "Chor?",
+     "mood": "shocked",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m05_intro_06",
+     "npc": "pinky",
+     "hi": "बंदर! फ़ोन कस्टमर का है, भागो पीछे!",
+     "ro": "Bandar! Phone customer ka hai, bhaago peechhe!",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m05_outro_07",
+     "npc": "pinky",
+     "hi": "एक खरोंच नहीं! वाह, शाबाश!",
+     "ro": "Ek kharonch nahin! Waah, shaabaash!",
+     "mood": "cheerful",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m05_outro_08",
+     "npc": "player",
+     "hi": "गैलरी में अट्ठाईस सेल्फ़ी हैं बंदर की।",
+     "ro": "Gallery mein atthaaees selfie hain bandar ki.",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m05_fail_09",
+     "npc": "pinky",
+     "hi": "गया। पेड़ पे बैठा है अब, फ़ोन ले के।",
+     "ro": "Gaya. Ped pe baitha hai ab, phone le ke.",
+     "mood": "sad",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m05_fail_10",
+     "npc": "pinky",
+     "hi": "वो कमीना फ़ोन ले गया यार! कस्टमर को का बोलें?",
+     "ro": "Wo kameena phone le gaya yaar! Customer ko ka bolein?",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 1
+    }
+   ],
+   "steps": [
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Buy bananas from the fruit seller"
+     },
+     "npc": "dukandar",
+     "lat": 26.468689,
+     "lon": 80.240958,
+     "as": "Fruit seller",
+     "take": {
+      "item": "bananas",
+      "name": "Bananas and mango juice"
+     }
+    },
+    {
+     "type": "chase",
+     "hint": {
+      "en": "Catch the monkey. You are faster on foot."
+     },
+     "target": "monkey_with_phone",
+     "speed_kmh": 11,
+     "lose_m": 70,
+     "path": [
+      {
+       "lat": 26.469229,
+       "lon": 80.238149
+      },
+      {
+       "lat": 26.469528,
+       "lon": 80.238523
+      },
+      {
+       "lat": 26.469721,
+       "lon": 80.239321
+      },
+      {
+       "lat": 26.469391,
+       "lon": 80.240305
+      },
+      {
+       "lat": 26.468689,
+       "lon": 80.240958
+      },
+      {
+       "lat": 26.467668,
+       "lon": 80.239772
+      },
+      {
+       "lat": 26.467606,
+       "lon": 80.238548
+      },
+      {
+       "lat": 26.467773,
+       "lon": 80.237625
+      },
+      {
+       "lat": 26.468757,
+       "lon": 80.238155
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "lines": [
+      {
+       "id": "m05_talk_01",
+       "npc": "pinky",
+       "hi": "देखो! वो सेल्फी ले रहा है हमाए फोन से!",
+       "ro": "Dekho! Wo selfie le raha hai hamaaye phone se!",
+       "mood": "angry",
+       "gender": "f",
+       "spice": 0
+      },
+      {
+       "id": "m05_talk_02",
+       "npc": "player",
+       "hi": "एंगल तो सही पकड़ा है।",
+       "ro": "Angle to sahi pakda hai.",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m05_talk_03",
+       "npc": "pinky",
+       "hi": "हँस लो। फ़ोन तुम दिलाओगे फिर।",
+       "ro": "Hans lo. Phone tum dilaoge phir.",
+       "mood": "sarcastic",
+       "gender": "f",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "hint": {
+      "en": "The monkey wants a deal"
+     },
+     "options": [
+      {
+       "hi": "केला दो",
+       "ro": "Kela do",
+       "effect": {
+        "success": false,
+        "line": "one_banana_only"
+       },
+       "en": "Give the bananas"
+      },
+      {
+       "hi": "मैंगो जूस दो",
+       "ro": "Mango juice do",
+       "effect": {
+        "success": true,
+        "bhaukaal": 3,
+        "item": "phone"
+       },
+       "en": "Give the mango juice"
+      },
+      {
+       "hi": "अपनी टोपी दो",
+       "ro": "Apni topi do",
+       "effect": {
+        "success": true,
+        "bhaukaal": 5,
+        "cosmetic": "lose_cap",
+        "item": "phone"
+       },
+       "en": "Give your cap"
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Take the phone back to Pinky"
+     },
+     "npc": "pinky",
+     "lat": 26.469229,
+     "lon": 80.238149,
+     "place": "panki_h",
+     "give": {
+      "item": "phone",
+      "n": 0,
+      "last": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "title": {
+    "hi": "माल जाजमऊ से",
+    "ro": "Maal Jajmau Se",
+    "en": "Goods from Jajmau"
+   },
+   "giver": "rashid",
+   "giver_at": {
+    "lat": 26.432786,
+    "lon": 80.404335,
+    "place": "tannery",
+    "src": "osm",
+    "snap_m": 12.1
+   },
+   "time_of_day": "day",
+   "reward_inr": 800,
+   "bhaukaal": 12,
+   "unlock": {
+    "after": [
+     "m03",
+     "m04"
+    ],
+    "bhaukaal": 35
+   },
+   "intro": [
+    {
+     "id": "m06_intro_03",
+     "npc": "rashid",
+     "hi": "बेटा, ये चमड़ा दादा के नुस्ख़े से बना है। बारिश में भी कुछ नहीं होगा।",
+     "ro": "Beta, ye chamda dada ke nuskhe se bana hai. Baarish mein bhi kuchh nahin hoga.",
+     "mood": "proud",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m06_intro_04",
+     "npc": "player",
+     "hi": "चाचा, महक बहुत है।",
+     "ro": "Chacha, mehak bahut hai.",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m06_intro_05",
+     "npc": "rashid",
+     "hi": "आदत पड़ जाएगी। बिल रख लो, रास्ते में काम आएगा।",
+     "ro": "Aadat pad jaayegi. Bill rakh lo, raaste mein kaam aayega.",
+     "mood": "calm",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m06_outro_06",
+     "npc": "rashid",
+     "hi": "पार्टी को माल पसंद आ गया। ये लो, और ये बेल्ट तोहफा।",
+     "ro": "Party ko maal pasand aa gaya. Ye lo, aur ye belt tohfa.",
+     "mood": "proud",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m06_outro_07",
+     "npc": "rashid",
+     "hi": "पेट बढ़े तो आ जाना, छेद कर देंगे।",
+     "ro": "Pet badhe to aa jaana, chhed kar denge.",
+     "mood": "cheerful",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m06_fail_08",
+     "npc": "daroga",
+     "hi": "काग़ज़ जेब में थे तो भागे काहे? चलो थाने।",
+     "ro": "Kaagaz jeb mein the to bhaage kaahe? Chalo thaane.",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m06_fail_09",
+     "npc": "rashid",
+     "hi": "बेटा, माल गया तो गया, बिल तो बचा लेते।",
+     "ro": "Beta, maal gaya to gaya, bill to bacha lete.",
+     "mood": "sad",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "steps": [
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get a bike, car or auto"
+     },
+     "kinds": [
+      "bike",
+      "car",
+      "auto"
+     ],
+     "lend": "bike"
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Pick up the samples at the Jajmau tannery"
+     },
+     "npc": "rashid",
+     "lat": 26.432786,
+     "lon": 80.404335,
+     "place": "tannery",
+     "take": {
+      "item": "leather",
+      "name": "Leather samples and the bill"
+     }
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Drive through Harjinder Nagar. The police are checking there."
+     },
+     "npc": "daroga",
+     "lat": 26.416204,
+     "lon": 80.392332,
+     "place": "harjinder",
+     "lines": [
+      {
+       "id": "m06_talk_01",
+       "npc": "daroga",
+       "hi": "गाड़ी साइड में। बोरे में का है? इत्ती महक?",
+       "ro": "Gaadi side mein. Bore mein ka hai? Itti mehak?",
+       "mood": "neutral",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m06_talk_02",
+       "npc": "player",
+       "hi": "चमड़े के सैंपल हैं साहब, जाजमऊ से।",
+       "ro": "Chamde ke sample hain saahab, Jajmau se.",
+       "mood": "neutral",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "hint": {
+      "en": "The inspector is waiting"
+     },
+     "options": [
+      {
+       "hi": "बिल और कागज़ दिखाओ",
+       "ro": "Bill aur kaagaz dikhao",
+       "effect": {
+        "bhaukaal": 3,
+        "skip_step": "police",
+        "line": "papers_ok"
+       },
+       "en": "Show the bill and papers"
+      },
+      {
+       "hi": "चाचा विधायक हैं बोलो",
+       "ro": "Chacha vidhaayak hain bolo",
+       "effect": {
+        "money": -200,
+        "bhaukaal": -3,
+        "skip_step": "police"
+       },
+       "en": "Say your uncle is an MLA"
+      },
+      {
+       "hi": "निकल लो!",
+       "ro": "Nikal lo!",
+       "effect": {
+        "bhaukaal": 5,
+        "police_stars": 2
+       },
+       "en": "Drive off"
+      }
+     ]
+    },
+    {
+     "type": "police",
+     "hint": {
+      "en": "Lose the police. Get out of their sight."
+     },
+     "stars": 2
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Deliver the goods on Meston Road"
+     },
+     "npc": "dukandar",
+     "lat": 26.46963,
+     "lon": 80.349079,
+     "place": "meston",
+     "as": "Shoe trader",
+     "give": {
+      "item": "leather",
+      "n": 0,
+      "last": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "title": {
+    "hi": "टिकट का जुगाड़",
+    "ro": "Ticket ka Jugaad",
+    "en": "One Ticket, Any Price"
+   },
+   "giver": "guddu",
+   "giver_at": {
+    "lat": 26.481246,
+    "lon": 80.347354,
+    "place": "green",
+    "src": "osm",
+    "snap_m": 101.5
+   },
+   "time_of_day": "day",
+   "world": {
+    "match_day": true
+   },
+   "reward_inr": 400,
+   "bhaukaal": 12,
+   "unlock": {
+    "after": [
+     "m05"
+    ],
+    "bhaukaal": 45
+   },
+   "intro": [
+    {
+     "id": "m07_intro_05",
+     "npc": "guddu",
+     "hi": "गुरु! ग्रीन पार्क में मैच है और हम यहाँ चाय बेच रहे हैं!",
+     "ro": "Guru! Green Park mein match hai aur hum yahaan chai bech rahe hain!",
+     "mood": "excited",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m07_intro_06",
+     "npc": "player",
+     "hi": "टिकट है?",
+     "ro": "Ticket hai?",
+     "mood": "neutral",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m07_intro_07",
+     "npc": "guddu",
+     "hi": "होती तो तुमको बुलाते का? जुगाड़ लगाओ!",
+     "ro": "Hoti to tumko bulaate ka? Jugaad lagao!",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m07_outro_08",
+     "npc": "guddu",
+     "hi": "स्टूडेंट गैलरी! गेंद नहीं दिखती, पर माहौल देखो!",
+     "ro": "Student gallery! Gend nahin dikhti, par maahaul dekho!",
+     "mood": "excited",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m07_outro_09",
+     "npc": "player",
+     "hi": "आप किस चीज़ के स्टूडेंट हो भइया?",
+     "ro": "Aap kis cheez ke student ho bhaiya?",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m07_outro_10",
+     "npc": "guddu",
+     "hi": "ज़िंदगी के, गुरु।",
+     "ro": "Zindagi ke, guru.",
+     "mood": "proud",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m07_fail_11",
+     "npc": "pauwa",
+     "hi": "समोसे ठंडे हो गए, टिकट गई।",
+     "ro": "Samose thande ho gaye, ticket gayi.",
+     "mood": "sad",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m07_fail_12",
+     "npc": "guddu",
+     "hi": "चलो यार, दुकान पे रेडियो सुन लेंगे।",
+     "ro": "Chalo yaar, dukaan pe radio sun lenge.",
+     "mood": "sad",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "steps": [
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Ask at the Green Park gate"
+     },
+     "npc": "gate_uncle",
+     "lat": 26.481246,
+     "lon": 80.347354,
+     "place": "green",
+     "lines": [
+      {
+       "id": "m07_talk_01",
+       "npc": "gate_uncle",
+       "hi": "हाउसफ़ुल है। नवीन मार्केट जाओ, पउवा भाई बैठे होंगे।",
+       "ro": "Housefull hai. Naveen Market jao, Pauwa bhai baithe honge.",
+       "mood": "calm",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Find Pauwa Bhai in Naveen Market"
+     },
+     "npc": "pauwa",
+     "lat": 26.474072,
+     "lon": 80.34545,
+     "place": "naveen",
+     "lines": [
+      {
+       "id": "m07_talk_02",
+       "npc": "pauwa",
+       "hi": "अपना आदमी है अंदर। पर उसको समोसा पसंद है।",
+       "ro": "Apna aadmi hai andar. Par usko samosa pasand hai.",
+       "mood": "proud",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m07_talk_03",
+       "npc": "player",
+       "hi": "उसको कि आपको?",
+       "ro": "Usko ki aapko?",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m07_talk_04",
+       "npc": "pauwa",
+       "hi": "बिरहाना रोड वाला। और सवाल न पूछो।",
+       "ro": "Birhana Road waala. Aur sawaal na poochho.",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Buy samosas on Birhana Road"
+     },
+     "npc": "dukandar",
+     "lat": 26.463833,
+     "lon": 80.355381,
+     "place": "pappu",
+     "as": "Samosa seller",
+     "take": {
+      "item": "samosa",
+      "name": "A bag of hot samosas"
+     }
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Back to Pauwa Bhai while they are hot"
+     },
+     "npc": "pauwa",
+     "lat": 26.474072,
+     "lon": 80.34545,
+     "place": "naveen",
+     "seconds": 260,
+     "give": {
+      "item": "samosa",
+      "n": 0,
+      "last": 1
+     },
+     "take": {
+      "item": "tickets",
+      "name": "Two student gallery tickets"
+     }
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Get to Green Park before the toss"
+     },
+     "npc": "student_m",
+     "lat": 26.481246,
+     "lon": 80.347354,
+     "place": "green",
+     "seconds": 240,
+     "as": "Boy without a ticket"
+    },
+    {
+     "type": "choice",
+     "hint": {
+      "en": "A boy outside the gate has lost his ticket"
+     },
+     "options": [
+      {
+       "hi": "अपनी टिकट दे दो",
+       "ro": "Apni ticket de do",
+       "effect": {
+        "bhaukaal": 15,
+        "money": 0,
+        "ending": "roof_view"
+       },
+       "en": "Give him your ticket"
+      },
+      {
+       "hi": "आगे बढ़ो",
+       "ro": "Aage badho",
+       "effect": {
+        "bhaukaal": -2,
+        "ending": "gallery_view"
+       },
+       "en": "Walk past"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "title": {
+    "hi": "गाड़ी छूटने वाली है",
+    "ro": "Gaadi Chhootne Waali Hai",
+    "en": "The Train Is Leaving"
+   },
+   "giver": "bittan",
+   "giver_at": {
+    "lat": 26.481443,
+    "lon": 80.316398,
+    "place": "swaroop",
+    "src": "overture",
+    "snap_m": 9.3
+   },
+   "time_of_day": "evening",
+   "reward_inr": 500,
+   "bhaukaal": 14,
+   "unlock": {
+    "after": [
+     "m06"
+    ],
+    "bhaukaal": 60
+   },
+   "intro": [
+    {
+     "id": "m08_intro_06",
+     "npc": "bittan",
+     "hi": "ट्रेन छूट गई तो बहन की लड़की की गोद भराई छूट जाएगी!",
+     "ro": "Train chhoot gayi to behen ki ladki ki god bharaai chhoot jaayegi!",
+     "mood": "shouting",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m08_intro_07",
+     "npc": "player",
+     "hi": "कित्ते बजे की है?",
+     "ro": "Kitte baje ki hai?",
+     "mood": "neutral",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m08_intro_08",
+     "npc": "bittan",
+     "hi": "बजे छोड़ो, गाड़ी निकालो!",
+     "ro": "Baje chhodo, gaadi nikaalo!",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m08_outro_09",
+     "npc": "bittan",
+     "hi": "ये लो बेटा, पाँच सौ। और पूड़ी, गरम है।",
+     "ro": "Ye lo beta, paanch sau. Aur poodi, garam hai.",
+     "mood": "cheerful",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m08_outro_10",
+     "npc": "player",
+     "hi": "पूरे कानपुर को काट के आए, और ट्रेन अभी इटावा में है।",
+     "ro": "Poore Kanpur ko kaat ke aaye, aur train abhi Etawah mein hai.",
+     "mood": "tired",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m08_fail_11",
+     "npc": "announcer",
+     "hi": "गाड़ी प्लेटफॉर्म से जा चुकी है। असुविधा के लिए खेद है।",
+     "ro": "Gaadi platform se ja chuki hai. Asuvidha ke liye khed hai.",
+     "mood": "calm",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m08_fail_12",
+     "npc": "bittan",
+     "hi": "पहली बार ट्रेन टाइम पे आई, और तुम लेट, नालायक!",
+     "ro": "Pehli baar train time pe aayi, aur tum late, naalaayak!",
+     "mood": "angry",
+     "gender": "f",
+     "spice": 1
+    }
+   ],
+   "steps": [
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get in Aunty's car"
+     },
+     "kinds": [
+      "car",
+      "auto"
+     ],
+     "lend": "car",
+     "seats": 1
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Pick up Aunty and her luggage"
+     },
+     "npc": "bittan",
+     "lat": 26.481443,
+     "lon": 80.316398,
+     "place": "swaroop",
+     "board": [
+      "bittan"
+     ],
+     "take": {
+      "item": "bags",
+      "name": "Aunty, seven bags and a pickle jar"
+     }
+    },
+    {
+     "type": "via",
+     "hint": {
+      "en": "Get out through Chunniganj"
+     },
+     "radius": 45,
+     "lat": 26.477013,
+     "lon": 80.337055,
+     "place": "chunni",
+     "seconds": 200
+    },
+    {
+     "type": "talk",
+     "lines": [
+      {
+       "id": "m08_talk_01",
+       "npc": "bittan",
+       "hi": "गैस बंद की थी? बेटा, लौट के देख लें?",
+       "ro": "Gas band ki thi? Beta, laut ke dekh lein?",
+       "mood": "worried",
+       "gender": "f",
+       "spice": 0
+      },
+      {
+       "id": "m08_talk_02",
+       "npc": "player",
+       "hi": "आंटी, ट्रेन छूट जाएगी, गैस छोड़ो।",
+       "ro": "Aunty, train chhoot jaayegi, gas chhodo.",
+       "mood": "worried",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "via",
+     "hint": {
+      "en": "Push through to Ghantaghar"
+     },
+     "radius": 55,
+     "lat": 26.456691,
+     "lon": 80.349638,
+     "place": "ghantaghar",
+     "seconds": 300
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Reach Kanpur Central, city side"
+     },
+     "npc": "majdoor",
+     "lat": 26.455157,
+     "lon": 80.351319,
+     "place": "central",
+     "as": "Coolie",
+     "seconds": 120,
+     "leave": "bittan",
+     "give": {
+      "item": "bags",
+      "n": 0,
+      "last": 1
+     },
+     "lines": [
+      {
+       "id": "m08_talk_03",
+       "npc": "announcer",
+       "hi": "यात्रीगण कृपया ध्यान दें। गाड़ी अपने समय से चार घंटे की देरी से चल रही है।",
+       "ro": "Yaatrigan kripya dhyaan dein. Gaadi apne samay se chaar ghante ki deri se chal rahi hai.",
+       "mood": "calm",
+       "gender": "f",
+       "spice": 0
+      },
+      {
+       "id": "m08_talk_04",
+       "npc": "player",
+       "hi": "चार घंटे?!",
+       "ro": "Chaar ghante?!",
+       "mood": "shocked",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m08_talk_05",
+       "npc": "bittan",
+       "hi": "अच्छा है, पूड़ी निकालो फिर।",
+       "ro": "Achchha hai, poodi nikaalo phir.",
+       "mood": "cheerful",
+       "gender": "f",
+       "spice": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "title": {
+    "hi": "उधारी और रंगबाजी",
+    "ro": "Udhaari aur Rangbaazi",
+    "en": "Old Debts"
+   },
+   "giver": "guddu",
+   "giver_at": {
+    "lat": 26.47214,
+    "lon": 80.321619,
+    "place": "banarsi_tea",
+    "src": "osm",
+    "snap_m": 5.3
+   },
+   "time_of_day": "evening",
+   "reward_inr": 600,
+   "bhaukaal": 16,
+   "unlock": {
+    "after": [
+     "m07"
+    ],
+    "bhaukaal": 75
+   },
+   "intro": [
+    {
+     "id": "m09_intro_04",
+     "npc": "guddu",
+     "hi": "टीटू भौकाली की कॉपी भर गई है। तीन हज़ार की चाय पी गया!",
+     "ro": "Titu Bhaukaali ki copy bhar gayi hai. Teen hazaar ki chai pi gaya!",
+     "mood": "angry",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m09_intro_05",
+     "npc": "player",
+     "hi": "रंगबाज है?",
+     "ro": "Rangbaaz hai?",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m09_intro_06",
+     "npc": "guddu",
+     "hi": "बुलेट किस्त पे है, चेन किराये की। ऐसा रंगबाज़ है।",
+     "ro": "Bullet kist pe hai, chain kiraaye ki. Aisa rangbaaz hai.",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m09_outro_07",
+     "npc": "guddu",
+     "hi": "ये का है? सिक्के?",
+     "ro": "Ye ka hai? Sikke?",
+     "mood": "shocked",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m09_outro_08",
+     "npc": "player",
+     "hi": "गुल्लक फोड़ के लाया है बेचारा। छोटी बहन की।",
+     "ro": "Gullak phod ke laaya hai bechaara. Chhoti behen ki.",
+     "mood": "sad",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m09_outro_09",
+     "npc": "guddu",
+     "hi": "अरे यार। पाँच सौ वापस दे आना। बोलना, चाय पीने आ जाए।",
+     "ro": "Arre yaar. Paanch sau waapas de aana. Bolna, chai peene aa jaaye.",
+     "mood": "neutral",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m09_fail_10",
+     "npc": "titu",
+     "hi": "हा हा! देख लिए सालों टीटू को?",
+     "ro": "Ha ha! Dekh liye saalon Titu ko?",
+     "mood": "proud",
+     "gender": "m",
+     "spice": 1
+    },
+    {
+     "id": "m09_fail_11",
+     "npc": "guddu",
+     "hi": "कोई बात नहीं। पेट्रोल खतम होगा तो यहीं आएगा।",
+     "ro": "Koi baat nahin. Petrol khatam hoga to yahin aayega.",
+     "mood": "tired",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "steps": [
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get on a bike"
+     },
+     "kinds": [
+      "bike"
+     ],
+     "lend": "bike"
+    },
+    {
+     "type": "via",
+     "hint": {
+      "en": "Find Titu on P Road"
+     },
+     "radius": 45,
+     "lat": 26.468537,
+     "lon": 80.328235,
+     "place": "proad"
+    },
+    {
+     "type": "follow",
+     "hint": {
+      "en": "Follow Titu. Not too close, or he will notice."
+     },
+     "target": "titu_bullet",
+     "min_dist": 9,
+     "max_dist": 95,
+     "speed_kmh": 27,
+     "path": [
+      {
+       "lat": 26.468537,
+       "lon": 80.328235,
+       "place": "proad",
+       "src": "overture",
+       "snap_m": 3.0
+      },
+      {
+       "lat": 26.469047,
+       "lon": 80.324439,
+       "place": "sisamau",
+       "src": "overture",
+       "snap_m": 34.1
+      },
+      {
+       "lat": 26.461829,
+       "lon": 80.324261,
+       "place": "jarib",
+       "src": "overture",
+       "snap_m": 0.1
+      },
+      {
+       "lat": 26.461056,
+       "lon": 80.309104,
+       "place": "fazalganj",
+       "src": "overture",
+       "snap_m": 6.4
+      },
+      {
+       "lat": 26.4675,
+       "lon": 80.298491,
+       "place": "shastri",
+       "src": "overture",
+       "snap_m": 14.2
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Titu has stopped. Talk to him."
+     },
+     "npc": "titu",
+     "lat": 26.4675,
+     "lon": 80.298491,
+     "lines": [
+      {
+       "id": "m09_talk_01",
+       "npc": "titu",
+       "hi": "अबे जानते हो हम कौन हैं? पूरा पी रोड सलाम ठोकता है!",
+       "ro": "Abe jaante ho hum kaun hain? Poora P Road salaam thokta hai!",
+       "mood": "angry",
+       "gender": "m",
+       "spice": 1
+      },
+      {
+       "id": "m09_talk_02",
+       "npc": "player",
+       "hi": "गुड्डू भइया भेजे हैं। तीन हज़ार बाक़ी है चाय का।",
+       "ro": "Guddu bhaiya bheje hain. Teen hazaar baaki hai chai ka.",
+       "mood": "neutral",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m09_talk_03",
+       "npc": "titu",
+       "hi": "धीरे बोलो यार... वो लड़की देख रही है।",
+       "ro": "Dheere bolo yaar... wo ladki dekh rahi hai.",
+       "mood": "scared",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "hint": {
+      "en": "What will you do?"
+     },
+     "options": [
+      {
+       "hi": "इज़्ज़त से माँगो",
+       "ro": "Izzat se maango",
+       "effect": {
+        "bhaukaal": 6,
+        "skip_step": "chase",
+        "item": "coins"
+       },
+       "en": "Ask politely"
+      },
+      {
+       "hi": "ज़ोर से हिसाब पढ़ो",
+       "ro": "Zor se hisaab padho",
+       "effect": {
+        "bhaukaal": 10,
+        "line": "crowd_laughs"
+       },
+       "en": "Read out the full bill, loudly"
+      },
+      {
+       "hi": "कंटाप की धमकी दो",
+       "ro": "Kantaap ki dhamki do",
+       "effect": {
+        "bhaukaal": 3
+       },
+       "en": "Threaten him"
+      }
+     ]
+    },
+    {
+     "type": "chase",
+     "hint": {
+      "en": "Titu is running! Stay next to his bike."
+     },
+     "target": "titu_bullet",
+     "speed_kmh": 36,
+     "lose_m": 170,
+     "path": [
+      {
+       "lat": 26.4675,
+       "lon": 80.298491,
+       "place": "shastri",
+       "src": "overture",
+       "snap_m": 14.2
+      },
+      {
+       "lat": 26.462297,
+       "lon": 80.29397,
+       "place": "vijay",
+       "src": "osm",
+       "snap_m": 1.4
+      },
+      {
+       "lat": 26.473486,
+       "lon": 80.293065,
+       "place": "kakadeo_st",
+       "src": "osm",
+       "snap_m": 11.1
+      },
+      {
+       "lat": 26.47273,
+       "lon": 80.305521,
+       "place": "jk",
+       "src": "osm",
+       "snap_m": 92.8
+      },
+      {
+       "lat": 26.469166,
+       "lon": 80.3171,
+       "place": "gumti",
+       "src": "osm",
+       "snap_m": 10.2
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Take the money to Guddu"
+     },
+     "npc": "guddu",
+     "lat": 26.47214,
+     "lon": 80.321619,
+     "place": "banarsi_tea",
+     "give": {
+      "item": "coins",
+      "n": 0,
+      "last": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "title": {
+    "hi": "आरती पिकअप",
+    "ro": "Aarti Pickup",
+    "en": "Four Aunties, One Aarti"
+   },
+   "giver": "bittan",
+   "giver_at": {
+    "lat": 26.44098,
+    "lon": 80.342107,
+    "place": "kidwai",
+    "src": "osm",
+    "snap_m": 11.7
+   },
+   "time_of_day": "evening",
+   "note": "Evening aarti at this ghat is staged for the mission; the real schedule is unverified.",
+   "reward_inr": 500,
+   "bhaukaal": 16,
+   "unlock": {
+    "after": [
+     "m08"
+    ],
+    "bhaukaal": 90
+   },
+   "intro": [
+    {
+     "id": "m10_intro_04",
+     "npc": "bittan",
+     "hi": "आज घाट चलेंगे। चार लोग हैं, और एक ढोलक।",
+     "ro": "Aaj ghaat chalenge. Chaar log hain, aur ek dholak.",
+     "mood": "cheerful",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m10_intro_05",
+     "npc": "player",
+     "hi": "आंटी, गाड़ी में जगह कहाँ है इत्ती?",
+     "ro": "Aunty, gaadi mein jagah kahaan hai itti?",
+     "mood": "worried",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m10_intro_06",
+     "npc": "bittan",
+     "hi": "ढोलक तुम पकड़ लेना।",
+     "ro": "Dholak tum pakad lena.",
+     "mood": "sarcastic",
+     "gender": "f",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m10_outro_07",
+     "npc": "bittan",
+     "hi": "देखो बेटा। दिन भर चिल्लम-चिल्ली, और शाम को ये।",
+     "ro": "Dekho beta. Din bhar chillam-chilli, aur shaam ko ye.",
+     "mood": "calm",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m10_outro_08",
+     "npc": "player",
+     "hi": "हाँ आंटी। इसी के लिए वापस आए थे।",
+     "ro": "Haan aunty. Isi ke liye waapas aaye the.",
+     "mood": "calm",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m10_outro_09",
+     "npc": "bittan",
+     "hi": "अच्छा, अब घर कौन छोड़ेगा?",
+     "ro": "Achchha, ab ghar kaun chhodega?",
+     "mood": "cheerful",
+     "gender": "f",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m10_fail_10",
+     "npc": "bittan",
+     "hi": "दीये बुझ गए बेटा। कल फिर आएँगे, सब लोग।",
+     "ro": "Deeye bujh gaye beta. Kal phir aayenge, sab log.",
+     "mood": "sad",
+     "gender": "f",
+     "spice": 0
+    }
+   ],
+   "steps": [
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get in the car. There are four of them."
+     },
+     "kinds": [
+      "car",
+      "auto"
+     ],
+     "lend": "car",
+     "seats": 3
+    },
+    {
+     "type": "gather",
+     "hint": {
+      "en": "Pick up the aunties, each from her own lane"
+     },
+     "item": "aunty",
+     "label": "Aunties",
+     "count": 3,
+     "points": [
+      {
+       "lat": 26.44098,
+       "lon": 80.342107,
+       "npc": "bittan",
+       "board": 1,
+       "name": "Bittan Aunty",
+       "say": "Aage waali seat hamaai hai."
+      },
+      {
+       "lat": 26.450949,
+       "lon": 80.348024,
+       "npc": "aunty_dupatta",
+       "board": 1,
+       "name": "Aunty",
+       "say": "Dholak sambhaal ke!"
+      },
+      {
+       "lat": 26.464147,
+       "lon": 80.356842,
+       "npc": "aunty_sweater",
+       "board": 1,
+       "name": "Aunty",
+       "say": "Itti der laga di?"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "lines": [
+      {
+       "id": "m10_talk_01",
+       "npc": "aunty_chorus",
+       "hi": "भइया धीरे! ढोलक गिर जाएगी!",
+       "ro": "Bhaiya dheere! Dholak gir jaayegi!",
+       "mood": "angry",
+       "gender": "f",
+       "spice": 0
+      },
+      {
+       "id": "m10_talk_02",
+       "npc": "bittan",
+       "hi": "आगे वाली सीट हमाई है। घुटने ख़राब हैं।",
+       "ro": "Aage waali seat hamaai hai. Ghutne kharaab hain.",
+       "mood": "angry",
+       "gender": "f",
+       "spice": 0
+      },
+      {
+       "id": "m10_talk_03",
+       "npc": "aunty_chorus",
+       "hi": "तो हमाए ठीक हैं का?",
+       "ro": "To hamaaye theek hain ka?",
+       "mood": "sarcastic",
+       "gender": "f",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "care",
+     "hint": {
+      "en": "Drive gently or the singing stops"
+     },
+     "item": "dholak",
+     "n": 4,
+     "need": 1
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Reach Sarsaiya Ghat before the aarti starts"
+     },
+     "npc": "sevadar",
+     "lat": 26.478627,
+     "lon": 80.358266,
+     "place": "sarsaiya",
+     "as": "Pandit ji",
+     "seconds": 260,
+     "leave": 1,
+     "give": {
+      "item": "dholak",
+      "n": 0,
+      "last": 1
+     }
+    },
+    {
+     "type": "gather",
+     "hint": {
+      "en": "Pick up the litter by the ghat, on foot"
+     },
+     "thing": 1,
+     "label": "Litter",
+     "count": 6,
+     "points": [
+      {
+       "lat": 26.478627,
+       "lon": 80.358266,
+       "place": "sarsaiya"
+      }
+     ],
+     "scatter_m": 16,
+     "bonus": {
+      "bhaukaal": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "title": {
+    "hi": "गंगा मेला: रंग बरसे",
+    "ro": "Ganga Mela: Rang Barse",
+    "en": "Ganga Mela"
+   },
+   "giver": "rashid",
+   "giver_at": {
+    "lat": 26.464775,
+    "lon": 80.352899,
+    "place": "general",
+    "src": "overture",
+    "snap_m": 9.9
+   },
+   "time_of_day": "morning",
+   "world": {
+    "holi_crowd": true
+   },
+   "note": "Real tradition: colour carts start from Hatia, pass old mohallas, end at Rajjan Babu Park about 2 pm; evening mela at Sarsaiya Ghat. Hatia is not in our map data, so General Ganj stands in for it.",
+   "reward_inr": 700,
+   "bhaukaal": 20,
+   "unlock": {
+    "after": [
+     "m09",
+     "m10"
+    ],
+    "bhaukaal": 110
+   },
+   "intro": [
+    {
+     "id": "m11_intro_04",
+     "npc": "rashid",
+     "hi": "आओ बेटा! पूरे साल चमड़ा रंगते हैं, आज मोहल्ला रंगेंगे।",
+     "ro": "Aao beta! Poore saal chamda rangte hain, aaj mohalla rangenge.",
+     "mood": "cheerful",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m11_intro_05",
+     "npc": "player",
+     "hi": "चाचा, आप भी?",
+     "ro": "Chacha, aap bhi?",
+     "mood": "excited",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m11_intro_06",
+     "npc": "rashid",
+     "hi": "आज कोई नहीं बचेगा बेटा।",
+     "ro": "Aaj koi nahin bachega beta.",
+     "mood": "cheerful",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m11_outro_07",
+     "npc": "rashid",
+     "hi": "बयालीस में अंग्रेज़ों ने रोका था, सुनते हैं। तब से ज़िद है हमाई।",
+     "ro": "Bayaalees mein angrezon ne roka tha, sunte hain. Tab se zid hai hamaai.",
+     "mood": "calm",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m11_outro_08",
+     "npc": "bittan",
+     "hi": "चाचा, गुझिया लो! बेटा, तुम तो पहचान में नहीं आ रहे!",
+     "ro": "Chacha, gujhiya lo! Beta, tum to pehchaan mein nahin aa rahe!",
+     "mood": "cheerful",
+     "gender": "f",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m11_fail_09",
+     "npc": "rashid",
+     "hi": "ड्रम सड़क पे गिर गया, और कुर्ता अभी भी सफ़ेद है।",
+     "ro": "Drum sadak pe gir gaya, aur kurta abhi bhi safed hai.",
+     "mood": "sad",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "steps": [
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get in a car or an auto. The drums are heavy."
+     },
+     "kinds": [
+      "car",
+      "auto"
+     ],
+     "lend": "erick"
+    },
+    {
+     "type": "gather",
+     "hint": {
+      "en": "Collect five drums of colour"
+     },
+     "item": "drums",
+     "label": "Drums",
+     "count": 5,
+     "points": [
+      {
+       "lat": 26.464775,
+       "lon": 80.352899,
+       "npc": "dukandar",
+       "name": "Colour trader",
+       "say": "Laal waala, pakka rang."
+      },
+      {
+       "lat": 26.464161,
+       "lon": 80.359566,
+       "npc": "chacha_kurta",
+       "name": "Colour trader",
+       "say": "Peela le jao beta."
+      },
+      {
+       "lat": 26.464147,
+       "lon": 80.356842,
+       "npc": "babu_paan",
+       "name": "Colour trader",
+       "say": "Hara. Do din nahin chhootega."
+      },
+      {
+       "lat": 26.46963,
+       "lon": 80.349079,
+       "npc": "dukandar",
+       "name": "Colour trader",
+       "say": "Neela, sambhaal ke."
+      },
+      {
+       "lat": 26.466549,
+       "lon": 80.347208,
+       "npc": "majdoor",
+       "name": "Colour trader",
+       "say": "Baingani, aakhri hai."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "lines": [
+      {
+       "id": "m11_talk_01",
+       "npc": "commentator",
+       "hi": "कानपुर वालों! हमाई होली गंगा मेला तक चलेगी!",
+       "ro": "Kanpur waalon! Hamaai holi Ganga Mela tak chalegi!",
+       "mood": "excited",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m11_talk_02",
+       "npc": "player",
+       "hi": "ऑफिस में का बोलें?",
+       "ro": "Office mein ka bolein?",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m11_talk_03",
+       "npc": "commentator",
+       "hi": "बोल दो रंग नहीं छूट रहा।",
+       "ro": "Bol do rang nahin chhoot raha.",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "care",
+     "hint": {
+      "en": "The lids are loose. Take the corners gently."
+     },
+     "item": "drums",
+     "n": 5,
+     "need": 3
+    },
+    {
+     "type": "block",
+     "hint": {
+      "en": "The fair has filled the road. Honk (H) to get through."
+     },
+     "n": 8,
+     "lat": 26.466549,
+     "lon": 80.347208,
+     "place": "moolganj"
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Reach the evening fair at Sarsaiya Ghat"
+     },
+     "npc": "bittan",
+     "lat": 26.478627,
+     "lon": 80.358266,
+     "place": "sarsaiya",
+     "seconds": 420,
+     "give": {
+      "item": "drums",
+      "n": 0,
+      "last": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "title": {
+    "hi": "झाड़े रहो कलट्टरगंज",
+    "ro": "Jhaade Raho Collectorganj",
+    "en": "Jhaade Raho Collectorganj"
+   },
+   "giver": "guddu",
+   "giver_at": {
+    "lat": 26.45902,
+    "lon": 80.349889,
+    "place": "collector",
+    "src": "overture",
+    "snap_m": 1.9
+   },
+   "time_of_day": "night",
+   "world": {
+    "power_cut_radius_m": 600,
+    "lat": 26.466722,
+    "lon": 80.360012,
+    "place": "phool",
+    "src": "osm",
+    "snap_m": 91.0
+   },
+   "reward_inr": 2100,
+   "bhaukaal": 40,
+   "unlock": {
+    "after": [
+     "m11"
+    ],
+    "bhaukaal": 130
+   },
+   "intro": [
+    {
+     "id": "m12_intro_06",
+     "npc": "guddu",
+     "hi": "गुरु, पूरे मोहल्ले की इज़्ज़त का सवाल है आज।",
+     "ro": "Guru, poore mohalle ki izzat ka sawaal hai aaj.",
+     "mood": "worried",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m12_intro_07",
+     "npc": "player",
+     "hi": "तो आराम से चलें कि तेज़?",
+     "ro": "To aaraam se chalein ki tez?",
+     "mood": "sarcastic",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m12_intro_08",
+     "npc": "guddu",
+     "hi": "तेज़! टाइम कहाँ है?",
+     "ro": "Tez! Time kahaan hai?",
+     "mood": "worried",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "outro": [
+    {
+     "id": "m12_outro_09",
+     "npc": "commentator",
+     "hi": "दूल्हा भी आया, छक्का भी आया, और लाइट भी आ गई! कानपुर!",
+     "ro": "Dulha bhi aaya, chhakka bhi aaya, aur light bhi aa gayi! Kanpur!",
+     "mood": "shouting",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m12_outro_10",
+     "npc": "phupha",
+     "hi": "हमसे किसी ने नहीं पूछा!",
+     "ro": "Hamse kisi ne nahin poochha!",
+     "mood": "angry",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m12_outro_11",
+     "npc": "pinky",
+     "hi": "आज का भौकाल तुमारे नाम। चलो, नाचो अब।",
+     "ro": "Aaj ka bhaukaal tumaare naam. Chalo, naacho ab.",
+     "mood": "cheerful",
+     "gender": "f",
+     "spice": 0
+    },
+    {
+     "id": "m12_outro_12",
+     "npc": "guddu",
+     "hi": "बोलो सब, झाड़े रहो कलट्टरगंज!",
+     "ro": "Bolo sab, jhaade raho Collectorganj!",
+     "mood": "proud",
+     "gender": "m",
+     "spice": 0
+    }
+   ],
+   "fail": [
+    {
+     "id": "m12_fail_13",
+     "npc": "phupha",
+     "hi": "हमाई शादी गैस बत्ती में हुई थी! कुछ दिक़्क़त नहीं हुई!",
+     "ro": "Hamaai shaadi gas batti mein hui thi! Kuchh dikkat nahin hui!",
+     "mood": "proud",
+     "gender": "m",
+     "spice": 0
+    },
+    {
+     "id": "m12_fail_14",
+     "npc": "guddu",
+     "hi": "लौड़े लग गए गुरु। मोमबत्ती जलाओ, का करें।",
+     "ro": "Laude lag gaye guru. Mombatti jalao, ka karein.",
+     "mood": "sad",
+     "gender": "m",
+     "spice": 2
+    }
+   ],
+   "steps": [
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Meet Guddu in Collectorganj"
+     },
+     "npc": "guddu",
+     "lat": 26.45902,
+     "lon": 80.349889,
+     "place": "collector",
+     "lines": [
+      {
+       "id": "m12_talk_01",
+       "npc": "guddu",
+       "hi": "शादी पिंकी की, मैच फाइनल, और बत्ती गुल! तीनों एक साथ!",
+       "ro": "Shaadi Pinky ki, match final, aur batti gul! Teenon ek saath!",
+       "mood": "shouting",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m12_talk_02",
+       "npc": "player",
+       "hi": "मतलब रोज़ जैसा।",
+       "ro": "Matlab roz jaisa.",
+       "mood": "calm",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "ride",
+     "hint": {
+      "en": "Get in a car or an auto. The generator is heavy."
+     },
+     "kinds": [
+      "car",
+      "auto"
+     ],
+     "lend": "car"
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Pick up the generator in Fazalganj"
+     },
+     "npc": "majdoor",
+     "lat": 26.461056,
+     "lon": 80.309104,
+     "place": "fazalganj",
+     "as": "Generator man",
+     "take": {
+      "item": "generator",
+      "name": "Generator"
+     }
+    },
+    {
+     "type": "care",
+     "hint": {
+      "en": "Drive gently. The generator must not bounce."
+     },
+     "item": "generator",
+     "n": 5,
+     "need": 2
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Meet Titu in Naveen Market"
+     },
+     "npc": "titu",
+     "lat": 26.474072,
+     "lon": 80.34545,
+     "place": "naveen",
+     "seconds": 420,
+     "lines": [
+      {
+       "id": "m12_talk_03",
+       "npc": "titu",
+       "hi": "हम आगे चलेंगे, बुलेट पे। रास्ता टीटू साफ करेगा!",
+       "ro": "Hum aage chalenge, Bullet pe. Raasta Titu saaf karega!",
+       "mood": "proud",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m12_talk_04",
+       "npc": "player",
+       "hi": "पेट्रोल है?",
+       "ro": "Petrol hai?",
+       "mood": "sarcastic",
+       "gender": "m",
+       "spice": 0
+      },
+      {
+       "id": "m12_talk_05",
+       "npc": "titu",
+       "hi": "पचास का डलवा दो।",
+       "ro": "Pachaas ka dalwa do.",
+       "mood": "calm",
+       "gender": "m",
+       "spice": 0
+      }
+     ]
+    },
+    {
+     "type": "follow",
+     "hint": {
+      "en": "Follow Titu to Phool Bagh"
+     },
+     "target": "titu_bullet",
+     "max_dist": 110,
+     "speed_kmh": 30,
+     "path": [
+      {
+       "lat": 26.474072,
+       "lon": 80.34545,
+       "place": "naveen",
+       "src": "osm",
+       "snap_m": 0.2
+      },
+      {
+       "lat": 26.472646,
+       "lon": 80.352382,
+       "place": "bada",
+       "src": "osm",
+       "snap_m": 5.2
+      },
+      {
+       "lat": 26.471591,
+       "lon": 80.35673,
+       "place": "mallroad",
+       "src": "road",
+       "snap_m": 0.1
+      },
+      {
+       "lat": 26.466722,
+       "lon": 80.360012,
+       "place": "phool",
+       "src": "osm",
+       "snap_m": 91.0
+      }
+     ]
+    },
+    {
+     "type": "police",
+     "hint": {
+      "en": "Too loud, too late. Lose the police."
+     },
+     "stars": 1
+    },
+    {
+     "type": "block",
+     "hint": {
+      "en": "Honk (H) to start the procession"
+     },
+     "n": 8,
+     "lat": 26.466722,
+     "lon": 80.360012,
+     "place": "phool"
+    },
+    {
+     "type": "meet",
+     "hint": {
+      "en": "Bring the generator to the wedding"
+     },
+     "npc": "commentator",
+     "lat": 26.466722,
+     "lon": 80.360012,
+     "place": "phool",
+     "give": {
+      "item": "generator",
+      "n": 0,
+      "last": 1
+     }
+    },
+    {
+     "type": "choice",
+     "hint": {
+      "en": "One generator. Who gets the power?"
+     },
+     "options": [
+      {
+       "hi": "शादी की लाइट",
+       "ro": "Shaadi ki light",
+       "effect": {
+        "bhaukaal": 10,
+        "ending": "wedding_lit"
+       },
+       "en": "The wedding lights"
+      },
+      {
+       "hi": "मैच का प्रोजेक्टर",
+       "ro": "Match ka projector",
+       "effect": {
+        "bhaukaal": 10,
+        "ending": "match_on"
+       },
+       "en": "The match screen"
+      },
+      {
+       "hi": "मुन्ना को बुलाओ, दोनों चलेंगे",
+       "ro": "Munna ko bulao, donon chalenge",
+       "effect": {
+        "bhaukaal": 25,
+        "ending": "both",
+        "requires": "m04"
+       },
+       "en": "Call Munna and run both"
+      }
+     ]
+    }
+   ],
+   "end_folk": [
+    "phupha",
+    "pinky",
+    "guddu"
+   ]
+  }
+ ],
+ "extra_lines": [
+  {
+   "id": "mx_papers_ok",
+   "npc": "daroga",
+   "hi": "काग़ज़ पूरे हैं? पहली बार देख रहे हैं।",
+   "ro": "Kaagaz poore hain? Pehli baar dekh rahe hain.",
+   "mood": "shocked",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "mx_crowd_laughs",
+   "npc": "commentator",
+   "hi": "अबे सारा भौकाल उधार का था!",
+   "ro": "Abe saara bhaukaal udhaar ka tha!",
+   "mood": "sarcastic",
+   "gender": "m",
+   "spice": 0
+  },
+  {
+   "id": "mx_one_banana_only",
+   "npc": "pinky",
+   "hi": "केला खा गया, फ़ोन नहीं दिया!",
+   "ro": "Kela kha gaya, phone nahin diya!",
+   "mood": "angry",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "mx_aunties_scream",
+   "npc": "aunty_chorus",
+   "hi": "हाय राम! धीरे! मारोगे का?",
+   "ro": "Haay Ram! Dheere! Maaroge ka?",
+   "mood": "scared",
+   "gender": "f",
+   "spice": 0
+  },
+  {
+   "id": "mx_munna_shouts",
+   "npc": "munna",
+   "hi": "अबे सीढ़ी पकड़े हैं, धीरे चलाओ!",
+   "ro": "Abe seedhi pakde hain, dheere chalao!",
+   "mood": "angry",
+   "gender": "m",
+   "spice": 0
+  }
+ ]
+}

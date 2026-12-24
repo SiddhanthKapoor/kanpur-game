@@ -1,0 +1,923 @@
+{
+"version": 1,
+"lines": [
+{
+"k": "b",
+"a": {
+"id": "bk_00_a",
+"hi": "हमाए मामा ने ग्रीन पार्क में छक्का मारा था, गेंद उन्नाव में मिली।",
+"ro": "Hamaaye mama ne Green Park mein chhakka maara tha, gend Unnao mein mili.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_00_r",
+"hi": "मामा जी को प्रणाम पहुँचे।",
+"ro": "Mama ji ko pranaam pahunche.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_00_l",
+"hi": "उन्नाव में गेंद हमने ही पकड़ी थी। आज तक आउट हैं आपके मामा।",
+"ro": "Unnao mein gend hamne hi pakdi thi. Aaj tak out hain aapke mama.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_00_s",
+"hi": "तो ताली बजाएँ का?",
+"ro": "To taali bajaayein ka?",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "b",
+"a": {
+"id": "bk_01_a",
+"hi": "हम इतने मशहूर हैं कि गूगल हमसे रास्ता पूछता है।",
+"ro": "Hum itne mashhoor hain ki Google hamse raasta poochhta hai.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_01_r",
+"hi": "आपका नाम तो सुना है, भाई साहब।",
+"ro": "Aapka naam to suna hai, bhai sahab.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_01_l",
+"hi": "तभी तो आधा शहर रोज़ गलत पहुँचता है।",
+"ro": "Tabhi to aadha shehar roz galat pahunchta hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_01_s",
+"hi": "फ़ोन निकालो, अभी देखते हैं।",
+"ro": "Phone nikaalo, abhi dekhte hain.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "b",
+"a": {
+"id": "bk_02_a",
+"hi": "हमाई बाइक एक लीटर में लखनऊ जाती है, और वापस भी आती है।",
+"ro": "Hamaai bike ek litre mein Lucknow jaati hai, aur waapas bhi aati hai.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_02_r",
+"hi": "बहुत अच्छी गाड़ी है आपकी।",
+"ro": "Bahut achchhi gaadi hai aapki.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_02_l",
+"hi": "हमाई तो पेट्रोल बनाती है।",
+"ro": "Hamaai to petrol banaati hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_02_s",
+"hi": "चाबी दो, अभी चला के देख लें।",
+"ro": "Chaabi do, abhi chala ke dekh lein.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "b",
+"a": {
+"id": "bk_03_a",
+"hi": "हमाए एक फ़ोन पे बिजली आ जाती है।",
+"ro": "Hamaaye ek phone pe bijli aa jaati hai.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_03_r",
+"hi": "बड़ी कृपा है आपकी मोहल्ले पे।",
+"ro": "Badi kripa hai aapki mohalle pe.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_03_l",
+"hi": "और हमाए फ़ोन पे चली जाती है। कल रात हम ही थे।",
+"ro": "Aur hamaaye phone pe chali jaati hai. Kal raat hum hi the.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_03_s",
+"hi": "मिलाओ फ़ोन, सबके सामने मिलाओ।",
+"ro": "Milaao phone, sabke saamne milaao.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "b",
+"a": {
+"id": "bk_04_a",
+"hi": "हमने जाम में बैठे-बैठे पूरी डिग्री कर ली।",
+"ro": "Hamne jaam mein baithe-baithe poori degree kar li.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_04_r",
+"hi": "पढ़ाई बहुत ज़रूरी है, सही किया।",
+"ro": "Padhaai bahut zaroori hai, sahi kiya.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_04_l",
+"hi": "हमाई तो शादी भी वहीं हुई। बारात आज तक टाटमिल पे खड़ी है।",
+"ro": "Hamaai to shaadi bhi wahin hui. Baaraat aaj tak Tatmill pe khadi hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_04_s",
+"hi": "डिग्री दिखाओ फिर।",
+"ro": "Degree dikhaao phir.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "b",
+"a": {
+"id": "bk_05_a",
+"hi": "हमाए दादा ने घंटाघर की घड़ी में चाबी भरी थी।",
+"ro": "Hamaaye dada ne Ghantaghar ki ghadi mein chaabi bhari thi.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_05_r",
+"hi": "दादा जी को सलाम है।",
+"ro": "Dada ji ko salaam hai.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_05_l",
+"hi": "और हमाए दादा उनको टाइम बताते थे।",
+"ro": "Aur hamaaye dada unko time bataate the.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_05_s",
+"hi": "तो घड़ी ग़लत क्यों रहती है, जवाब दो।",
+"ro": "To ghadi galat kyon rehti hai, jawaab do.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "i",
+"a": {
+"id": "bk_06_a",
+"hi": "शकल देखे हो? आधार वाली फ़ोटो लग रही है।",
+"ro": "Shakal dekhe ho? Aadhaar waali photo lag rahi hai.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_06_r",
+"hi": "नज़र तेज़ है गुरु, पहचान लिए।",
+"ro": "Nazar tez hai guru, pehchaan liye.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_06_l",
+"hi": "हमाई फ़ोटो तो दिल्ली में लगी है।",
+"ro": "Hamaai photo to Dilli mein lagi hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_06_s",
+"hi": "अपनी देखो पहले।",
+"ro": "Apni dekho pehle.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "i",
+"a": {
+"id": "bk_07_a",
+"hi": "तुमाई तो चाय भी उधार की है, बात क्या करोगे।",
+"ro": "Tumaai to chai bhi udhaar ki hai, baat kya karoge.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_07_r",
+"hi": "आपके नाम पे ही तो उधार मिलता है भइया।",
+"ro": "Aapke naam pe hi to udhaar milta hai bhaiya.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_07_l",
+"hi": "चाय नहीं, हमारा तो बाग़ान है असम में।",
+"ro": "Chai nahin, hamaara to baagaan hai Assam mein.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_07_s",
+"hi": "उधार की हो या नकद, पी तो रहे हैं।",
+"ro": "Udhaar ki ho ya nakad, pee to rahe hain.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "i",
+"a": {
+"id": "bk_08_a",
+"hi": "बैंगलोर से आए हो? हवा निकल गई वहाँ?",
+"ro": "Bangalore se aaye ho? Hawa nikal gayi wahaan?",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_08_r",
+"hi": "हाँ भइया, अकल तो यहीं मिलती है।",
+"ro": "Haan bhaiya, akal to yahin milti hai.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_08_l",
+"hi": "बैंगलोर हमने ही बसाया था, ट्रैफ़िक हम ले आए।",
+"ro": "Bangalore hamne hi basaaya tha, traffic hum le aaye.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_08_s",
+"hi": "हवा भरनी भी आती है हमको।",
+"ro": "Hawa bharni bhi aati hai hamko.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "i",
+"a": {
+"id": "bk_09_a",
+"hi": "इतने दुबले हो, फूँक दें तो शुक्लागंज में मिलोगे।",
+"ro": "Itne duble ho, phoonk dein to Shuklaganj mein miloge.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_09_r",
+"hi": "फूँक दो गुरु, पुल का जाम बच जाएगा।",
+"ro": "Phoonk do guru, pul ka jaam bach jaayega.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_09_l",
+"hi": "शुक्लागंज में तो हमारा बंगला है।",
+"ro": "Shuklaganj mein to hamaara bungalow hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_09_s",
+"hi": "फूँक के दिखाओ।",
+"ro": "Phoonk ke dikhaao.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "i",
+"a": {
+"id": "bk_10_a",
+"hi": "तुमाई अंग्रेज़ी सुन के तो मास्टर साहब रिटायर हो गए।",
+"ro": "Tumaai angrezi sun ke to master sahab retire ho gaye.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_10_r",
+"hi": "उन्होंने ही आपके पास भेजा है, गुरु।",
+"ro": "Unhone hi aapke paas bheja hai, guru.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_10_l",
+"hi": "हमने तो अंग्रेज़ों को अंग्रेज़ी सिखाई थी, तभी वो चले गए।",
+"ro": "Hamne to angrezon ko angrezi sikhaayi thi, tabhi wo chale gaye.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_10_s",
+"hi": "रिटायर तो आप भी होने वाले हो।",
+"ro": "Retire to aap bhi hone waale ho.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "i",
+"a": {
+"id": "bk_11_a",
+"hi": "दिमाग़ है कि ख़ाली डिब्बा?",
+"ro": "Dimaag hai ki khaali dibba?",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_11_r",
+"hi": "ख़ाली है गुरु, आप ही भर दो।",
+"ro": "Khaali hai guru, aap hi bhar do.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_11_l",
+"hi": "उसमें सोना है, चाबी खो गई।",
+"ro": "Usmein sona hai, chaabi kho gayi.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_11_s",
+"hi": "खाली हो या भरा, तुमसे भारी है।",
+"ro": "Khaali ho ya bhara, tumse bhaari hai.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "t",
+"a": {
+"id": "bk_12_a",
+"hi": "एक कंटाप पड़ेगा तो सीधे झकरकटी में उठोगे।",
+"ro": "Ek kantaap padega to seedhe Jhakarkati mein uthoge.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_12_r",
+"hi": "माफ़ कीजिए भइया।",
+"ro": "Maaf keejiye bhaiya.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_12_l",
+"hi": "हम तो रोज़ वहीं से उठते हैं, बस पकड़ने।",
+"ro": "Hum to roz wahin se uthte hain, bus pakadne.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_12_s",
+"hi": "हाथ उठाओ तो सही, सब देख रहे हैं।",
+"ro": "Haath uthao to sahi, sab dekh rahe hain.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "t",
+"a": {
+"id": "bk_13_a",
+"hi": "जानते नहीं हो हम कौन हैं!",
+"ro": "Jaante nahin ho hum kaun hain!",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_13_r",
+"hi": "जी, आप बताइए ना।",
+"ro": "Ji, aap bataaiye na.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_13_l",
+"hi": "जानते हैं, आपका बिजली का बिल हमाए घर आता है।",
+"ro": "Jaante hain, aapka bijli ka bill hamaaye ghar aata hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_13_s",
+"hi": "ख़ुद नहीं पता का, जो हमसे पूछ रहे हो?",
+"ro": "Khud nahin pata ka, jo hamse poochh rahe ho?",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "t",
+"a": {
+"id": "bk_14_a",
+"hi": "शाम को अकेले मिलना, समझा देंगे।",
+"ro": "Shaam ko akele milna, samjha denge.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_14_r",
+"hi": "जैसी आपकी इच्छा।",
+"ro": "Jaisi aapki ichchha.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_14_l",
+"hi": "शाम को तो हमाई कलेक्टर साहब के साथ चाय है।",
+"ro": "Shaam ko to hamaai collector sahab ke saath chai hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_14_s",
+"hi": "शाम काहे? अभी देख लो।",
+"ro": "Shaam kaahe? Abhi dekh lo.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "t",
+"a": {
+"id": "bk_15_a",
+"hi": "हमाए पचास लड़के आ रहे हैं।",
+"ro": "Hamaaye pachaas ladke aa rahe hain.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_15_r",
+"hi": "सबको नमस्ते कहिएगा।",
+"ro": "Sabko namaste kahiyega.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_15_l",
+"hi": "हमाए सौ पहले से आपके पीछे खड़े हैं।",
+"ro": "Hamaaye sau pehle se aapke peechhe khade hain.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_15_s",
+"hi": "बुलाओ, बुलाओ। सब जाम में फँसे होंगे।",
+"ro": "Bulao, bulao. Sab jaam mein phanse honge.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "t",
+"a": {
+"id": "bk_16_a",
+"hi": "हटो सामने से, ख़ून गरम है हमारा।",
+"ro": "Hato saamne se, khoon garam hai hamaara.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_16_r",
+"hi": "जी, आप पहले निकलिए।",
+"ro": "Ji, aap pehle nikaliye.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_16_l",
+"hi": "हमाए ख़ून पे तो चाय बनती है।",
+"ro": "Hamaaye khoon pe to chai banti hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_16_s",
+"hi": "गरम है तो फूँक लो। रास्ता नहीं मिलेगा।",
+"ro": "Garam hai to phoonk lo. Raasta nahin milega.",
+"gender": "m",
+"spice": 0
+}
+},
+{
+"k": "t",
+"a": {
+"id": "bk_17_a",
+"hi": "दो मिनट में हेकड़ी निकाल देंगे।",
+"ro": "Do minute mein hekdi nikaal denge.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_17_r",
+"hi": "ग़लती हो गई भाई साहब।",
+"ro": "Galti ho gayi bhai sahab.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_17_l",
+"hi": "हेकड़ी हमने पहले ही बेच दी, अच्छे दाम मिले।",
+"ro": "Hekdi hamne pehle hi bech di, achchhe daam mile.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_17_s",
+"hi": "एक मिनट तो बोलने में निकल गया।",
+"ro": "Ek minute to bolne mein nikal gaya.",
+"gender": "m",
+"spice": 0
+}
+}
+],
+"people": [
+{
+"id": "bablu",
+"place": "gumti",
+"look": "tempowala",
+"name": "Bablu Breaking News",
+"tag": "Knows everything one day before it happens",
+"g": "m",
+"own": {
+"k": "b",
+"a": {
+"id": "bk_bablu_a",
+"hi": "हमको कल की ख़बर आज पता होती है।",
+"ro": "Hamko kal ki khabar aaj pata hoti hai.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_bablu_r",
+"hi": "सही है भइया।",
+"ro": "Sahi hai bhaiya.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_bablu_l",
+"hi": "हमको परसों की पता थी, इसीलिए आज आए हैं।",
+"ro": "Hamko parson ki pata thi, isiliye aaj aaye hain.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_bablu_s",
+"hi": "तो बताओ, अभी हारोगे कि बाद में?",
+"ro": "To bataao, abhi haaroge ki baad mein?",
+"gender": "m",
+"spice": 0
+}
+}
+},
+{
+"id": "topper",
+"place": "kakadeo",
+"look": "student_m",
+"name": "Topper Bhaiya",
+"tag": "Fourth attempt, and full of confidence",
+"g": "m",
+"own": {
+"k": "i",
+"a": {
+"id": "bk_topper_a",
+"hi": "तुमसे तो एक का पहाड़ा भी नहीं होगा।",
+"ro": "Tumse to ek ka pahaada bhi nahin hoga.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_topper_r",
+"hi": "आप चार साल से वही पढ़ रहे हैं, सिखा दीजिए ना।",
+"ro": "Aap chaar saal se wahi padh rahe hain, sikha deejiye na.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_topper_l",
+"hi": "पहाड़ा तो हम ही लिखे थे।",
+"ro": "Pahaada to hum hi likhe the.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_topper_s",
+"hi": "पहाड़ा छोड़ो, अभी हिसाब करो।",
+"ro": "Pahaada chhodo, abhi hisaab karo.",
+"gender": "m",
+"spice": 0
+}
+}
+},
+{
+"id": "didi",
+"place": "naveen",
+"look": "didi_cardigan",
+"name": "Discount Didi",
+"tag": "Got a free sofa with a safety pin",
+"g": "f",
+"own": {
+"k": "b",
+"a": {
+"id": "bk_didi_a",
+"hi": "हमने पाँच सौ का सूट पचास में लिया, और दुकानदार ने चाय पिलाई।",
+"ro": "Hamne paanch sau ka suit pachaas mein liya, aur dukaandaar ne chai pilaayi.",
+"gender": "f",
+"spice": 0
+},
+"r": {
+"id": "bk_didi_r",
+"hi": "वाह दीदी।",
+"ro": "Waah didi.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_didi_l",
+"hi": "हमने तो सूट लिया ही नहीं, दुकानदार ने मना करने के सौ दिए।",
+"ro": "Hamne to suit liya hi nahin, dukaandaar ne mana karne ke sau diye.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_didi_s",
+"hi": "रसीद दिखाओ दीदी।",
+"ro": "Raseed dikhaao didi.",
+"gender": "m",
+"spice": 0
+}
+}
+},
+{
+"id": "selector",
+"place": "green",
+"look": "clerk",
+"name": "Selector Sahab",
+"tag": "Picks the team every day from the stands",
+"g": "m",
+"own": {
+"k": "t",
+"a": {
+"id": "bk_selector_a",
+"hi": "एक यॉर्कर डालेंगे, स्टंप समेत घर जाओगे।",
+"ro": "Ek yorker daalenge, stump samet ghar jaoge.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_selector_r",
+"hi": "आप बड़े खिलाड़ी हैं सर।",
+"ro": "Aap bade khilaadi hain sir.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_selector_l",
+"hi": "हमाए घर में तो पिच है।",
+"ro": "Hamaaye ghar mein to pitch hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_selector_s",
+"hi": "डालो, चश्मा उतार के डालो। बाउंड्री पीछे है।",
+"ro": "Daalo, chashma utaar ke daalo. Boundary peechhe hai.",
+"gender": "m",
+"spice": 0
+}
+}
+},
+{
+"id": "boot",
+"place": "jajmau",
+"look": "babu_paan",
+"name": "Boot House Bhaiya",
+"tag": "One look at your shoes and he knows your salary",
+"g": "m",
+"own": {
+"k": "i",
+"a": {
+"id": "bk_boot_a",
+"hi": "जूता देख के बता दें, तीन महीने से किराया नहीं दिया।",
+"ro": "Joota dekh ke bata dein, teen mahine se kiraaya nahin diya.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_boot_r",
+"hi": "नज़र है आपकी! दे देंगे भइया।",
+"ro": "Nazar hai aapki! De denge bhaiya.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_boot_l",
+"hi": "ये जूता चाँद पे हो आया है।",
+"ro": "Ye joota chaand pe ho aaya hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_boot_s",
+"hi": "जूता देखना है तो पास से दिखाएँ?",
+"ro": "Joota dekhna hai to paas se dikhaayein?",
+"gender": "m",
+"spice": 0
+}
+}
+},
+{
+"id": "munim",
+"place": "collector",
+"look": "dukandar",
+"name": "Munim Ji",
+"tag": "Remembers every rupee since 1974",
+"g": "m",
+"own": {
+"k": "t",
+"a": {
+"id": "bk_munim_a",
+"hi": "खाता खोल दें तो सात पुश्तें चुकाएँगी।",
+"ro": "Khaata khol dein to saat pushtein chukaayengi.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_munim_r",
+"hi": "थोड़ा समय दीजिए।",
+"ro": "Thoda samay deejiye.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_munim_l",
+"hi": "हमाए खाते में तो आपका ही नाम पहला है।",
+"ro": "Hamaaye khaate mein to aapka hi naam pehla hai.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_munim_s",
+"hi": "खोलो खाता, सबके सामने जोड़ते हैं।",
+"ro": "Kholo khaata, sabke saamne jodte hain.",
+"gender": "m",
+"spice": 0
+}
+}
+},
+{
+"id": "chacha",
+"place": "moolganj",
+"look": "chacha_kurta",
+"name": "Chacha Chaubara",
+"tag": "Has seen everything, twice",
+"g": "m",
+"own": {
+"k": "b",
+"a": {
+"id": "bk_chacha_a",
+"hi": "हमाए ज़माने में एक रुपये में पूरा बाज़ार आ जाता था।",
+"ro": "Hamaaye zamaane mein ek rupaye mein poora baazaar aa jaata tha.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_chacha_r",
+"hi": "क्या दिन थे चाचा।",
+"ro": "Kya din the chacha.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_chacha_l",
+"hi": "एक रुपये में तो हमाए दादा ने गंगा पे पुल डलवाया था।",
+"ro": "Ek rupaye mein to hamaaye dada ne Ganga pe pul dalwaaya tha.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_chacha_s",
+"hi": "अब ज़माना हमारा है चाचा।",
+"ro": "Ab zamaana hamaara hai chacha.",
+"gender": "m",
+"spice": 0
+}
+}
+},
+{
+"id": "neta",
+"place": "ghantaghar",
+"look": "netaji",
+"name": "Netaji Vaada",
+"tag": "Twenty years of promises, all of them fresh",
+"g": "m",
+"own": {
+"k": "b",
+"a": {
+"id": "bk_neta_a",
+"hi": "अगले साल यहाँ मेट्रो, समंदर और बर्फ़, तीनों ला देंगे।",
+"ro": "Agle saal yahaan metro, samandar aur barf, teenon la denge.",
+"gender": "m",
+"spice": 0
+},
+"r": {
+"id": "bk_neta_r",
+"hi": "आपसे ही उम्मीद है।",
+"ro": "Aapse hi ummeed hai.",
+"gender": "m",
+"spice": 0
+},
+"l": {
+"id": "bk_neta_l",
+"hi": "समंदर हम पिछले साल लाए थे, आपके उद्घाटन के इंतज़ार में सूख गया।",
+"ro": "Samandar hum pichhle saal laaye the, aapke udghaatan ke intezaar mein sookh gaya.",
+"gender": "m",
+"spice": 0
+},
+"s": {
+"id": "bk_neta_s",
+"hi": "पहले ये गड्ढा भर दो नेता जी।",
+"ro": "Pehle ye gaddha bhar do neta ji.",
+"gender": "m",
+"spice": 0
+}
+}
+}
+],
+"win": [
+{
+"id": "bk_win0",
+"hi": "मान गए गुरु! ज़बान है कि कैंची!",
+"ro": "Maan gaye guru! Zubaan hai ki kainchi!",
+"gender": "m",
+"spice": 0
+},
+{
+"id": "bk_win1",
+"hi": "बस करो यार, भीड़ हमाई थी!",
+"ro": "Bas karo yaar, bheed hamaai thi!",
+"gender": "m",
+"spice": 0
+},
+{
+"id": "bk_win2",
+"hi": "आज से चौराहा तुमारा।",
+"ro": "Aaj se chauraaha tumaara.",
+"gender": "m",
+"spice": 0
+}
+],
+"lose": [
+{
+"id": "bk_lose0",
+"hi": "जाओ बेटा, पहले चाय पीना सीखो।",
+"ro": "Jaao beta, pehle chai peena seekho.",
+"gender": "m",
+"spice": 0
+},
+{
+"id": "bk_lose1",
+"hi": "निपट गए तुम तो।",
+"ro": "Nipat gaye tum to.",
+"gender": "m",
+"spice": 0
+},
+{
+"id": "bk_lose2",
+"hi": "अगली बार तैयारी से आना।",
+"ro": "Agli baar taiyaari se aana.",
+"gender": "m",
+"spice": 0
+}
+]
+}

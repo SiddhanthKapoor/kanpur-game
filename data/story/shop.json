@@ -1,0 +1,15 @@
+{"note": "What a shopkeeper says inside a shop you can walk into. set = when.", "lines": [
+{"id": "sk_no1", "set": "no", "hi": "इत्ते में तो हमें भी नहीं पड़ा भइया।", "ro": "Itte mein to hamein bhi nahin pada bhaiya.", "gender": "m", "mood": "neutral", "spice": 0},
+{"id": "sk_no2", "set": "no", "hi": "इससे कम में दुकान तुम चलाओ।", "ro": "Isse kam mein dukaan tum chalao.", "gender": "m", "mood": "sarcastic", "spice": 0},
+{"id": "sk_no3", "set": "no", "hi": "मॉल में तो चुपचाप दे देते हो।", "ro": "Mall mein to chupchaap de dete ho.", "gender": "m", "mood": "sarcastic", "spice": 0},
+{"id": "sk_no4", "set": "no", "hi": "बोहनी का टाइम है, मूड न ख़राब करो।", "ro": "Bohni ka time hai, mood na kharaab karo.", "gender": "m", "mood": "angry", "spice": 0},
+{"id": "sk_no5", "set": "no", "hi": "एक दाम है। बग़ल में पूछ लो।", "ro": "Ek daam hai. Bagal mein poochh lo.", "gender": "m", "mood": "tired", "spice": 0},
+{"id": "sk_ok1", "set": "ok", "hi": "चलो ले जाओ, का याद रखोगे।", "ro": "Chalo le jao, ka yaad rakhoge.", "gender": "m", "mood": "cheerful", "spice": 0},
+{"id": "sk_ok2", "set": "ok", "hi": "ठीक है, तुमाए लिए। किसी को बताना मत।", "ro": "Theek hai, tumaaye liye. Kisi ko bataana mat.", "gender": "m", "mood": "calm", "spice": 0},
+{"id": "sk_ok3", "set": "ok", "hi": "घर के आदमी हो, ले लो।", "ro": "Ghar ke aadmi ho, le lo.", "gender": "m", "mood": "cheerful", "spice": 0},
+{"id": "sk_bye1", "set": "bye", "hi": "फिर आना भइया।", "ro": "Phir aana bhaiya.", "gender": "m", "mood": "cheerful", "spice": 0},
+{"id": "sk_bye2", "set": "bye", "hi": "छुट्टा नहीं है, टॉफ़ी ले लो।", "ro": "Chhutta nahin hai, toffee le lo.", "gender": "m", "mood": "neutral", "spice": 0},
+{"id": "sk_thief1", "set": "thief", "hi": "अबे पकड़ो! पैसे नहीं दिए इसने!", "ro": "Abe pakdo! Paise nahin diye isne!", "gender": "m", "mood": "shouting", "spice": 0},
+{"id": "sk_spit1", "set": "spit", "hi": "अबे दुकान में थूक दिए? पोंछा लगाओ अब!", "ro": "Abe dukaan mein thook diye? Ponchha lagao ab!", "gender": "m", "mood": "angry", "spice": 0},
+{"id": "sk_cut1", "set": "cut", "hi": "लो, गई बिजली। रुको, इन्वर्टर जलाते हैं।", "ro": "Lo, gayi bijli. Ruko, inverter jalaate hain.", "gender": "m", "mood": "tired", "spice": 0},
+{"id": "sk_shop1", "set": "shop", "hi": "देख लो, देखने का पैसा नहीं है।", "ro": "Dekh lo, dekhne ka paisa nahin hai.", "gender": "m", "mood": "calm", "spice": 0}]}

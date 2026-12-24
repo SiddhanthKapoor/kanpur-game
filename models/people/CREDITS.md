@@ -1,0 +1,13 @@
+# People: third-party sources
+
+| Used for | Source | Licence |
+|---|---|---|
+| Main character: head, hands, eyes, teeth, lashes and the face shapes (blink, smile, brows, mouth) | MakeHuman base mesh and targets from MPFB2, github.com/makehumancommunity/mpfb2, and the MakeHuman system assets pack, makehumancommunity.org | CC0 |
+| Main character's body and clothes shapes; base body/head meshes, base textures and skin weights of everybody else; most animation clips | Microsoft Rocketbox Avatar Library, github.com/microsoft/Microsoft-Rocketbox, (c) Microsoft Corporation | MIT |
+| fall_back, get_up, get_up_side, and the landing pose of fall_side (trials 90_18, 140_08, 140_03) | CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu, BVH conversion by B. Hahne (cgspeed), mirror github.com/una-dinosauria/cmu-mocap | Free for research and commercial use |
+
+The CMU data was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
+Changes: conformed to one 29-bone skeleton, decimated, re-atlased; clothing, skin, hair and faces repainted; gamchhas, sarees, lungi, dupattas and school bags modelled for this project; riding, driving, pillion and pedalling clips authored for this project. The main character's face is set from sliders and is not modelled on any person; his skin, stubble, hair, cap and cloth textures were made for this project. Idle, talking, sitting, carrying, handing over, fighting, stairs, turning, arrest and hospital clips were authored for this project or layered on the captured ones. Insignia on the source police avatar were painted out.
+
+MIT licence text (Rocketbox): Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

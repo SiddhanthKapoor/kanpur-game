@@ -1,0 +1,275 @@
+{
+"notes": "1024 tiling sets. albedo = sRGB, normal = OpenGL (+Y), orm = AO/roughness/metal in R/G/B. tintable sets are near-white: multiply with material.color. decals: see decals.json",
+"tiling": {
+"asphalt_worn": {
+"albedo": "asphalt_worn_albedo.jpg",
+"normal": "asphalt_worn_normal.jpg",
+"orm": "asphalt_worn_orm.jpg",
+"metresPerTile": 4,
+"tintable": false,
+"note": "main roads",
+"source": [
+"asphalt_04",
+"worn_asphalt"
+]
+},
+"asphalt_broken": {
+"albedo": "asphalt_broken_albedo.jpg",
+"normal": "asphalt_broken_normal.jpg",
+"orm": "asphalt_broken_orm.jpg",
+"metresPerTile": 5,
+"tintable": false,
+"note": "gali and bypass roads: patches, cracks, potholes to dirt",
+"source": [
+"asphalt_02",
+"worn_asphalt",
+"dirt"
+]
+},
+"concrete_road": {
+"albedo": "concrete_road_albedo.jpg",
+"normal": "concrete_road_normal.jpg",
+"orm": "concrete_road_orm.jpg",
+"metresPerTile": 3,
+"tintable": false,
+"note": "CC gali; expansion joint every tile in v",
+"source": [
+"concrete_floor_worn_001",
+"cracked_concrete_02"
+]
+},
+"pavers": {
+"albedo": "pavers_albedo.jpg",
+"normal": "pavers_normal.jpg",
+"orm": "pavers_orm.jpg",
+"metresPerTile": 2,
+"tintable": false,
+"note": "interlocking footpath tiles",
+"source": [
+"worn_patterned_pavers"
+]
+},
+"dirt_shoulder": {
+"albedo": "dirt_shoulder_albedo.jpg",
+"normal": "dirt_shoulder_normal.jpg",
+"orm": "dirt_shoulder_orm.jpg",
+"metresPerTile": 3,
+"tintable": false,
+"note": "road edge",
+"source": [
+"dirt",
+"brown_mud_dry"
+]
+},
+"dry_grass": {
+"albedo": "dry_grass_albedo.jpg",
+"normal": "dry_grass_normal.jpg",
+"orm": "dry_grass_orm.jpg",
+"metresPerTile": 3,
+"tintable": false,
+"note": "maidan and park edges",
+"source": [
+"grass_path_2",
+"sparse_grass"
+]
+},
+"mud_cracked": {
+"albedo": "mud_cracked_albedo.jpg",
+"normal": "mud_cracked_normal.jpg",
+"orm": "mud_cracked_orm.jpg",
+"metresPerTile": 3,
+"tintable": false,
+"note": "Ganga edge, damp patches",
+"source": [
+"mud_cracked_dry_riverbed_002"
+]
+},
+"river_sand": {
+"albedo": "river_sand_albedo.jpg",
+"normal": "river_sand_normal.jpg",
+"orm": "river_sand_orm.jpg",
+"metresPerTile": 4,
+"tintable": false,
+"note": "Ganga sandbank",
+"source": [
+"sand_01"
+]
+},
+"plaster": {
+"albedo": "plaster_albedo.jpg",
+"normal": "plaster_normal.jpg",
+"orm": "plaster_orm.jpg",
+"metresPerTile": 3,
+"tintable": true,
+"note": "painted wall, near-white: multiply by house colour",
+"source": [
+"painted_plaster_wall",
+"white_rough_plaster"
+]
+},
+"plaster_stained": {
+"albedo": "plaster_stained_albedo.jpg",
+"normal": "plaster_stained_normal.jpg",
+"orm": "plaster_stained_orm.jpg",
+"metresPerTile": 3,
+"tintable": true,
+"note": "black monsoon algae streaks, neutral: tintable",
+"source": [
+"worn_mossy_plasterwall"
+]
+},
+"plaster_damaged": {
+"albedo": "plaster_damaged_albedo.jpg",
+"normal": "plaster_damaged_normal.jpg",
+"orm": "plaster_damaged_orm.jpg",
+"metresPerTile": 3,
+"tintable": false,
+"note": "plaster fallen off brick",
+"source": [
+"damaged_plaster"
+]
+},
+"brick": {
+"albedo": "brick_albedo.jpg",
+"normal": "brick_normal.jpg",
+"orm": "brick_orm.jpg",
+"metresPerTile": 2,
+"tintable": false,
+"note": "exposed bhatta brick, unplastered side walls",
+"source": [
+"red_brick"
+]
+},
+"concrete_raw": {
+"albedo": "concrete_raw_albedo.jpg",
+"normal": "concrete_raw_normal.jpg",
+"orm": "concrete_raw_orm.jpg",
+"metresPerTile": 3,
+"tintable": false,
+"note": "slabs, flyover piers",
+"source": [
+"concrete_wall_008"
+]
+},
+"shutter": {
+"albedo": "shutter_albedo.jpg",
+"normal": "shutter_normal.jpg",
+"orm": "shutter_orm.jpg",
+"metresPerTile": 2,
+"tintable": true,
+"note": "roller shutter, neutral: tint blue/green/grey; slats run along u",
+"source": [
+"painted_metal_shutter",
+"rusty_painted_metal"
+]
+},
+"shutter_rusty": {
+"albedo": "shutter_rusty_albedo.jpg",
+"normal": "shutter_rusty_normal.jpg",
+"orm": "shutter_rusty_orm.jpg",
+"metresPerTile": 2,
+"tintable": false,
+"note": "old rusted shutter",
+"source": [
+"rusty_metal_shutter",
+"rusty_metal_02"
+]
+},
+"corrugated_tin": {
+"albedo": "corrugated_tin_albedo.jpg",
+"normal": "corrugated_tin_normal.jpg",
+"orm": "corrugated_tin_orm.jpg",
+"metresPerTile": 2,
+"tintable": false,
+"note": "tin roof/fence; ridges run along v",
+"source": [
+"worn_corrugated_iron",
+"rusty_metal_02"
+]
+},
+"marble": {
+"albedo": "marble_albedo.jpg",
+"normal": "marble_normal.jpg",
+"orm": "marble_orm.jpg",
+"metresPerTile": 2,
+"tintable": false,
+"note": "temple marble slabs",
+"source": [
+"marble_01"
+]
+},
+"floor_tile": {
+"albedo": "floor_tile_albedo.jpg",
+"normal": "floor_tile_normal.jpg",
+"orm": "floor_tile_orm.jpg",
+"metresPerTile": 2,
+"tintable": false,
+"note": "shop/verandah tile",
+"source": [
+"interior_tiles"
+]
+},
+"sandstone_red": {
+"albedo": "sandstone_red_albedo.jpg",
+"normal": "sandstone_red_normal.jpg",
+"orm": "sandstone_red_orm.jpg",
+"metresPerTile": 2,
+"tintable": false,
+"note": "boundary and ghat walls",
+"source": [
+"red_sandstone_wall"
+]
+}
+},
+"decals": "decals.json",
+"decalNames": [
+"paan_ground_0",
+"paan_ground_1",
+"paan_ground_2",
+"paan_ground_3",
+"paan_ground_4",
+"paan_ground_5",
+"paan_wall_0",
+"paan_wall_1",
+"paan_wall_2",
+"paan_wall_3",
+"paan_wall_4",
+"oil_0",
+"oil_1",
+"oil_2",
+"puddle_0",
+"puddle_1",
+"dung_0",
+"dung_1",
+"crack_0",
+"crack_1",
+"pothole_0",
+"pothole_1",
+"manhole",
+"manhole_sq",
+"grate",
+"zebra",
+"lane",
+"lane_y",
+"arrow",
+"slow",
+"littermix",
+"leaves",
+"poster_neta",
+"poster_film",
+"poster_coaching",
+"poster_tolet",
+"poster_ram",
+"poster_job",
+"poster_missing",
+"poster_loan",
+"ad_gutka",
+"ad_cement",
+"ad_peshab",
+"ad_coaching",
+"ad_leather",
+"ad_dawakhana",
+"ad_swachh",
+"ad_cola"
+]
+}

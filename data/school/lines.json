@@ -1,0 +1,809 @@
+{
+ "teacher": [
+  {
+   "id": "sch_t1",
+   "hi": "शांति! ये क्लास है कि परेड चौराहा?",
+   "ro": "Shaanti! Ye class hai ki Parade Chauraha?",
+   "gender": "m",
+   "en": "Quiet! Is this a class or Parade crossing?",
+   "mood": "angry",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_t2",
+   "hi": "जिसको नहीं पढ़ना, बाहर जा सकता है। अरे, सब मत उठो!",
+   "ro": "Jisko nahin padhna, bahar ja sakta hai. Arey, sab mat utho!",
+   "gender": "m",
+   "en": "Whoever does not want to study can leave. Hey, not all of you!",
+   "mood": "sarcastic",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_t3",
+   "hi": "ये सवाल पेपर में आएगा। बीस साल से आ रहा है।",
+   "ro": "Ye sawaal paper mein aayega. Bees saal se aa raha hai.",
+   "gender": "m",
+   "en": "This will be in the exam. It has been for twenty years.",
+   "mood": "proud",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_t4",
+   "hi": "पीछे वालों, का चुटकुला चल रहा है? हमें भी सुनाओ।",
+   "ro": "Peechhe waalon, ka chutkula chal raha hai? Humein bhi sunao.",
+   "gender": "m",
+   "en": "Back benchers, what is the joke? Tell us too.",
+   "mood": "sarcastic",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_t5",
+   "hi": "तुमाए भइया भी ऐसे ही थे। कॉपी हमेशा घर पे भूल आते थे।",
+   "ro": "Tumaye bhaiya bhi aise hi the. Copy hamesha ghar pe bhool aate the.",
+   "gender": "m",
+   "en": "Your brother was the same. Always left his notebook at home.",
+   "mood": "sarcastic",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_t6",
+   "hi": "घंटी हमारे लिए बजती है, तुमाए लिए नहीं। बैठो।",
+   "ro": "Ghanti hamaare liye bajti hai, tumaye liye nahin. Baitho.",
+   "gender": "m",
+   "en": "The bell rings for me, not for you. Sit down.",
+   "mood": "calm",
+   "npc": "teacher"
+  }
+ ],
+ "teacher_f": [
+  {
+   "id": "sch_tf1",
+   "hi": "ये क्लास है बेटा, सब्ज़ी मंडी नहीं।",
+   "ro": "Ye class hai beta, sabzi mandi nahin.",
+   "gender": "f",
+   "en": "This is a class, child, not a vegetable market.",
+   "mood": "angry",
+   "npc": "teacher_f"
+  },
+  {
+   "id": "sch_tf2",
+   "hi": "मुँह में का चल रहा है? सबके लिए लाए हो?",
+   "ro": "Munh mein ka chal raha hai? Sabke liye laaye ho?",
+   "gender": "f",
+   "en": "What are you chewing? Did you bring enough for everyone?",
+   "mood": "sarcastic",
+   "npc": "teacher_f"
+  },
+  {
+   "id": "sch_tf3",
+   "hi": "बाहर का देख रहे हो? सिलेबस उधर लिखा है?",
+   "ro": "Bahar ka dekh rahe ho? Syllabus udhar likha hai?",
+   "gender": "f",
+   "en": "What are you looking at outside? Is the syllabus written there?",
+   "mood": "sarcastic",
+   "npc": "teacher_f"
+  },
+  {
+   "id": "sch_tf4",
+   "hi": "कल टेस्ट है। नहीं, कल छुट्टी नहीं है।",
+   "ro": "Kal test hai. Nahin, kal chhutti nahin hai.",
+   "gender": "f",
+   "en": "Test tomorrow. No, tomorrow is not a holiday.",
+   "mood": "calm",
+   "npc": "teacher_f"
+  },
+  {
+   "id": "sch_tf5",
+   "hi": "मम्मी का नंबर दो। असली वाला।",
+   "ro": "Mummy ka number do. Asli waala.",
+   "gender": "f",
+   "en": "Give me your mother’s number. The real one.",
+   "mood": "calm",
+   "npc": "teacher_f"
+  }
+ ],
+ "coach": [
+  {
+   "id": "sch_c1",
+   "hi": "एक बार में पूरा चैप्टर। साँस बाद में ले लेना।",
+   "ro": "Ek baar mein poora chapter. Saans baad mein le lena.",
+   "gender": "m",
+   "en": "The whole chapter in one go. Breathe later.",
+   "mood": "excited",
+   "npc": "coach_sir"
+  },
+  {
+   "id": "sch_c2",
+   "hi": "ये फ़ॉर्मूला दीवार पे भी लिख लो, दिल पे भी।",
+   "ro": "Ye formula deewaar pe bhi likh lo, dil pe bhi.",
+   "gender": "m",
+   "en": "Write this formula on your wall, and on your heart.",
+   "mood": "excited",
+   "npc": "coach_sir"
+  },
+  {
+   "id": "sch_c3",
+   "hi": "सीट नहीं मिली? तो खिड़की पकड़ लो, आवाज़ उधर भी जाएगी।",
+   "ro": "Seat nahin mili? To khidki pakad lo, aawaaz udhar bhi jaayegi.",
+   "gender": "m",
+   "en": "No seat? Take the window, my voice reaches there too.",
+   "mood": "cheerful",
+   "npc": "coach_sir"
+  },
+  {
+   "id": "sch_c4",
+   "hi": "फ़ीस की आख़िरी तारीख़ आज है। रोज़ की तरह।",
+   "ro": "Fees ki aakhiri taareekh aaj hai. Roz ki tarah.",
+   "gender": "m",
+   "en": "Today is the last date for fees. Like every day.",
+   "mood": "calm",
+   "npc": "coach_sir"
+  },
+  {
+   "id": "sch_c5",
+   "hi": "पिछले साल का पेपर देखा? वही ग़लती इस बार मत करना।",
+   "ro": "Pichhle saal ka paper dekha? Wahi galti is baar mat karna.",
+   "gender": "m",
+   "en": "Seen last year’s paper? Do not make the same mistake this time.",
+   "mood": "calm",
+   "npc": "coach_sir"
+  }
+ ],
+ "student": [
+  {
+   "id": "sch_s1",
+   "hi": "भाई, होमवर्क किए हो? बस दिखा दो, लिख हम लेंगे।",
+   "ro": "Bhai, homework kiye ho? Bas dikha do, likh hum lenge.",
+   "gender": "m",
+   "en": "Brother, done the homework? Just show me, I will do the writing.",
+   "mood": "worried",
+   "npc": "student"
+  },
+  {
+   "id": "sch_s2",
+   "hi": "सर को पता है कि हमें कुछ नहीं पता।",
+   "ro": "Sir ko pata hai ki humein kuchh nahin pata.",
+   "gender": "m",
+   "en": "Sir knows that we know nothing.",
+   "mood": "worried",
+   "npc": "student"
+  },
+  {
+   "id": "sch_s3",
+   "hi": "टिफ़िन में आज फिर लौकी है यार।",
+   "ro": "Tiffin mein aaj phir lauki hai yaar.",
+   "gender": "m",
+   "en": "Bottle gourd in the tiffin again, man.",
+   "mood": "tired",
+   "npc": "student"
+  },
+  {
+   "id": "sch_s4",
+   "hi": "पेन दे दो यार, कल वाला भी साथ में लौटा देंगे।",
+   "ro": "Pen de do yaar, kal waala bhi saath mein lauta denge.",
+   "gender": "m",
+   "en": "Lend me a pen, I will return yesterday’s one with it.",
+   "mood": "cheerful",
+   "npc": "student"
+  },
+  {
+   "id": "sch_s5",
+   "hi": "छुट्टी में कितना टाइम है अभी?",
+   "ro": "Chhutti mein kitna time hai abhi?",
+   "gender": "m",
+   "en": "How long till the bell?",
+   "mood": "tired",
+   "npc": "student"
+  }
+ ],
+ "student_f": [
+  {
+   "id": "sch_sf1",
+   "hi": "हम पूरा चैप्टर याद किए थे। कौन सा था, वो भूल गए।",
+   "ro": "Hum poora chapter yaad kiye the. Kaun sa tha, woh bhool gaye.",
+   "gender": "f",
+   "en": "I learnt a whole chapter. I forgot which one.",
+   "mood": "worried",
+   "npc": "student"
+  },
+  {
+   "id": "sch_sf2",
+   "hi": "मैम आ रही हैं, सीधे बैठो!",
+   "ro": "Ma’am aa rahi hain, seedhe baitho!",
+   "gender": "f",
+   "en": "Ma’am is coming, sit straight!",
+   "mood": "scared",
+   "npc": "student"
+  },
+  {
+   "id": "sch_sf3",
+   "hi": "हमारी स्केल किसने तोड़ी?",
+   "ro": "Hamaari scale kisne todi?",
+   "gender": "f",
+   "en": "Who broke my ruler?",
+   "mood": "angry",
+   "npc": "student"
+  }
+ ],
+ "assembly": [
+  {
+   "id": "sch_a1",
+   "hi": "सावधान! विश्राम! पीछे कौन हँस रहा है?",
+   "ro": "Saavdhaan! Vishraam! Peechhe kaun hans raha hai?",
+   "gender": "m",
+   "en": "Attention! At ease! Who is laughing at the back?",
+   "mood": "shouting",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_a2",
+   "hi": "लाइन सीधी करो! ये लाइन है कि गंगा जी?",
+   "ro": "Line seedhi karo! Ye line hai ki Ganga ji?",
+   "gender": "m",
+   "en": "Straighten the line! Is this a line or the river Ganga?",
+   "mood": "shouting",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_a3",
+   "hi": "आज का विचार: समय पे आओ, समय पे जाओ।",
+   "ro": "Aaj ka vichaar: samay pe aao, samay pe jaao.",
+   "gender": "m",
+   "en": "Thought for the day: come on time, go on time.",
+   "mood": "calm",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_a4",
+   "hi": "जिनके जूते काले नहीं हैं, वो हमें दिख रहे हैं।",
+   "ro": "Jinke joote kaale nahin hain, woh humein dikh rahe hain.",
+   "gender": "m",
+   "en": "I can see everyone whose shoes are not black.",
+   "mood": "sarcastic",
+   "npc": "teacher"
+  }
+ ],
+ "guard_in": [
+  {
+   "id": "sch_g1",
+   "hi": "रजिस्टर में नाम लिख के जाओ। साफ़ साफ़ लिखना।",
+   "ro": "Register mein naam likh ke jaao. Saaf saaf likhna.",
+   "gender": "m",
+   "en": "Write your name in the register. Neatly.",
+   "mood": "calm",
+   "npc": "guard"
+  },
+  {
+   "id": "sch_g2",
+   "hi": "किससे मिलना है भइया? पहले इधर नाम लिखाओ।",
+   "ro": "Kisse milna hai bhaiya? Pehle idhar naam likhaao.",
+   "gender": "m",
+   "en": "Who are you here to see, brother? Name goes here first.",
+   "mood": "calm",
+   "npc": "guard"
+  }
+ ],
+ "guard_night": [
+  {
+   "id": "sch_n1",
+   "hi": "स्कूल बंद है भइया। भूत भी छुट्टी पे है।",
+   "ro": "School band hai bhaiya. Bhoot bhi chhutti pe hai.",
+   "gender": "m",
+   "en": "School is shut, brother. Even the ghost is on leave.",
+   "mood": "tired",
+   "npc": "guard"
+  },
+  {
+   "id": "sch_n2",
+   "hi": "आओ, आग ताप लो। रात की ड्यूटी में बात करने वाला मिलता कहाँ है।",
+   "ro": "Aao, aag taap lo. Raat ki duty mein baat karne waala milta kahaan hai.",
+   "gender": "m",
+   "en": "Come, warm yourself. Nobody to talk to on night duty.",
+   "mood": "calm",
+   "npc": "guard"
+  },
+  {
+   "id": "sch_n3",
+   "hi": "रात में पढ़ने आए हो? दिन में तो कभी दिखे नहीं।",
+   "ro": "Raat mein padhne aaye ho? Din mein to kabhi dikhe nahin.",
+   "gender": "m",
+   "en": "Come to study at night? Never saw you in the daytime.",
+   "mood": "sarcastic",
+   "npc": "guard"
+  }
+ ],
+ "parent": [
+  {
+   "id": "sch_p1",
+   "hi": "टिफ़िन ख़तम किया? झूठ मत बोलना, अभी खोल के देखेंगे।",
+   "ro": "Tiffin khatam kiya? Jhooth mat bolna, abhi khol ke dekhenge.",
+   "gender": "f",
+   "en": "Finished your tiffin? Do not lie, I will open it and look.",
+   "mood": "cheerful",
+   "npc": "parent"
+  },
+  {
+   "id": "sch_p2",
+   "hi": "स्वेटर कहाँ है? सुबह पहना के भेजे थे!",
+   "ro": "Sweater kahaan hai? Subah pehna ke bheje the!",
+   "gender": "f",
+   "en": "Where is the sweater? I sent you wearing it!",
+   "mood": "shocked",
+   "npc": "parent"
+  },
+  {
+   "id": "sch_p3",
+   "hi": "शर्मा जी के लड़के के कितने आए?",
+   "ro": "Sharma ji ke ladke ke kitne aaye?",
+   "gender": "f",
+   "en": "How much did Sharma ji’s son get?",
+   "mood": "worried",
+   "npc": "parent"
+  }
+ ],
+ "pt": [
+  {
+   "id": "sch_pt1",
+   "hi": "ओए! दीवार पे का कर रहे हो? उतरो!",
+   "ro": "Oye! Deewaar pe ka kar rahe ho? Utro!",
+   "gender": "m",
+   "en": "Hey! What are you doing on the wall? Get down!",
+   "mood": "shouting",
+   "npc": "pt_sir"
+  },
+  {
+   "id": "sch_pt2",
+   "hi": "पकड़े गए! चलो, मैदान के दो चक्कर।",
+   "ro": "Pakde gaye! Chalo, maidaan ke do chakkar.",
+   "gender": "m",
+   "en": "Caught! Two rounds of the ground, go.",
+   "mood": "cheerful",
+   "npc": "pt_sir"
+  },
+  {
+   "id": "sch_pt3",
+   "hi": "सीटी सुनाई नहीं देती का?",
+   "ro": "Seeti sunaai nahin deti ka?",
+   "gender": "m",
+   "en": "Can you not hear the whistle?",
+   "mood": "angry",
+   "npc": "pt_sir"
+  }
+ ],
+ "right": [
+  {
+   "id": "sch_r1",
+   "hi": "एकदम सही! आज सूरज पश्चिम से निकला है का?",
+   "ro": "Ekdam sahi! Aaj sooraj pashchim se nikla hai ka?",
+   "gender": "m",
+   "en": "Exactly right! Did the sun rise in the west today?",
+   "mood": "excited",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_r2",
+   "hi": "शाबाश! बैठ जाओ, इससे पहले कि हम दूसरा पूछ लें।",
+   "ro": "Shaabaash! Baith jaao, isse pehle ki hum doosra poochh lein.",
+   "gender": "m",
+   "en": "Well done! Sit, before I ask another.",
+   "mood": "cheerful",
+   "npc": "teacher"
+  }
+ ],
+ "wrong": [
+  {
+   "id": "sch_w1",
+   "hi": "ग़लत। पर आत्मविश्वास सौ में सौ।",
+   "ro": "Galat. Par aatmavishwaas sau mein sau.",
+   "gender": "m",
+   "en": "Wrong. But full marks for confidence.",
+   "mood": "sarcastic",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_w2",
+   "hi": "ये जवाब किताब में नहीं, व्हाट्सऐप पे मिलेगा।",
+   "ro": "Ye jawaab kitaab mein nahin, WhatsApp pe milega.",
+   "gender": "m",
+   "en": "That answer is not in the book, it is on WhatsApp.",
+   "mood": "sarcastic",
+   "npc": "teacher"
+  }
+ ],
+ "proxy_ok": [
+  {
+   "id": "sch_x1",
+   "hi": "ठीक है। रोल नंबर बयालीस, आवाज़ बदल गई है तुमाई।",
+   "ro": "Theek hai. Roll number bayaalis, aawaaz badal gayi hai tumaayi.",
+   "gender": "m",
+   "en": "Fine. Roll number forty-two, your voice has changed.",
+   "mood": "sarcastic",
+   "npc": "teacher"
+  }
+ ],
+ "proxy_bad": [
+  {
+   "id": "sch_x2",
+   "hi": "बयालीस नंबर तो आज अपने मामा की शादी में है!",
+   "ro": "Bayaalis number to aaj apne mama ki shaadi mein hai!",
+   "gender": "m",
+   "en": "Number forty-two is at his uncle’s wedding today!",
+   "mood": "shocked",
+   "npc": "teacher"
+  }
+ ],
+ "canteen": [
+  {
+   "id": "sch_k1",
+   "hi": "लाइन से, लाइन से! समोसा भाग नहीं रहा है।",
+   "ro": "Line se, line se! Samosa bhaag nahin raha hai.",
+   "gender": "m",
+   "en": "In a line! The samosa is not running away.",
+   "mood": "shouting",
+   "npc": "canteen_wala"
+  },
+  {
+   "id": "sch_k2",
+   "hi": "उधार बंद है। बोर्ड पे ज़ीरो लिखा है, मतलब मना है।",
+   "ro": "Udhaar band hai. Board pe zero likha hai, matlab mana hai.",
+   "gender": "m",
+   "en": "No credit. The board says zero, that means no.",
+   "mood": "calm",
+   "npc": "canteen_wala"
+  }
+ ],
+ "bell": [
+  {
+   "id": "sch_b1",
+   "hi": "अरे, इत्ती जल्दी छुट्टी? कोई नेता जी आए हैं का?",
+   "ro": "Arey, itti jaldi chhutti? Koi neta ji aaye hain ka?",
+   "gender": "m",
+   "en": "School over so early? Is some politician visiting?",
+   "mood": "shocked",
+   "npc": "teacher"
+  },
+  {
+   "id": "sch_b2",
+   "hi": "घंटी किसने बजाई? किसी ने नहीं? ठीक है, सब रुको।",
+   "ro": "Ghanti kisne bajaai? Kisi ne nahin? Theek hai, sab ruko.",
+   "gender": "m",
+   "en": "Who rang the bell? Nobody? Fine, everybody stays.",
+   "mood": "angry",
+   "npc": "teacher"
+  }
+ ],
+ "cricket_out": [
+  {
+   "id": "sch_o1",
+   "hi": "आउट! बैटिंग मिली थी, इज़्ज़त नहीं बची।",
+   "ro": "Out! Batting mili thi, izzat nahin bachi.",
+   "gender": "m",
+   "en": "Out! You got to bat, but the honour is gone.",
+   "mood": "excited",
+   "npc": "student"
+  }
+ ],
+ "cricket_six": [
+  {
+   "id": "sch_o2",
+   "hi": "छक्का! गेंद अब तुम ही लाओगे।",
+   "ro": "Chhakka! Gend ab tum hi laaoge.",
+   "gender": "m",
+   "en": "Six! Now you fetch the ball.",
+   "mood": "excited",
+   "npc": "student"
+  }
+ ],
+ "mercy_teacher": [
+  {
+   "id": "mms_t1",
+   "hi": "बैठो बेटा, बैठो। पुरानी बेंच है, आदत हो जाएगी।",
+   "ro": "Baitho beta, baitho. Puraani bench hai, aadat ho jaayegi.",
+   "en": "Sit, child, sit. Old bench, you will get used to it.",
+   "gender": "m",
+   "mood": "calm",
+   "npc": "teacher"
+  },
+  {
+   "id": "mms_t2",
+   "hi": "सवाल पूछने में शर्म कैसी? हम भी यहीं पूछ पूछ के सीखे हैं।",
+   "ro": "Sawaal poochhne mein sharm kaisi? Hum bhi yahin poochh poochh ke seekhe hain.",
+   "en": "Why be shy to ask? I learnt right here by asking.",
+   "gender": "m",
+   "mood": "calm",
+   "npc": "teacher"
+  },
+  {
+   "id": "mms_t3",
+   "hi": "पीछे तक आवाज़ आ रही है? आख़िरी बेंच, हाथ उठाओ।",
+   "ro": "Peechhe tak aawaaz aa rahi hai? Aakhiri bench, haath uthaao.",
+   "en": "Can you hear me at the back? Last bench, hands up.",
+   "gender": "m",
+   "mood": "cheerful",
+   "npc": "teacher"
+  },
+  {
+   "id": "mms_t4",
+   "hi": "ये चैप्टर याद मत करो, समझ लो। याद अपने आप हो जाएगा।",
+   "ro": "Ye chapter yaad mat karo, samajh lo. Yaad apne aap ho jaayega.",
+   "en": "Do not learn this chapter by heart, understand it. The rest follows.",
+   "gender": "m",
+   "mood": "calm",
+   "npc": "teacher"
+  }
+ ],
+ "mercy_teacher_f": [
+  {
+   "id": "mms_tf1",
+   "hi": "नंबर कम आए हैं, दिमाग़ कम नहीं है। दोबारा करो।",
+   "ro": "Number kam aaye hain, dimaag kam nahin hai. Dobaara karo.",
+   "en": "Your marks are low, your brain is not. Try again.",
+   "gender": "f",
+   "mood": "calm",
+   "npc": "teacher_f"
+  },
+  {
+   "id": "mms_tf2",
+   "hi": "खिड़की वाली सीट से बाहर कम, बोर्ड पे ज़्यादा देखो।",
+   "ro": "Khidki waali seat se bahar kam, board pe zyaada dekho.",
+   "en": "From the window seat, look out less and at the board more.",
+   "gender": "f",
+   "mood": "sarcastic",
+   "npc": "teacher_f"
+  },
+  {
+   "id": "mms_tf3",
+   "hi": "हैंडराइटिंग सुधर रही है। अब हम भी पढ़ पा रहे हैं।",
+   "ro": "Handwriting sudhar rahi hai. Ab hum bhi padh paa rahe hain.",
+   "en": "Your handwriting is improving. Now even I can read it.",
+   "gender": "f",
+   "mood": "cheerful",
+   "npc": "teacher_f"
+  },
+  {
+   "id": "mms_tf4",
+   "hi": "एनुअल डे में कौन कौन गाएगा? शरमाओ मत, हाथ उठाओ।",
+   "ro": "Annual Day mein kaun kaun gaayega? Sharmaao mat, haath uthaao.",
+   "en": "Who will sing on Annual Day? Do not be shy, hands up.",
+   "gender": "f",
+   "mood": "cheerful",
+   "npc": "teacher_f"
+  }
+ ],
+ "mercy_student": [
+  {
+   "id": "mms_s1",
+   "hi": "भाई, छुट्टी के बाद कोर्ट पे मिलना। हारने वाला समोसा खिलाएगा।",
+   "ro": "Bhai, chhutti ke baad court pe milna. Haarne waala samosa khilaayega.",
+   "en": "Meet at the court after school. Loser buys samosas.",
+   "gender": "m",
+   "mood": "excited",
+   "npc": "student"
+  },
+  {
+   "id": "mms_s2",
+   "hi": "ये बेंच हमारी है। नाम खुदा है, देख लो।",
+   "ro": "Ye bench hamaari hai. Naam khuda hai, dekh lo.",
+   "en": "This bench is ours. The name is carved, look.",
+   "gender": "m",
+   "mood": "proud",
+   "npc": "student"
+  },
+  {
+   "id": "mms_s3",
+   "hi": "टिफ़िन खोलो जल्दी, मैम के आने से पहले।",
+   "ro": "Tiffin kholo jaldi, ma’am ke aane se pehle.",
+   "en": "Open the tiffin quick, before ma’am comes.",
+   "gender": "m",
+   "mood": "excited",
+   "npc": "student"
+  },
+  {
+   "id": "mms_s4",
+   "hi": "भइया, आप यहीं पढ़ते थे? तब भी इत्ता होमवर्क मिलता था?",
+   "ro": "Bhaiya, aap yahin padhte the? Tab bhi itta homework milta tha?",
+   "en": "Did you study here? Did they give this much homework then too?",
+   "gender": "m",
+   "mood": "cheerful",
+   "npc": "student"
+  }
+ ],
+ "mercy_student_f": [
+  {
+   "id": "mms_sf1",
+   "hi": "लाइब्रेरी में चुपचाप बैठो, बातें कॉरिडोर में।",
+   "ro": "Library mein chupchaap baitho, baatein corridor mein.",
+   "en": "Sit quietly in the library, talk in the corridor.",
+   "gender": "f",
+   "mood": "calm",
+   "npc": "student"
+  },
+  {
+   "id": "mms_sf2",
+   "hi": "हाउस मैच में इस बार हम जीतेंगे, लिख के ले लो।",
+   "ro": "House match mein is baar hum jeetenge, likh ke le lo.",
+   "en": "We are winning the house match this time, take it in writing.",
+   "gender": "f",
+   "mood": "proud",
+   "npc": "student"
+  },
+  {
+   "id": "mms_sf3",
+   "hi": "स्टेज पे सबसे पहले हम बोलेंगे। बस हाथ काँप रहे हैं।",
+   "ro": "Stage pe sabse pehle hum bolenge. Bas haath kaanp rahe hain.",
+   "en": "I speak first on stage. Only my hands are shaking.",
+   "gender": "f",
+   "mood": "worried",
+   "npc": "student"
+  }
+ ],
+ "mercy_assembly": [
+  {
+   "id": "mms_a1",
+   "hi": "गुड मॉर्निंग, स्कूल! आवाज़ नहीं आई, एक बार फिर!",
+   "ro": "Good morning, school! Aawaaz nahin aayi, ek baar phir!",
+   "en": "Good morning, school! I did not hear you, once more!",
+   "gender": "m",
+   "mood": "excited",
+   "npc": "teacher"
+  },
+  {
+   "id": "mms_a2",
+   "hi": "आज का विचार: अपनी रोशनी छुपाओ मत, चमकने दो।",
+   "ro": "Aaj ka vichaar: apni roshni chhupaao mat, chamakne do.",
+   "en": "Thought for the day: do not hide your light, let it shine.",
+   "gender": "m",
+   "mood": "calm",
+   "npc": "teacher"
+  },
+  {
+   "id": "mms_a3",
+   "hi": "जो बच्चे देर से आए हैं, वो भी हमारे ही हैं। पीछे लग जाओ।",
+   "ro": "Jo bachche der se aaye hain, woh bhi hamaare hi hain. Peechhe lag jaao.",
+   "en": "The late ones are ours too. Join at the back.",
+   "gender": "m",
+   "mood": "cheerful",
+   "npc": "teacher"
+  }
+ ],
+ "mercy_guard_in": [
+  {
+   "id": "mms_g1",
+   "hi": "अरे, पुराने बच्चे हो का? चेहरा पहचाना लग रहा है। जाओ, अंदर जाओ।",
+   "ro": "Arey, puraane bachche ho ka? Chehra pehchaana lag raha hai. Jaao, andar jaao.",
+   "en": "An old student, are you? Your face looks familiar. Go on in.",
+   "gender": "m",
+   "mood": "cheerful",
+   "npc": "guard"
+  },
+  {
+   "id": "mms_g2",
+   "hi": "पहले गेट पे लेट होते थे, अब मिलने आते हो। अच्छा लगता है।",
+   "ro": "Pehle gate pe late hote the, ab milne aate ho. Achha lagta hai.",
+   "en": "You used to be late at this gate, now you visit. It feels good.",
+   "gender": "m",
+   "mood": "calm",
+   "npc": "guard"
+  }
+ ],
+ "mercy_guard_night": [
+  {
+   "id": "mms_n1",
+   "hi": "रात में स्कूल सुनसान लगता है। सुबह देखना, कान फट जाएँगे।",
+   "ro": "Raat mein school sunsaan lagta hai. Subah dekhna, kaan phat jaayenge.",
+   "en": "The school feels empty at night. Come in the morning, your ears will burst.",
+   "gender": "m",
+   "mood": "calm",
+   "npc": "guard"
+  },
+  {
+   "id": "mms_n2",
+   "hi": "आओ, ताप लो। बताओ, कौन से साल में पास हुए थे?",
+   "ro": "Aao, taap lo. Bataao, kaun se saal mein paas hue the?",
+   "en": "Come, warm up. Tell me, which year did you pass out?",
+   "gender": "m",
+   "mood": "calm",
+   "npc": "guard"
+  }
+ ],
+ "mercy_canteen": [
+  {
+   "id": "mms_k1",
+   "hi": "अरे, तुम! पुराना हिसाब माफ़। समोसा गरम है, ले लो।",
+   "ro": "Arey, tum! Puraana hisaab maaf. Samosa garam hai, le lo.",
+   "en": "You! Old tab forgiven. The samosa is hot, take one.",
+   "gender": "m",
+   "mood": "cheerful",
+   "npc": "canteen_wala"
+  },
+  {
+   "id": "mms_k2",
+   "hi": "लाइन से आओ बच्चों, सबको मिलेगा।",
+   "ro": "Line se aao bachchon, sabko milega.",
+   "en": "Come in a line, children, everyone will get one.",
+   "gender": "m",
+   "mood": "shouting",
+   "npc": "canteen_wala"
+  }
+ ],
+ "mercy_head": [
+  {
+   "id": "mms_h1",
+   "hi": "आओ बेटा, अंदर आओ। कौन से बैच से हो?",
+   "ro": "Aao beta, andar aao. Kaun se batch se ho?",
+   "en": "Come in, child. Which batch are you from?",
+   "gender": "f",
+   "mood": "calm",
+   "npc": "principal"
+  },
+  {
+   "id": "mms_h2",
+   "hi": "पुराने बच्चे मिलने आएँ, इससे अच्छा दिन नहीं होता।",
+   "ro": "Puraane bachche milne aayein, isse achha din nahin hota.",
+   "en": "There is no better day than when old students visit.",
+   "gender": "f",
+   "mood": "cheerful",
+   "npc": "principal"
+  }
+ ],
+ "mercy_hall": [
+  {
+   "id": "mms_st1",
+   "hi": "बहुत अच्छा बोले बेटा। स्कूल को नाज़ है।",
+   "ro": "Bahut achha bole beta. School ko naaz hai.",
+   "en": "Well spoken, child. The school is proud.",
+   "gender": "f",
+   "mood": "proud",
+   "npc": "principal"
+  },
+  {
+   "id": "mms_st2",
+   "hi": "तब माइक से डरते थे, अब देखो!",
+   "ro": "Tab mic se darte the, ab dekho!",
+   "en": "You used to fear the mic, look at you now!",
+   "gender": "f",
+   "mood": "cheerful",
+   "npc": "principal"
+  }
+ ],
+ "hoop_in": [
+  {
+   "id": "mms_bi1",
+   "hi": "का शॉट है भइया! एक और!",
+   "ro": "Ka shot hai bhaiya! Ek aur!",
+   "en": "What a shot, brother! One more!",
+   "gender": "m",
+   "mood": "excited",
+   "npc": "student"
+  },
+  {
+   "id": "mms_bi2",
+   "hi": "सीधा अंदर! रिंग को पता भी नहीं चला।",
+   "ro": "Seedha andar! Ring ko pata bhi nahin chala.",
+   "en": "Straight in! The ring never felt it.",
+   "gender": "m",
+   "mood": "excited",
+   "npc": "student"
+  }
+ ],
+ "hoop_out": [
+  {
+   "id": "mms_bo1",
+   "hi": "अरे रे रे! बस उँगली भर से रह गया।",
+   "ro": "Arey re re! Bas ungli bhar se reh gaya.",
+   "en": "Oh no! Missed by a finger.",
+   "gender": "m",
+   "mood": "shocked",
+   "npc": "student"
+  },
+  {
+   "id": "mms_bo2",
+   "hi": "कोई नहीं भइया, हवा तेज़ है आज।",
+   "ro": "Koi nahin bhaiya, hawa tez hai aaj.",
+   "en": "No worries, brother, it is windy today.",
+   "gender": "m",
+   "mood": "cheerful",
+   "npc": "student"
+  }
+ ]
+}

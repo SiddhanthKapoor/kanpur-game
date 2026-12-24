@@ -1,0 +1,1516 @@
+{
+ "notes": "Y up, face -Z, feet at y=0. Root node \"Rig\" carries the uniform height scale (scale); bones below it are identical in every file, so any clip in clips.glb plays on any character (tracks are addressed by bone name). Clips are 30 fps and in place. Ground speed in m/s = clip.speed * character.scale * playbackRate. Both LODs live in each GLB. alpha_mask = uses alphaTest for hair cards/fringe. move = the clips that suit this person. Faces: extra bones L_Eye, R_Eye and morphs blink_L, blink_R, smile, brow_up, brow_down (the main character also mouth_open, mouth_o, squint) are driven by src/sim/face.js, never by clips. Vehicle and seated clips: root = ground point under the hips. *_m values are world metres for a .95-scale adult as [x, up, forward]; forward = -Z in the file; hips_height is before scale. falls and get_up end/start poses match, get_up ends on idle frame 0 at the start point. long_skirt characters look best walking, not running. See docs/PEOPLE.md.",
+ "skeleton": {
+  "root": "Rig",
+  "bones": [
+   "Hips",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "Jaw",
+   "L_Clavicle",
+   "L_UpperArm",
+   "L_Forearm",
+   "L_Hand",
+   "L_Thumb",
+   "L_Fingers",
+   "L_Fingers2",
+   "R_Clavicle",
+   "R_UpperArm",
+   "R_Forearm",
+   "R_Hand",
+   "R_Thumb",
+   "R_Fingers",
+   "R_Fingers2",
+   "L_Thigh",
+   "L_Calf",
+   "L_Foot",
+   "L_Toe",
+   "R_Thigh",
+   "R_Calf",
+   "R_Foot",
+   "R_Toe"
+  ],
+  "hips": "Hips",
+  "head": "Head",
+  "jaw": "Jaw",
+  "hand_l": "L_Hand",
+  "hand_r": "R_Hand",
+  "foot_l": "L_Foot",
+  "foot_r": "R_Foot",
+  "eye_l": "L_Eye",
+  "eye_r": "R_Eye",
+  "spine_look": [
+   "Spine2",
+   "Neck",
+   "Head"
+  ],
+  "rest_hips_height": 0.895
+ },
+ "player": {
+  "id": "bunty",
+  "file": "bunty.glb",
+  "tris": 25146,
+  "tris_lod1": 1877,
+  "scale": 0.965,
+  "height": 1.74,
+  "kb": 3451,
+  "alpha_mask": false,
+  "role": "player",
+  "gender": "m",
+  "tags": [
+   "player",
+   "youth_m"
+  ],
+  "nodes": {
+   "lod0": [
+    "bunty_LOD0_skin",
+    "bunty_LOD0_eyes",
+    "bunty_LOD0_cloth",
+    "bunty_LOD0_hair"
+   ],
+   "lod1": [
+    "bunty_LOD1_skin",
+    "bunty_LOD1_cloth"
+   ]
+  },
+  "move": {
+   "idle": [
+    "idle",
+    "idle2",
+    "idle3"
+   ],
+   "talk": [
+    "talk",
+    "talk2",
+    "talk3",
+    "talk4",
+    "talk_excited"
+   ],
+   "walk": [
+    "walk",
+    "walk2",
+    "walk3"
+   ]
+  }
+ },
+ "characters": [
+  {
+   "id": "aunty_dupatta",
+   "file": "aunty_dupatta.glb",
+   "tris": 6992,
+   "tris_lod1": 900,
+   "scale": 0.875,
+   "height": 1.569,
+   "kb": 591,
+   "alpha_mask": true,
+   "role": "aunty",
+   "gender": "f",
+   "tags": [
+    "aunty"
+   ],
+   "move": {
+    "idle": [
+     "idle_f"
+    ],
+    "talk": [
+     "talk_f",
+     "talk_f2"
+    ],
+    "walk": [
+     "walk_f2",
+     "walk_f_slow"
+    ]
+   },
+   "nodes": {
+    "lod0": "aunty_dupatta_LOD0",
+    "lod1": "aunty_dupatta_LOD1"
+   }
+  },
+  {
+   "id": "aunty_saree",
+   "file": "aunty_saree.glb",
+   "tris": 7200,
+   "tris_lod1": 900,
+   "scale": 0.875,
+   "height": 1.57,
+   "kb": 463,
+   "alpha_mask": true,
+   "long_skirt": true,
+   "role": "aunty",
+   "gender": "f",
+   "tags": [
+    "aunty"
+   ],
+   "move": {
+    "idle": [
+     "idle_f"
+    ],
+    "talk": [
+     "talk_f",
+     "talk_f2"
+    ],
+    "walk": [
+     "walk_f_slow",
+     "walk_f2"
+    ]
+   },
+   "nodes": {
+    "lod0": "aunty_saree_LOD0",
+    "lod1": "aunty_saree_LOD1"
+   }
+  },
+  {
+   "id": "aunty_sweater",
+   "file": "aunty_sweater.glb",
+   "tris": 6844,
+   "tris_lod1": 899,
+   "scale": 0.86,
+   "height": 1.542,
+   "kb": 505,
+   "alpha_mask": true,
+   "long_skirt": true,
+   "role": "aunty",
+   "gender": "f",
+   "tags": [
+    "aunty",
+    "winter"
+   ],
+   "move": {
+    "idle": [
+     "idle_f"
+    ],
+    "talk": [
+     "talk_f",
+     "talk_f2"
+    ],
+    "walk": [
+     "walk_f_slow",
+     "walk_f"
+    ]
+   },
+   "nodes": {
+    "lod0": "aunty_sweater_LOD0",
+    "lod1": "aunty_sweater_LOD1"
+   }
+  },
+  {
+   "id": "babu_paan",
+   "file": "babu_paan.glb",
+   "tris": 6842,
+   "tris_lod1": 900,
+   "scale": 0.93,
+   "height": 1.67,
+   "kb": 531,
+   "alpha_mask": false,
+   "role": "uncle",
+   "gender": "m",
+   "tags": [
+    "uncle",
+    "shopkeeper"
+   ],
+   "move": {
+    "idle": [
+     "idle_uncle",
+     "idle",
+     "idle2"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk_tired",
+     "walk"
+    ]
+   },
+   "nodes": {
+    "lod0": "babu_paan_LOD0",
+    "lod1": "babu_paan_LOD1"
+   }
+  },
+  {
+   "id": "burqa",
+   "file": "burqa.glb",
+   "tris": 6252,
+   "tris_lod1": 900,
+   "scale": 0.88,
+   "height": 1.577,
+   "kb": 403,
+   "alpha_mask": false,
+   "long_skirt": true,
+   "role": "aunty",
+   "gender": "f",
+   "tags": [
+    "aunty"
+   ],
+   "move": {
+    "idle": [
+     "idle_f"
+    ],
+    "talk": [
+     "talk_f",
+     "talk_f2"
+    ],
+    "walk": [
+     "walk_f_slow",
+     "walk_f2"
+    ]
+   },
+   "nodes": {
+    "lod0": "burqa_LOD0",
+    "lod1": "burqa_LOD1"
+   }
+  },
+  {
+   "id": "chacha_kurta",
+   "file": "chacha_kurta.glb",
+   "tris": 7200,
+   "tris_lod1": 900,
+   "scale": 0.94,
+   "height": 1.709,
+   "kb": 477,
+   "alpha_mask": false,
+   "role": "uncle",
+   "gender": "m",
+   "tags": [
+    "uncle"
+   ],
+   "move": {
+    "idle": [
+     "idle_uncle",
+     "idle",
+     "idle2"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk",
+     "walk_tired"
+    ]
+   },
+   "nodes": {
+    "lod0": "chacha_kurta_LOD0",
+    "lod1": "chacha_kurta_LOD1"
+   }
+  },
+  {
+   "id": "clerk",
+   "file": "clerk.glb",
+   "tris": 6950,
+   "tris_lod1": 898,
+   "scale": 0.945,
+   "height": 1.71,
+   "kb": 514,
+   "alpha_mask": false,
+   "role": "youth_m",
+   "gender": "m",
+   "tags": [
+    "youth_m",
+    "winter"
+   ],
+   "move": {
+    "idle": [
+     "idle",
+     "idle2",
+     "idle3",
+     "look_around"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk2",
+     "walk_fast",
+     "walk"
+    ]
+   },
+   "nodes": {
+    "lod0": "clerk_LOD0",
+    "lod1": "clerk_LOD1"
+   }
+  },
+  {
+   "id": "college_girl",
+   "file": "college_girl.glb",
+   "tris": 7200,
+   "tris_lod1": 900,
+   "scale": 0.9,
+   "height": 1.613,
+   "kb": 521,
+   "alpha_mask": true,
+   "role": "youth_f",
+   "gender": "f",
+   "tags": [
+    "youth_f",
+    "student"
+   ],
+   "move": {
+    "idle": [
+     "idle_f"
+    ],
+    "talk": [
+     "talk_f",
+     "talk_f2"
+    ],
+    "walk": [
+     "walk_f",
+     "walk_f2",
+     "walk_f3"
+    ]
+   },
+   "nodes": {
+    "lod0": "college_girl_LOD0",
+    "lod1": "college_girl_LOD1"
+   }
+  },
+  {
+   "id": "dadaji",
+   "file": "dadaji.glb",
+   "tris": 7200,
+   "tris_lod1": 898,
+   "scale": 0.92,
+   "height": 1.667,
+   "kb": 551,
+   "alpha_mask": true,
+   "role": "uncle",
+   "gender": "m",
+   "tags": [
+    "uncle",
+    "elder"
+   ],
+   "move": {
+    "idle": [
+     "idle_uncle"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk_old"
+    ]
+   },
+   "nodes": {
+    "lod0": "dadaji_LOD0",
+    "lod1": "dadaji_LOD1"
+   }
+  },
+  {
+   "id": "didi_cardigan",
+   "file": "didi_cardigan.glb",
+   "tris": 7200,
+   "tris_lod1": 892,
+   "scale": 0.885,
+   "height": 1.587,
+   "kb": 515,
+   "alpha_mask": true,
+   "role": "youth_f",
+   "gender": "f",
+   "tags": [
+    "youth_f",
+    "winter",
+    "aunty"
+   ],
+   "move": {
+    "idle": [
+     "idle_f"
+    ],
+    "talk": [
+     "talk_f",
+     "talk_f2"
+    ],
+    "walk": [
+     "walk_f",
+     "walk_f2",
+     "walk_f3"
+    ]
+   },
+   "nodes": {
+    "lod0": "didi_cardigan_LOD0",
+    "lod1": "didi_cardigan_LOD1"
+   }
+  },
+  {
+   "id": "dukandar",
+   "file": "dukandar.glb",
+   "tris": 7199,
+   "tris_lod1": 900,
+   "scale": 0.93,
+   "height": 1.695,
+   "kb": 447,
+   "alpha_mask": true,
+   "long_skirt": true,
+   "role": "shopkeeper",
+   "gender": "m",
+   "tags": [
+    "shopkeeper",
+    "worker",
+    "uncle"
+   ],
+   "move": {
+    "idle": [
+     "idle_uncle",
+     "idle",
+     "idle2"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk_tired",
+     "walk_slow"
+    ]
+   },
+   "nodes": {
+    "lod0": "dukandar_LOD0",
+    "lod1": "dukandar_LOD1"
+   }
+  },
+  {
+   "id": "havaldar",
+   "file": "havaldar.glb",
+   "tris": 7200,
+   "tris_lod1": 900,
+   "scale": 0.965,
+   "height": 1.745,
+   "kb": 483,
+   "alpha_mask": false,
+   "role": "police",
+   "gender": "m",
+   "tags": [
+    "police"
+   ],
+   "move": {
+    "idle": [
+     "idle_uncle",
+     "idle2",
+     "look_around"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk_cool",
+     "walk3"
+    ]
+   },
+   "nodes": {
+    "lod0": "havaldar_LOD0",
+    "lod1": "havaldar_LOD1"
+   }
+  },
+  {
+   "id": "majdoor",
+   "file": "majdoor.glb",
+   "tris": 6800,
+   "tris_lod1": 900,
+   "scale": 0.925,
+   "height": 1.679,
+   "kb": 515,
+   "alpha_mask": false,
+   "role": "worker",
+   "gender": "m",
+   "tags": [
+    "worker",
+    "winter"
+   ],
+   "move": {
+    "idle": [
+     "idle",
+     "idle2",
+     "idle3",
+     "look_around"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk_tired",
+     "walk2"
+    ]
+   },
+   "nodes": {
+    "lod0": "majdoor_LOD0",
+    "lod1": "majdoor_LOD1"
+   }
+  },
+  {
+   "id": "netaji",
+   "file": "netaji.glb",
+   "tris": 7128,
+   "tris_lod1": 898,
+   "scale": 0.95,
+   "height": 1.727,
+   "kb": 462,
+   "alpha_mask": false,
+   "role": "uncle",
+   "gender": "m",
+   "tags": [
+    "uncle",
+    "politician"
+   ],
+   "move": {
+    "idle": [
+     "idle_uncle",
+     "idle",
+     "idle2"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk_cool",
+     "walk2"
+    ]
+   },
+   "nodes": {
+    "lod0": "netaji_LOD0",
+    "lod1": "netaji_LOD1"
+   }
+  },
+  {
+   "id": "student_f",
+   "file": "student_f.glb",
+   "tris": 7154,
+   "tris_lod1": 899,
+   "scale": 0.84,
+   "height": 1.52,
+   "kb": 537,
+   "alpha_mask": false,
+   "role": "student",
+   "gender": "f",
+   "tags": [
+    "student",
+    "youth_f"
+   ],
+   "move": {
+    "idle": [
+     "idle_f"
+    ],
+    "talk": [
+     "talk_f",
+     "talk_f2"
+    ],
+    "walk": [
+     "walk_f",
+     "walk_f2",
+     "walk_f3"
+    ]
+   },
+   "nodes": {
+    "lod0": "student_f_LOD0",
+    "lod1": "student_f_LOD1"
+   }
+  },
+  {
+   "id": "student_m",
+   "file": "student_m.glb",
+   "tris": 6944,
+   "tris_lod1": 899,
+   "scale": 0.865,
+   "height": 1.57,
+   "kb": 476,
+   "alpha_mask": false,
+   "role": "student",
+   "gender": "m",
+   "tags": [
+    "student"
+   ],
+   "move": {
+    "idle": [
+     "idle",
+     "idle2",
+     "idle3",
+     "look_around"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk_cool2",
+     "walk3",
+     "walk_fast"
+    ]
+   },
+   "nodes": {
+    "lod0": "student_m_LOD0",
+    "lod1": "student_m_LOD1"
+   }
+  },
+  {
+   "id": "tempowala",
+   "file": "tempowala.glb",
+   "tris": 6940,
+   "tris_lod1": 900,
+   "scale": 0.935,
+   "height": 1.685,
+   "kb": 504,
+   "alpha_mask": false,
+   "role": "worker",
+   "gender": "m",
+   "tags": [
+    "worker",
+    "driver"
+   ],
+   "move": {
+    "idle": [
+     "idle",
+     "idle2",
+     "idle3",
+     "look_around"
+    ],
+    "talk": [
+     "talk",
+     "talk2",
+     "talk3",
+     "talk4",
+     "talk_excited"
+    ],
+    "walk": [
+     "walk3",
+     "walk_cool",
+     "walk"
+    ]
+   },
+   "nodes": {
+    "lod0": "tempowala_LOD0",
+    "lod1": "tempowala_LOD1"
+   }
+  }
+ ],
+ "clips_file": "clips.glb",
+ "clips": [
+  {
+   "name": "idle",
+   "duration": 12.0,
+   "frames": 361,
+   "loop": true
+  },
+  {
+   "name": "idle2",
+   "duration": 10.0,
+   "frames": 301,
+   "loop": true
+  },
+  {
+   "name": "idle_f",
+   "duration": 10.5,
+   "frames": 316,
+   "loop": true,
+   "gender": "f"
+  },
+  {
+   "name": "walk",
+   "duration": 1.067,
+   "frames": 33,
+   "loop": true,
+   "speed": 1.4
+  },
+  {
+   "name": "walk_f",
+   "duration": 1.233,
+   "frames": 38,
+   "loop": true,
+   "speed": 1.26,
+   "gender": "f"
+  },
+  {
+   "name": "walk_slow",
+   "duration": 1.567,
+   "frames": 48,
+   "loop": true,
+   "speed": 0.69
+  },
+  {
+   "name": "run",
+   "duration": 0.767,
+   "frames": 24,
+   "loop": true,
+   "speed": 3.07
+  },
+  {
+   "name": "talk",
+   "duration": 6.0,
+   "frames": 181,
+   "loop": true
+  },
+  {
+   "name": "talk_angry",
+   "duration": 5.0,
+   "frames": 151,
+   "loop": true
+  },
+  {
+   "name": "phone",
+   "duration": 8.367,
+   "frames": 252,
+   "loop": true,
+   "prop": "phone in R_Hand"
+  },
+  {
+   "name": "chai",
+   "duration": 12.0,
+   "frames": 361,
+   "loop": true,
+   "prop": "kulhad / glass in R_Hand",
+   "sips_s": [
+    3.5,
+    8.8
+   ]
+  },
+  {
+   "name": "wave",
+   "duration": 2.833,
+   "frames": 86,
+   "loop": false
+  },
+  {
+   "name": "fall_back",
+   "duration": 1.333,
+   "frames": 41,
+   "loop": false,
+   "hold": "last"
+  },
+  {
+   "name": "fall_side",
+   "duration": 1.3,
+   "frames": 40,
+   "loop": false,
+   "hold": "last",
+   "falls_to": "own right"
+  },
+  {
+   "name": "get_up",
+   "duration": 4.567,
+   "frames": 138,
+   "loop": false,
+   "after": "fall_back"
+  },
+  {
+   "name": "get_up_side",
+   "duration": 5.167,
+   "frames": 156,
+   "loop": false,
+   "after": "fall_side"
+  },
+  {
+   "name": "sit_ground",
+   "duration": 7.5,
+   "frames": 226,
+   "loop": true,
+   "hips_height": 0.24,
+   "note": "ukdu squat, chai stop style"
+  },
+  {
+   "name": "sit_chair",
+   "duration": 6.667,
+   "frames": 201,
+   "loop": true,
+   "seat_height": 0.492,
+   "hips_height": 0.592
+  },
+  {
+   "name": "ride_motorcycle",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "hips_height": 0.933,
+   "seat_height_m": 0.8,
+   "grips_m": [
+    0.31,
+    1.0,
+    0.55
+   ],
+   "pegs_m": [
+    0.17,
+    0.32,
+    0.13
+   ]
+  },
+  {
+   "name": "ride_scooter",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "hips_height": 0.912,
+   "seat_height_m": 0.77,
+   "grips_m": [
+    0.3,
+    1.0,
+    0.55
+   ],
+   "floorboard_m": 0.29
+  },
+  {
+   "name": "ride_cycle",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "hips_height": 1.012,
+   "seat_height_m": 0.88,
+   "grips_m": [
+    0.25,
+    1.02,
+    0.58
+   ]
+  },
+  {
+   "name": "pedal_cycle",
+   "duration": 1.0,
+   "frames": 31,
+   "loop": true,
+   "hips_height": 1.011,
+   "seat_height_m": 0.88,
+   "grips_m": [
+    0.25,
+    1.02,
+    0.58
+   ],
+   "crank_centre_m": [
+    0,
+    0.29,
+    0.165
+   ],
+   "crank_length_m": 0.165,
+   "crank_note": "one turn per loop; left pedal starts pointing forward (3 o clock), turns forward/down"
+  },
+  {
+   "name": "drive_car",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "hips_height": 0.527,
+   "hips_note": "hips joint .50 m above ground; wheel centre [0,.84,.38], radius .19",
+   "wheel_m": [
+    0,
+    0.84,
+    0.38
+   ]
+  },
+  {
+   "name": "pillion",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "hips_height": 0.98,
+   "seat_height_m": 0.845,
+   "pegs_m": [
+    0.18,
+    0.34,
+    0.23
+   ],
+   "note": "hands on own thighs; sit .30-.35 m behind rider hips"
+  },
+  {
+   "name": "pillion_side",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "hips_height": 0.98,
+   "seat_height_m": 0.845,
+   "note": "sideways pillion facing left, right hand on rider shoulder"
+  },
+  {
+   "name": "idle3",
+   "duration": 11.0,
+   "frames": 331,
+   "loop": true
+  },
+  {
+   "name": "idle_uncle",
+   "duration": 11.0,
+   "frames": 331,
+   "loop": true
+  },
+  {
+   "name": "talk2",
+   "duration": 5.0,
+   "frames": 151,
+   "loop": true
+  },
+  {
+   "name": "talk3",
+   "duration": 5.0,
+   "frames": 151,
+   "loop": true
+  },
+  {
+   "name": "talk4",
+   "duration": 4.667,
+   "frames": 141,
+   "loop": true
+  },
+  {
+   "name": "talk_excited",
+   "duration": 4.4,
+   "frames": 133,
+   "loop": true
+  },
+  {
+   "name": "talk_angry2",
+   "duration": 4.5,
+   "frames": 136,
+   "loop": true
+  },
+  {
+   "name": "talk_f",
+   "duration": 5.1,
+   "frames": 154,
+   "loop": true,
+   "gender": "f"
+  },
+  {
+   "name": "talk_f2",
+   "duration": 6.933,
+   "frames": 209,
+   "loop": true,
+   "gender": "f"
+  },
+  {
+   "name": "listen",
+   "duration": 7.3,
+   "frames": 220,
+   "loop": true
+  },
+  {
+   "name": "nod",
+   "duration": 2.333,
+   "frames": 71,
+   "loop": false
+  },
+  {
+   "name": "shrug",
+   "duration": 1.833,
+   "frames": 56,
+   "loop": false
+  },
+  {
+   "name": "clap",
+   "duration": 1.4,
+   "frames": 43,
+   "loop": true
+  },
+  {
+   "name": "cheer",
+   "duration": 1.333,
+   "frames": 41,
+   "loop": true
+  },
+  {
+   "name": "look_around",
+   "duration": 5.333,
+   "frames": 161,
+   "loop": true
+  },
+  {
+   "name": "phone_text",
+   "duration": 3.767,
+   "frames": 114,
+   "loop": true,
+   "prop": "phone in R_Hand"
+  },
+  {
+   "name": "read_board",
+   "duration": 7.2,
+   "frames": 217,
+   "loop": true,
+   "note": "stand .9 m from the board, its middle a little over eye height"
+  },
+  {
+   "name": "walk2",
+   "duration": 1.067,
+   "frames": 33,
+   "loop": true,
+   "speed": 1.35
+  },
+  {
+   "name": "walk3",
+   "duration": 1.067,
+   "frames": 33,
+   "loop": true,
+   "speed": 1.4
+  },
+  {
+   "name": "walk_cool",
+   "duration": 1.267,
+   "frames": 39,
+   "loop": true,
+   "speed": 1.05
+  },
+  {
+   "name": "walk_cool2",
+   "duration": 1.133,
+   "frames": 35,
+   "loop": true,
+   "speed": 1.34
+  },
+  {
+   "name": "walk_tired",
+   "duration": 1.467,
+   "frames": 45,
+   "loop": true,
+   "speed": 0.82
+  },
+  {
+   "name": "walk_fast",
+   "duration": 1.067,
+   "frames": 33,
+   "loop": true,
+   "speed": 1.5
+  },
+  {
+   "name": "walk_f2",
+   "duration": 1.2,
+   "frames": 37,
+   "loop": true,
+   "speed": 1.18,
+   "gender": "f"
+  },
+  {
+   "name": "walk_f3",
+   "duration": 1.233,
+   "frames": 38,
+   "loop": true,
+   "speed": 1.28,
+   "gender": "f"
+  },
+  {
+   "name": "walk_f_slow",
+   "duration": 1.5,
+   "frames": 46,
+   "loop": true,
+   "speed": 0.86,
+   "gender": "f"
+  },
+  {
+   "name": "jog",
+   "duration": 0.767,
+   "frames": 24,
+   "loop": true,
+   "speed": 2.41
+  },
+  {
+   "name": "sprint",
+   "duration": 0.6,
+   "frames": 19,
+   "loop": true,
+   "speed": 5.84
+  },
+  {
+   "name": "walk_old",
+   "duration": 1.833,
+   "frames": 56,
+   "loop": true,
+   "speed": 0.59
+  },
+  {
+   "name": "walk_start",
+   "duration": 0.967,
+   "frames": 30,
+   "loop": false,
+   "distance": 0.58,
+   "speeds": [
+    0.05,
+    0.09,
+    0.19,
+    0.41,
+    0.77,
+    1.11,
+    1.19,
+    0.71
+   ]
+  },
+  {
+   "name": "walk_stop",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "distance": 1.36,
+   "speeds": [
+    0.79,
+    1.55,
+    1.23,
+    0.82,
+    0.39,
+    0.11,
+    0.01,
+    0.01
+   ]
+  },
+  {
+   "name": "run_start",
+   "duration": 0.633,
+   "frames": 20,
+   "loop": false,
+   "distance": 0.56,
+   "speeds": [
+    0.01,
+    0.18,
+    0.5,
+    1.19,
+    1.63,
+    1.37,
+    0.96,
+    0.43
+   ]
+  },
+  {
+   "name": "run_stop",
+   "duration": 1.267,
+   "frames": 39,
+   "loop": false,
+   "distance": 1.56,
+   "speeds": [
+    1.77,
+    2.57,
+    1.89,
+    1.51,
+    0.84,
+    0.49,
+    0.2,
+    0.06
+   ]
+  },
+  {
+   "name": "turn_l",
+   "duration": 1.0,
+   "frames": 31,
+   "loop": true,
+   "turn": 90,
+   "note": "degrees a second at rate 1, to his left"
+  },
+  {
+   "name": "turn_r",
+   "duration": 1.0,
+   "frames": 31,
+   "loop": true,
+   "turn": 90,
+   "note": "degrees a second at rate 1, to his right"
+  },
+  {
+   "name": "stairs_up",
+   "duration": 1.067,
+   "frames": 33,
+   "loop": true,
+   "speed": 0.54,
+   "rise": 0.165,
+   "run": 0.29,
+   "note": "forward speed on the flat; the root climbs rise/run with it"
+  },
+  {
+   "name": "stairs_down",
+   "duration": 1.067,
+   "frames": 33,
+   "loop": true,
+   "speed": 0.54,
+   "rise": 0.165,
+   "run": 0.29,
+   "note": "forward speed on the flat; the root climbs rise/run with it"
+  },
+  {
+   "name": "sit_down",
+   "duration": 2.9,
+   "frames": 88,
+   "loop": false,
+   "start_m": [
+    -0.0,
+    0.44
+   ],
+   "then": "sit_chair",
+   "note": "root is the ground under the seated hips; he starts standing at start_m [right, forward]"
+  },
+  {
+   "name": "stand_up",
+   "duration": 2.5,
+   "frames": 76,
+   "loop": false,
+   "end_m": [
+    -0.02,
+    0.4
+   ],
+   "after": "sit_chair",
+   "note": "ends standing at end_m [right, forward] of the root"
+  },
+  {
+   "name": "warm_hands",
+   "duration": 9.0,
+   "frames": 271,
+   "loop": true,
+   "note": "fire .75 m in front of the root"
+  },
+  {
+   "name": "warm_hands_stand",
+   "duration": 9.0,
+   "frames": 271,
+   "loop": true
+  },
+  {
+   "name": "sit_down_ground",
+   "duration": 1.433,
+   "frames": 44,
+   "loop": false,
+   "then": "sit_ground"
+  },
+  {
+   "name": "stand_up_ground",
+   "duration": 1.5,
+   "frames": 46,
+   "loop": false,
+   "after": "sit_ground"
+  },
+  {
+   "name": "carry_tray",
+   "duration": 7.0,
+   "frames": 211,
+   "loop": true,
+   "prop": "tray, middle .40 m in front of the chest at 1.02 m (scale .95), held at both ends .33 m apart"
+  },
+  {
+   "name": "carry_tray_walk",
+   "duration": 1.2,
+   "frames": 37,
+   "loop": true,
+   "speed": 1.01,
+   "prop": "tray in both hands"
+  },
+  {
+   "name": "carry_wire",
+   "duration": 7.0,
+   "frames": 211,
+   "loop": true,
+   "prop": "wire carrier hangs from the R_Hand fist"
+  },
+  {
+   "name": "carry_wire_walk",
+   "duration": 1.067,
+   "frames": 33,
+   "loop": true,
+   "speed": 1.35,
+   "prop": "wire carrier in R_Hand"
+  },
+  {
+   "name": "pick_up",
+   "duration": 1.6,
+   "frames": 49,
+   "loop": false,
+   "contact_s": 0.7,
+   "reach_m": [
+    0.1,
+    0.15,
+    0.47
+   ],
+   "note": "right hand closes on the thing at contact_s, ends holding it at the waist"
+  },
+  {
+   "name": "put_down",
+   "duration": 1.733,
+   "frames": 53,
+   "loop": false,
+   "contact_s": 0.75,
+   "reach_m": [
+    0.1,
+    0.15,
+    0.47
+   ]
+  },
+  {
+   "name": "hand_over",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "contact_s": 0.95
+  },
+  {
+   "name": "take",
+   "duration": 1.867,
+   "frames": 57,
+   "loop": false,
+   "contact_s": 0.7
+  },
+  {
+   "name": "fight_idle",
+   "duration": 1.4,
+   "frames": 43,
+   "loop": true
+  },
+  {
+   "name": "punch_l",
+   "duration": 0.6,
+   "frames": 19,
+   "loop": false,
+   "contact_s": 0.25,
+   "start": "fight_idle",
+   "end": "fight_idle"
+  },
+  {
+   "name": "punch_r",
+   "duration": 0.733,
+   "frames": 23,
+   "loop": false,
+   "contact_s": 0.31,
+   "start": "fight_idle",
+   "end": "fight_idle"
+  },
+  {
+   "name": "punch_heavy",
+   "duration": 1.1,
+   "frames": 34,
+   "loop": false,
+   "contact_s": 0.48,
+   "start": "fight_idle",
+   "end": "fight_idle"
+  },
+  {
+   "name": "push",
+   "duration": 1.1,
+   "frames": 34,
+   "loop": false,
+   "contact_s": 0.4
+  },
+  {
+   "name": "hit_light",
+   "duration": 0.7,
+   "frames": 22,
+   "loop": false
+  },
+  {
+   "name": "hit_heavy",
+   "duration": 1.6,
+   "frames": 49,
+   "loop": false
+  },
+  {
+   "name": "hands_up",
+   "duration": 4.2,
+   "frames": 127,
+   "loop": true
+  },
+  {
+   "name": "arrested",
+   "duration": 6.6,
+   "frames": 199,
+   "loop": true,
+   "note": "hands held behind the back"
+  },
+  {
+   "name": "hospital_lie",
+   "duration": 7.2,
+   "frames": 217,
+   "loop": true,
+   "bed_height_m": 0.58,
+   "note": "root = floor under the hips, feet towards forward, mattress top at bed_height_m"
+  },
+  {
+   "name": "hospital_up",
+   "duration": 3.9,
+   "frames": 118,
+   "loop": false,
+   "after": "hospital_lie",
+   "bed_height_m": 0.58,
+   "end_m": [
+    0.59,
+    0
+   ],
+   "end_turn": -90,
+   "note": "ends standing at end_m [right, forward], turned end_turn degrees (to his right); idle follows"
+  },
+  {
+   "name": "ride_auto",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "hips_height": 0.88,
+   "seat_height_m": 0.74,
+   "grips_m": [
+    0.26,
+    1.05,
+    0.51
+   ]
+  },
+  {
+   "name": "ride_scooter_look",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": true,
+   "note": "glances left"
+  },
+  {
+   "name": "guard",
+   "duration": 1.4,
+   "frames": 43,
+   "loop": true
+  },
+  {
+   "name": "give",
+   "duration": 2.0,
+   "frames": 61,
+   "loop": false,
+   "contact_s": 0.95
+  },
+  {
+   "name": "lie",
+   "duration": 1.3,
+   "frames": 40,
+   "loop": false,
+   "hold": "last",
+   "falls_to": "own right"
+  },
+  {
+   "name": "write",
+   "duration": 6.633,
+   "frames": 200,
+   "loop": true,
+   "prop": "notebook in L_Hand, pen in R_Hand"
+  },
+  {
+   "name": "point",
+   "duration": 4.4,
+   "frames": 133,
+   "loop": true
+  },
+  {
+   "name": "dance",
+   "duration": 2.133,
+   "frames": 65,
+   "loop": true
+  }
+ ]
+}

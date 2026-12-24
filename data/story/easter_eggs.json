@@ -1,0 +1,1868 @@
+{
+ "version": 1,
+ "fields": "fact_status: verified = the real-world claim has a source in SOURCES.md; partly = some detail unsourced; unverified; fiction = invented joke. when = any|day|morning|evening|night",
+ "eggs": [
+  {
+   "id": "egg_01_thaggu",
+   "place": "thaggu",
+   "lat": 26.47022,
+   "lon": 80.3521,
+   "radius": 35,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "सगा कौन?",
+    "ro": "Saga Kaun?"
+   },
+   "text": {
+    "hi": "ऐसा कोई सगा नहीं, जिसको हमने ठगा नहीं।",
+    "ro": "Aisa koi saga nahin, jisko hamne thaga nahin."
+   },
+   "see": "Sweet shop with a queue; the famous self-insulting tagline on the board. Buying a box costs money and restores stamina.",
+   "line": {
+    "id": "egg_01_line",
+    "npc": "shopkeeper",
+    "hi": "ठगे गए? बढ़िया! कल फिर आना।",
+    "ro": "Thage gaye? Badhiya! Kal phir aana.",
+    "mood": "proud",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "verified",
+   "fact_src": "thaggu"
+  },
+  {
+   "id": "egg_02_badnaam",
+   "place": "badnaam",
+   "lat": 26.47343,
+   "lon": 80.34963,
+   "radius": 35,
+   "coord_src": "overture",
+   "when": "day",
+   "title": {
+    "hi": "मेहमान को चखाना नहीं",
+    "ro": "Mehmaan Ko Chakhaana Nahin"
+   },
+   "text": {
+    "hi": "मेहमान को चखाना नहीं, टिक जाएगा।",
+    "ro": "Mehmaan ko chakhaana nahin, tik jaayega."
+   },
+   "see": "Kulfi cart under a tube light. An uncle with a suitcase sits on a stool, clearly not leaving.",
+   "line": {
+    "id": "egg_02_line",
+    "npc": "uncle",
+    "hi": "बस एक और, फिर निकलते हैं। सोमवार को।",
+    "ro": "Bas ek aur, phir nikalte hain. Somvaar ko.",
+    "mood": "cheerful",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "verified",
+   "fact_src": "badnaam"
+  },
+  {
+   "id": "egg_03_lalimli",
+   "place": "lalimli",
+   "lat": 26.47698,
+   "lon": 80.33842,
+   "radius": 80,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "लाल इमली की घड़ी",
+    "ro": "Lal Imli ki Ghadi"
+   },
+   "text": {
+    "hi": "मिल की घड़ी शहर की घड़ी थी। अब समय रुका है, घड़ी नहीं।",
+    "ro": "Mill ki ghadi shehar ki ghadi thi. Ab samay ruka hai, ghadi nahin."
+   },
+   "see": "Red-brick mill and clock tower. Stop the engine and a faint shift siren plays while ghost cyclists pour out of the gate for ten seconds.",
+   "line": {
+    "id": "egg_03_line",
+    "npc": "uncle",
+    "hi": "सायरन बजता था तो पूरा मोहल्ला घड़ी मिलाता था।",
+    "ro": "Siren bajta tha to poora mohalla ghadi milaata tha.",
+    "mood": "sad",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "lalimli"
+  },
+  {
+   "id": "egg_04_green",
+   "place": "green",
+   "lat": 26.48209,
+   "lon": 80.34775,
+   "radius": 121,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "स्टूडेंट गैलरी",
+    "ro": "Student Gallery"
+   },
+   "text": {
+    "hi": "यहाँ पास होने वाले भी स्टूडेंट, फेल होने वाले भी।",
+    "ro": "Yahaan paas hone waale bhi student, fail hone waale bhi."
+   },
+   "see": "Crowd roar from an empty ground at night; a giant hand-turned scoreboard flips to PLAYER 420.",
+   "line": {
+    "id": "egg_04_line",
+    "npc": "student",
+    "hi": "छक्का! अरे, सपना था यार।",
+    "ro": "Chhakka! Arre, sapna tha yaar.",
+    "mood": "excited",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "greenpark"
+  },
+  {
+   "id": "egg_05_mcrobert",
+   "place": "mcrobert",
+   "lat": 26.4812,
+   "lon": 80.3436,
+   "radius": 50,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "वूल्मर जी यहीं के हैं",
+    "ro": "Woolmer Ji Yahin Ke Hain"
+   },
+   "text": {
+    "hi": "ग्रीन पार्क के सामने वाले अस्पताल में एक इंग्लैंड का क्रिकेटर पैदा हुआ था।",
+    "ro": "Green Park ke saamne waale aspataal mein ek England ka cricketer paida hua tha."
+   },
+   "see": "A tiny cricket bat leans on the hospital wall.",
+   "line": null,
+   "bhaukaal": 2,
+   "fact_status": "verified",
+   "fact_src": "greenpark"
+  },
+  {
+   "id": "egg_06_ram_leela",
+   "place": "ram_leela",
+   "lat": 26.47416,
+   "lon": 80.34525,
+   "radius": 70,
+   "coord_src": "overture",
+   "when": "night",
+   "title": {
+    "hi": "परेड का रावण",
+    "ro": "Parade ka Raavan"
+   },
+   "text": {
+    "hi": "दस सिर हैं, पर पार्किंग एक भी नहीं मिली।",
+    "ro": "Das sir hain, par parking ek bhi nahin mili."
+   },
+   "see": "A huge half-built Ravan effigy lying on its side, one head being used as a bench.",
+   "line": {
+    "id": "egg_06_line",
+    "npc": "worker",
+    "hi": "नौवाँ सिर कहाँ रख दिए भाई?",
+    "ro": "Nauvaan sir kahaan rakh diye bhai?",
+    "mood": "tired",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "parade"
+  },
+  {
+   "id": "egg_07_shivala",
+   "place": "shivala",
+   "lat": 26.47138,
+   "lon": 80.35167,
+   "radius": 45,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "साल में एक दिन",
+    "ro": "Saal Mein Ek Din"
+   },
+   "text": {
+    "hi": "शिवाला में दशानन का मंदिर है, जो सिर्फ दशहरे को खुलता है।",
+    "ro": "Shivala mein Dashanan ka mandir hai, jo sirf Dussehra ko khulta hai."
+   },
+   "see": "A small locked temple door with a marigold on the lock. Opens only if the system date is Dussehra. Exact temple spot is approximate.",
+   "line": null,
+   "bhaukaal": 2,
+   "fact_status": "verified",
+   "fact_src": "ravan"
+  },
+  {
+   "id": "egg_08_panki_h",
+   "place": "panki_h",
+   "lat": 26.4691,
+   "lon": 80.23795,
+   "radius": 60,
+   "coord_src": "osm",
+   "when": "day",
+   "title": {
+    "hi": "मंगलवार वाली लाइन",
+    "ro": "Mangalwaar Waali Line"
+   },
+   "text": {
+    "hi": "लाइन लंबी है। बंदर बिना लाइन के।",
+    "ro": "Line lambi hai. Bandar bina line ke."
+   },
+   "see": "Monkeys on the wall; honk and one steals the cap off the player's head. Give a banana to get it back.",
+   "line": {
+    "id": "egg_08_line",
+    "npc": "vendor",
+    "hi": "प्रसाद मुट्ठी में रखो, बंदर देख रहे हैं।",
+    "ro": "Prasaad mutthi mein rakho, bandar dekh rahe hain.",
+    "mood": "cheerful",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction",
+   "fact_src": "panki"
+  },
+  {
+   "id": "egg_09_barrage",
+   "place": "barrage",
+   "lat": 26.5078,
+   "lon": 80.3169,
+   "radius": 70,
+   "coord_src": "overture",
+   "when": "evening",
+   "title": {
+    "hi": "बैराज वाली मैगी",
+    "ro": "Barrage Waali Maggi"
+   },
+   "text": {
+    "hi": "हवा गंगा की, धुआँ मैगी का, और दिल किसी और का।",
+    "ro": "Hawa Ganga ki, dhuaan Maggi ka, aur dil kisi aur ka."
+   },
+   "see": "Line of stalls, couples pretending to be cousins, bikers revving. Stunting here triggers one police star.",
+   "line": {
+    "id": "egg_09_line",
+    "npc": "student",
+    "hi": "अबे पापा के दोस्त हैं वो! हेलमेट पहनो!",
+    "ro": "Abe papa ke dost hain wo! Helmet pehno!",
+    "mood": "scared",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "barrage"
+  },
+  {
+   "id": "egg_10_atal",
+   "place": "atal",
+   "lat": 26.50212,
+   "lon": 80.31891,
+   "radius": 99,
+   "coord_src": "osm",
+   "when": "evening",
+   "title": {
+    "hi": "अटल सेल्फी",
+    "ro": "Atal Selfie"
+   },
+   "text": {
+    "hi": "सूरज रोज़ डूबता है, सेल्फी रोज़ नई।",
+    "ro": "Sooraj roz doobta hai, selfie roz nayi."
+   },
+   "see": "Sunset over the Ganga; forty phones up at once. Standing still for 20 seconds gives +3 Bhaukaal.",
+   "line": null,
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_11_sarsaiya",
+   "place": "sarsaiya",
+   "lat": 26.47898,
+   "lon": 80.35865,
+   "radius": 74,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "होली खतम? मज़ाक है का",
+    "ro": "Holi Khatam? Mazaak Hai Ka"
+   },
+   "text": {
+    "hi": "दुनिया की होली एक दिन। यहाँ मेला लगने तक चालू।",
+    "ro": "Duniya ki Holi ek din. Yahaan mela lagne tak chaalu."
+   },
+   "see": "Colour-stained steps and one man still pink in July.",
+   "line": {
+    "id": "egg_11_line",
+    "npc": "local",
+    "hi": "रंग नहीं छूट रहा यार, तीन दिन हो गए।",
+    "ro": "Rang nahin chhoot raha yaar, teen din ho gaye.",
+    "mood": "cheerful",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "gangamela"
+  },
+  {
+   "id": "egg_12_massacre",
+   "place": "massacre",
+   "lat": 26.45866,
+   "lon": 80.38089,
+   "radius": 70,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "सत्तीचौरा, अठारह सौ सत्तावन",
+    "ro": "Satti Chaura, 1857"
+   },
+   "text": {
+    "hi": "यहाँ हॉर्न मत बजाना।",
+    "ro": "Yahaan horn mat bajaana."
+   },
+   "see": "A quiet ghat. Music fades, birds and water only. No joke here on purpose.",
+   "line": null,
+   "bhaukaal": 2,
+   "fact_status": "verified",
+   "fact_src": "1857"
+  },
+  {
+   "id": "egg_13_nana",
+   "place": "nana",
+   "lat": 26.47184,
+   "lon": 80.36121,
+   "radius": 70,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "बूढ़ा बरगद",
+    "ro": "Boodha Bargad"
+   },
+   "text": {
+    "hi": "एक बरगद था, जिसने बहुत कुछ देखा था।",
+    "ro": "Ek bargad tha, jisne bahut kuchh dekha tha."
+   },
+   "see": "Plaque of the old banyan and statues of 1857. Music fades. No joke here on purpose.",
+   "line": null,
+   "bhaukaal": 2,
+   "fact_status": "verified",
+   "fact_src": "1857"
+  },
+  {
+   "id": "egg_14_church",
+   "place": "church",
+   "lat": 26.45061,
+   "lon": 80.36926,
+   "radius": 60,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "ऑल सोल्स",
+    "ro": "All Souls"
+   },
+   "text": {
+    "hi": "लाल ईंट, लंबी खामोशी।",
+    "ro": "Laal eent, lambi khaamoshi."
+   },
+   "see": "Red-brick memorial church in the cantonment, organ note on the wind.",
+   "line": null,
+   "bhaukaal": 2,
+   "fact_status": "verified",
+   "fact_src": "1857"
+  },
+  {
+   "id": "egg_15_pappu",
+   "place": "pappu",
+   "lat": 26.46391,
+   "lon": 80.35546,
+   "radius": 31,
+   "coord_src": "overture",
+   "when": "day",
+   "title": {
+    "hi": "पैंसठ किस्म का समोसा",
+    "ro": "Painsath Kism Ka Samosa"
+   },
+   "text": {
+    "hi": "मेन्यू पढ़ने में ही भूख लग जाती है।",
+    "ro": "Menu padhne mein hi bhookh lag jaati hai."
+   },
+   "see": "A menu board so long it goes round the corner. Listed online as having 65+ varieties.",
+   "line": {
+    "id": "egg_15_line",
+    "npc": "shopkeeper",
+    "hi": "सादा वाला? वो नंबर चौंसठ है।",
+    "ro": "Saada waala? Wo number chaunsath hai.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "food"
+  },
+  {
+   "id": "egg_16_mattha",
+   "place": "mattha",
+   "lat": 26.46893,
+   "lon": 80.35985,
+   "radius": 35,
+   "coord_src": "overture",
+   "when": "day",
+   "title": {
+    "hi": "स्पेशल मट्ठा",
+    "ro": "Special Mattha"
+   },
+   "text": {
+    "hi": "एक गिलास में गर्मी की छुट्टी।",
+    "ro": "Ek gilaas mein garmi ki chhutti."
+   },
+   "see": "Wrestler-sized man churning mattha. Drink one: stamina full, moustache for two minutes.",
+   "line": {
+    "id": "egg_16_line",
+    "npc": "shopkeeper",
+    "hi": "पहलवानी गिलास से शुरू होती है गुरु।",
+    "ro": "Pehelwaani gilaas se shuru hoti hai guru.",
+    "mood": "proud",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "food"
+  },
+  {
+   "id": "egg_17_banarsi_tea",
+   "place": "banarsi_tea",
+   "lat": 26.47218,
+   "lon": 80.32159,
+   "radius": 35,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "देश यहीं चलता है",
+    "ro": "Desh Yahin Chalta Hai"
+   },
+   "text": {
+    "hi": "संसद बाद में, पहले ये बेंच।",
+    "ro": "Sansad baad mein, pehle ye bench."
+   },
+   "see": "Kulhad tower next to the stall; knock it down and the whole bench groans.",
+   "line": {
+    "id": "egg_17_line",
+    "npc": "chaiwala",
+    "hi": "बहस करो, कुल्हड़ मत गिराना।",
+    "ro": "Behes karo, kulhad mat giraana.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "food"
+  },
+  {
+   "id": "egg_18_kakadeo",
+   "place": "kakadeo",
+   "lat": 26.47639,
+   "lon": 80.29327,
+   "radius": 60,
+   "coord_src": "overture",
+   "when": "day",
+   "title": {
+    "hi": "काकादेव के टॉपर",
+    "ro": "Kakadeo ke Topper"
+   },
+   "text": {
+    "hi": "एक ही लड़का पाँच कोचिंग का टॉपर है।",
+    "ro": "Ek hi ladka paanch coaching ka topper hai."
+   },
+   "see": "Five hoardings, five institutes, the same boy with a different moustache in each.",
+   "line": {
+    "id": "egg_18_line",
+    "npc": "student",
+    "hi": "ये भइया तो हमाए मेस में रोटी सेंकते हैं।",
+    "ro": "Ye bhaiya to hamaaye mess mein roti senkte hain.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction",
+   "fact_src": "kakadeo"
+  },
+  {
+   "id": "egg_19_doublepulia",
+   "place": "doublepulia",
+   "lat": 26.47081,
+   "lon": 80.28995,
+   "radius": 45,
+   "coord_src": "overture",
+   "when": "night",
+   "title": {
+    "hi": "आधी रात की डाउट क्लास",
+    "ro": "Aadhi Raat ki Doubt Class"
+   },
+   "text": {
+    "hi": "लाइट गई, पढ़ाई चालू। लाइट आई, पढ़ाई बंद।",
+    "ro": "Light gayi, padhaai chaalu. Light aayi, padhaai band."
+   },
+   "see": "Students studying under a tea-stall bulb; one is asleep on an open physics book.",
+   "line": {
+    "id": "egg_19_line",
+    "npc": "student",
+    "hi": "न्यूटन पे सेब गिरा था, हमपे सिलेबस।",
+    "ro": "Newton pe seb gira tha, hampe syllabus.",
+    "mood": "tired",
+    "gender": "any",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_20_ghantaghar",
+   "place": "ghantaghar",
+   "lat": 26.45638,
+   "lon": 80.34994,
+   "radius": 65,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "घंटाघर का टाइम",
+    "ro": "Ghantaghar ka Time"
+   },
+   "text": {
+    "hi": "यहाँ पहुँचने का एक ही टाइम है: लेट।",
+    "ro": "Yahaan pahunchne ka ek hi time hai: late."
+   },
+   "see": "The clock jumps forward five minutes each time you honk.",
+   "line": {
+    "id": "egg_20_line",
+    "npc": "autowala",
+    "hi": "दो घंटे पहले भी हम यहीं थे।",
+    "ro": "Do ghante pehle bhi hum yahin the.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_21_central",
+   "place": "central",
+   "lat": 26.4551,
+   "lon": 80.35123,
+   "radius": 60,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "कृपया ध्यान दें",
+    "ro": "Kripya Dhyaan Dein"
+   },
+   "text": {
+    "hi": "गाड़ी लेट है। ये भी टाइम पे बताया गया है।",
+    "ro": "Gaadi late hai. Ye bhi time pe bataaya gaya hai."
+   },
+   "see": "Red domed station front, families camping on luggage, coolie doing a three-bag balance.",
+   "line": {
+    "id": "egg_21_line",
+    "npc": "announcer",
+    "hi": "यात्रीगण धैर्य रखें। धैर्य प्लेटफॉर्म नंबर दो पर उपलब्ध है।",
+    "ro": "Yaatrigan dhairya rakhein. Dhairya platform number do par uplabdh hai.",
+    "mood": "calm",
+    "gender": "f",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "central"
+  },
+  {
+   "id": "egg_22_collector",
+   "place": "collector",
+   "lat": 26.45902,
+   "lon": 80.34987,
+   "radius": 45,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "झाड़े रहो!",
+    "ro": "Jhaade Raho!"
+   },
+   "text": {
+    "hi": "झाड़े रहो कलट्टरगंज!",
+    "ro": "Jhaade raho Collectorganj!"
+   },
+   "see": "Say the phrase on the spot it belongs to: every sweeper, coolie and shopkeeper raises a hand together. Achievement.",
+   "line": {
+    "id": "egg_22_line",
+    "npc": "crowd",
+    "hi": "मंडी खुली, झाड़े रहो!",
+    "ro": "Mandi khuli, jhaade raho!",
+    "mood": "excited",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "slang"
+  },
+  {
+   "id": "egg_23_moolganj",
+   "place": "moolganj",
+   "lat": 26.46652,
+   "lon": 80.34726,
+   "radius": 45,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "चौराहा जो चारों तरफ है",
+    "ro": "Chauraha Jo Chaaron Taraf Hai"
+   },
+   "text": {
+    "hi": "आगे जाम, पीछे जाम, बीच में आप, सलाम।",
+    "ro": "Aage jaam, peechhe jaam, beech mein aap, salaam."
+   },
+   "see": "Five-way gridlock; a sleeping bull is the only traffic policeman.",
+   "line": {
+    "id": "egg_23_line",
+    "npc": "autowala",
+    "hi": "साँड़ साहब उठेंगे, तब जाएँगे सब।",
+    "ro": "Saand saahab uthenge, tab jaayenge sab.",
+    "mood": "calm",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_24_meston",
+   "place": "meston",
+   "lat": 26.4697,
+   "lon": 80.34914,
+   "radius": 45,
+   "coord_src": "overture",
+   "when": "day",
+   "title": {
+    "hi": "आवाज़ से पहचानो",
+    "ro": "Aawaaz se Pehchaano"
+   },
+   "text": {
+    "hi": "असली चमड़ा बोलता नहीं, दुकानदार बोलता है।",
+    "ro": "Asli chamda bolta nahin, dukaandaar bolta hai."
+   },
+   "see": "Rows of belts and shoes; a shopkeeper holds a lighter to a belt all day long.",
+   "line": {
+    "id": "egg_24_line",
+    "npc": "shopkeeper",
+    "hi": "जला के दिखाएँ? पिछले वाले ग्राहक की भी जलाई थी।",
+    "ro": "Jala ke dikhaayein? Pichhle waale graahak ki bhi jalaai thi.",
+    "mood": "proud",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_25_jajmau",
+   "place": "jajmau",
+   "lat": 26.42777,
+   "lon": 80.39446,
+   "radius": 80,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "महक का स्वागत",
+    "ro": "Mehak ka Swaagat"
+   },
+   "text": {
+    "hi": "जाजमऊ दिखता बाद में है, आता पहले है।",
+    "ro": "Jajmau dikhta baad mein hai, aata pehle hai."
+   },
+   "see": "Hides drying on racks. The screen edges go slightly green for a second and the passenger rolls up the window.",
+   "line": {
+    "id": "egg_25_line",
+    "npc": "local",
+    "hi": "मेहमान नाक पकड़ते हैं, हम चेक पकड़ते हैं।",
+    "ro": "Mehmaan naak pakadte hain, hum cheque pakadte hain.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "jajmau"
+  },
+  {
+   "id": "egg_26_siddhnath",
+   "place": "siddhnath",
+   "lat": 26.42632,
+   "lon": 80.41534,
+   "radius": 59,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "जाजमऊ का घाट",
+    "ro": "Jajmau ka Ghat"
+   },
+   "text": {
+    "hi": "इधर टेनरी, उधर आरती। कानपुर दोनों है।",
+    "ro": "Idhar tannery, udhar aarti. Kanpur donon hai."
+   },
+   "see": "Temple bells over the river at the old Jajmau ghat.",
+   "line": null,
+   "bhaukaal": 2,
+   "fact_status": "unverified"
+  },
+  {
+   "id": "egg_27_moti_metro",
+   "place": "moti_metro",
+   "lat": 26.47913,
+   "lon": 80.31789,
+   "radius": 45,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "मेट्रो बनाम ऑटो",
+    "ro": "Metro Banaam Auto"
+   },
+   "text": {
+    "hi": "मेट्रो टाइम पे आई। पूरा शहर सदमे में है।",
+    "ro": "Metro time pe aayi. Poora shehar sadme mein hai."
+   },
+   "see": "An auto driver under the metro pillar shakes his fist at the train every time it passes.",
+   "line": {
+    "id": "egg_27_line",
+    "npc": "autowala",
+    "hi": "ये कैसी गाड़ी है? हॉर्न ही नहीं बजाती!",
+    "ro": "Ye kaisi gaadi hai? Horn hi nahin bajaati!",
+    "mood": "angry",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "metro"
+  },
+  {
+   "id": "egg_28_benajhabar",
+   "place": "benajhabar",
+   "lat": 26.47736,
+   "lon": 80.31702,
+   "radius": 70,
+   "coord_src": "overture",
+   "when": "morning",
+   "title": {
+    "hi": "मोती झील राउंड",
+    "ro": "Moti Jheel Round"
+   },
+   "text": {
+    "hi": "एक राउंड दौड़, दो राउंड गॉसिप, तीन राउंड जलेबी।",
+    "ro": "Ek round daud, do round gossip, teen round jalebi."
+   },
+   "see": "Morning walkers in monkey caps; laughter club erupts when you honk.",
+   "line": {
+    "id": "egg_28_line",
+    "npc": "uncle",
+    "hi": "हा हा हा! अब असली बात बताओ, शर्मा ने उधार लौटाया?",
+    "ro": "Ha ha ha! Ab asli baat batao, Sharma ne udhaar lautaaya?",
+    "mood": "cheerful",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "motijheel"
+  },
+  {
+   "id": "egg_29_japani",
+   "place": "japani",
+   "lat": 26.47782,
+   "lon": 80.3167,
+   "radius": 104,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "जापानी गार्डन",
+    "ro": "Japani Garden"
+   },
+   "text": {
+    "hi": "कानपुर टू टोक्यो, टिकट बीस रुपए।",
+    "ro": "Kanpur to Tokyo, ticket bees rupaye."
+   },
+   "see": "Small red bridge, two couples, one guard with a whistle and no mercy.",
+   "line": {
+    "id": "egg_29_line",
+    "npc": "guard",
+    "hi": "दूरी! दो गज की दूरी! ये जापान नहीं है!",
+    "ro": "Doori! Do gaj ki doori! Ye Japan nahin hai!",
+    "mood": "angry",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_30_jk",
+   "place": "jk",
+   "lat": 26.47355,
+   "lon": 80.30533,
+   "radius": 112,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "जेके मंदिर",
+    "ro": "JK Mandir"
+   },
+   "text": {
+    "hi": "सफेद संगमरमर, फव्वारा, और मम्मी का फोटो सेशन।",
+    "ro": "Safed sangmarmar, phavvaara, aur mummy ka photo session."
+   },
+   "see": "Fountains switch on at dusk; a family takes the same photo eleven times.",
+   "line": {
+    "id": "egg_30_line",
+    "npc": "aunty",
+    "hi": "आँखें खोल के रखो! अब फिर से!",
+    "ro": "Aankhein khol ke rakho! Ab phir se!",
+    "mood": "angry",
+    "gender": "f",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "jk"
+  },
+  {
+   "id": "egg_31_zoo",
+   "place": "zoo",
+   "lat": 26.50289,
+   "lon": 80.30364,
+   "radius": 80,
+   "coord_src": "overture",
+   "when": "day",
+   "title": {
+    "hi": "एलन फॉरेस्ट",
+    "ro": "Allen Forest"
+   },
+   "text": {
+    "hi": "जानवर अंदर हैं। ट्रैफिक बाहर।",
+    "ro": "Jaanwar andar hain. Traffic baahar."
+   },
+   "see": "From the gate a tiger roar; the parking attendant roars back.",
+   "line": {
+    "id": "egg_31_line",
+    "npc": "attendant",
+    "hi": "शेर बाद में, पहले पार्किंग के बीस रुपए।",
+    "ro": "Sher baad mein, pehle parking ke bees rupaye.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "zoo"
+  },
+  {
+   "id": "egg_32_hallet",
+   "place": "hallet",
+   "lat": 26.47812,
+   "lon": 80.31143,
+   "radius": 88,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "हैलट मतलब हैलट",
+    "ro": "Hallet Matlab Hallet"
+   },
+   "text": {
+    "hi": "नाम बदल गया, पता वही: भइया, हैलट चलोगे?",
+    "ro": "Naam badal gaya, pata wahi: bhaiya, Hallet chaloge?"
+   },
+   "see": "Board says LLR Hospital, every auto driver shouts Hallet.",
+   "line": {
+    "id": "egg_32_line",
+    "npc": "autowala",
+    "hi": "हैलट हैलट हैलट! एक सवारी!",
+    "ro": "Hallet Hallet Hallet! Ek sawaari!",
+    "mood": "shouting",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "osm"
+  },
+  {
+   "id": "egg_33_birhana",
+   "place": "birhana",
+   "lat": 26.46418,
+   "lon": 80.3569,
+   "radius": 45,
+   "coord_src": "overture",
+   "when": "day",
+   "title": {
+    "hi": "सोना और चाट",
+    "ro": "Sona aur Chaat"
+   },
+   "text": {
+    "hi": "एक तरफ सोना, एक तरफ बताशे। लाइन बताशे वाली लंबी।",
+    "ro": "Ek taraf sona, ek taraf bataashe. Line bataashe waali lambi."
+   },
+   "see": "Jewellery showroom guard eats bataashe while on duty.",
+   "line": {
+    "id": "egg_33_line",
+    "npc": "guard",
+    "hi": "भइया तीखा रखना, ड्यूटी लंबी है।",
+    "ro": "Bhaiya teekha rakhna, duty lambi hai.",
+    "mood": "cheerful",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "food"
+  },
+  {
+   "id": "egg_34_heer",
+   "place": "heer",
+   "lat": 26.46174,
+   "lon": 80.35936,
+   "radius": 49,
+   "coord_src": "overture",
+   "when": "night",
+   "title": {
+    "hi": "हीर पैलेस, लास्ट शो",
+    "ro": "Heer Palace, Last Show"
+   },
+   "text": {
+    "hi": "बालकनी बीस, स्टॉल दस, सीटी फ्री।",
+    "ro": "Balcony bees, stall das, seeti free."
+   },
+   "see": "Hand-painted parody film poster: 'सांड़ नंबर वन'. Whistles from inside.",
+   "line": {
+    "id": "egg_34_line",
+    "npc": "ticketwala",
+    "hi": "बैठो बैठो, गाना अभी बाक़ी है।",
+    "ro": "Baitho baitho, gaana abhi baaki hai.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_35_rave3",
+   "place": "rave3",
+   "lat": 26.49188,
+   "lon": 80.32778,
+   "radius": 60,
+   "coord_src": "osm",
+   "when": "evening",
+   "title": {
+    "hi": "रेव थ्री",
+    "ro": "Rave Three"
+   },
+   "text": {
+    "hi": "दो घंटे एसी, एक पॉपकॉर्न, चार लोग।",
+    "ro": "Do ghante AC, ek popcorn, chaar log."
+   },
+   "see": "A group of friends guarding one popcorn like treasure.",
+   "line": {
+    "id": "egg_35_line",
+    "npc": "student",
+    "hi": "फिल्म नहीं देखनी, गर्मी से भागे हैं।",
+    "ro": "Film nahin dekhni, garmi se bhaage hain.",
+    "mood": "sarcastic",
+    "gender": "any",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_36_naveen",
+   "place": "naveen",
+   "lat": 26.47407,
+   "lon": 80.34545,
+   "radius": 45,
+   "coord_src": "osm",
+   "when": "evening",
+   "title": {
+    "hi": "देख रहे हैं बस",
+    "ro": "Dekh Rahe Hain Bas"
+   },
+   "text": {
+    "hi": "नवीन मार्केट का राष्ट्रगान: 'भइया, और दिखाओ।'",
+    "ro": "Naveen Market ka raashtragaan: 'Bhaiya, aur dikhao.'"
+   },
+   "see": "A shopkeeper buried up to the neck in unfolded kurtas.",
+   "line": {
+    "id": "egg_36_line",
+    "npc": "shopkeeper",
+    "hi": "दीदी, सब दिखा दिए। अब का बचा है?",
+    "ro": "Didi, sab dikha diye. Ab ka bacha hai?",
+    "mood": "tired",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_37_gumti",
+   "place": "gumti",
+   "lat": 26.46924,
+   "lon": 80.31704,
+   "radius": 45,
+   "coord_src": "osm",
+   "when": "evening",
+   "title": {
+    "hi": "गुमटी नंबर पाँच",
+    "ro": "Gumti Number Paanch"
+   },
+   "text": {
+    "hi": "एक से चार कहाँ हैं? पूछना मत, चाय लंबी हो जाएगी।",
+    "ro": "Ek se chaar kahaan hain? Poochhna mat, chai lambi ho jaayegi."
+   },
+   "see": "Evening shopping crowd; ask five people about Gumti 1 to 4 and get five answers.",
+   "line": {
+    "id": "egg_37_line",
+    "npc": "uncle",
+    "hi": "पहली वाली तो... बैठो, लंबी कहानी है।",
+    "ro": "Pehli waali to... baitho, lambi kahaani hai.",
+    "mood": "calm",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_38_proad",
+   "place": "proad",
+   "lat": 26.46851,
+   "lon": 80.32823,
+   "radius": 45,
+   "coord_src": "overture",
+   "when": "evening",
+   "title": {
+    "hi": "पी रोड पार्किंग",
+    "ro": "P Road Parking"
+   },
+   "text": {
+    "hi": "पी से पार्किंग। जो मिलती नहीं।",
+    "ro": "P se parking. Jo milti nahin."
+   },
+   "see": "A scooter parked on another scooter.",
+   "line": {
+    "id": "egg_38_line",
+    "npc": "shopkeeper",
+    "hi": "गाड़ी घर छोड़ आते भइया।",
+    "ro": "Gaadi ghar chhod aate bhaiya.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_39_jarib",
+   "place": "jarib",
+   "lat": 26.46183,
+   "lon": 80.32426,
+   "radius": 50,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "फाटक बंद है",
+    "ro": "Phaatak Band Hai"
+   },
+   "text": {
+    "hi": "फाटक, धैर्य और मूँगफली। तीनों यहीं मिलते हैं।",
+    "ro": "Phaatak, dhairya aur moongphali. Teenon yahin milte hain."
+   },
+   "see": "Level-crossing gate comes down; bikes duck under, a peanut seller does the day's business.",
+   "line": {
+    "id": "egg_39_line",
+    "npc": "vendor",
+    "hi": "मूँगफली ले लो, ट्रेन अभी लखनऊ में है!",
+    "ro": "Moongphali le lo, train abhi Lucknow mein hai!",
+    "mood": "cheerful",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "crossing"
+  },
+  {
+   "id": "egg_40_jhakar",
+   "place": "jhakar",
+   "lat": 26.45046,
+   "lon": 80.34023,
+   "radius": 92,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "दिल्ली दिल्ली दिल्ली",
+    "ro": "Dilli Dilli Dilli"
+   },
+   "text": {
+    "hi": "बस पाँच मिनट में निकलेगी। पाँच मिनट कब शुरू होंगे, पता नहीं।",
+    "ro": "Bus paanch minute mein niklegi. Paanch minute kab shuru honge, pata nahin."
+   },
+   "see": "Conductor slapping the bus side; the driver is still ordering lunch.",
+   "line": {
+    "id": "egg_40_line",
+    "npc": "conductor",
+    "hi": "चलो चलो चलो! बस निकल रही है! रुको, चाय आने दो।",
+    "ro": "Chalo chalo chalo! Bus nikal rahi hai! Ruko, chai aane do.",
+    "mood": "shouting",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "jhakar"
+  },
+  {
+   "id": "egg_41_rto",
+   "place": "rto",
+   "lat": 26.47981,
+   "lon": 80.3026,
+   "radius": 45,
+   "coord_src": "overture",
+   "when": "day",
+   "title": {
+    "hi": "आठ बनाओ",
+    "ro": "Aath Banao"
+   },
+   "text": {
+    "hi": "यहाँ सब पास होते हैं, सिवाय समय के।",
+    "ro": "Yahaan sab paas hote hain, siwaay samay ke."
+   },
+   "see": "Chalk figure of eight on the ground. Drive it cleanly without a foot down for +10 Bhaukaal.",
+   "line": {
+    "id": "egg_41_line",
+    "npc": "clerk",
+    "hi": "आठ बोले थे, जलेबी नहीं।",
+    "ro": "Aath bole the, jalebi nahin.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_42_iit",
+   "place": "iit",
+   "lat": 26.50921,
+   "lon": 80.24831,
+   "radius": 70,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "आईआईटी का कुत्ता",
+    "ro": "IIT ka Kutta"
+   },
+   "text": {
+    "hi": "गेट के अंदर रॉकेट साइंस, गेट के बाहर समोसा साइंस।",
+    "ro": "Gate ke andar rocket science, gate ke baahar samosa science."
+   },
+   "see": "A campus dog wearing an ID card that says PhD, 9th year.",
+   "line": {
+    "id": "egg_42_line",
+    "npc": "student",
+    "hi": "डॉग भइया सीनियर हैं, रास्ता दो।",
+    "ro": "Dog bhaiya senior hain, raasta do.",
+    "mood": "tired",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_43_hbtu",
+   "place": "hbtu",
+   "lat": 26.49352,
+   "lon": 80.30747,
+   "radius": 50,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "हॉस्टल का रिज़ल्ट",
+    "ro": "Hostel ka Result"
+   },
+   "text": {
+    "hi": "बैक लगी है, हौसला नहीं।",
+    "ro": "Back lagi hai, hausla nahin."
+   },
+   "see": "Bed sheet banner from a window: SEND MAGGI.",
+   "line": null,
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_44_kidwai",
+   "place": "kidwai",
+   "lat": 26.44099,
+   "lon": 80.34199,
+   "radius": 60,
+   "coord_src": "osm",
+   "when": "evening",
+   "title": {
+    "hi": "किदवई नगर चाय पे चर्चा",
+    "ro": "Kidwai Nagar Chai pe Charcha"
+   },
+   "text": {
+    "hi": "दक्षिण कानपुर अलग शहर है, पूछ लो किसी से।",
+    "ro": "Dakshin Kanpur alag shehar hai, poochh lo kisi se."
+   },
+   "see": "Argument about whether crossing the railway line counts as travel.",
+   "line": {
+    "id": "egg_44_line",
+    "npc": "uncle",
+    "hi": "उस पार जाना है? पासपोर्ट रख लो।",
+    "ro": "Us paar jaana hai? Passport rakh lo.",
+    "mood": "proud",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_45_barra",
+   "place": "barra",
+   "lat": 26.44141,
+   "lon": 80.2932,
+   "radius": 60,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "बर्रा एक से आठ",
+    "ro": "Barra Ek se Aath"
+   },
+   "text": {
+    "hi": "बर्रा दो बोले थे, आप बर्रा छह में हैं। अब यहीं बस जाइए।",
+    "ro": "Barra do bole the, aap Barra chheh mein hain. Ab yahin bas jaaiye."
+   },
+   "see": "A delivery boy walking in circles with a cold pizza.",
+   "line": {
+    "id": "egg_45_line",
+    "npc": "deliveryboy",
+    "hi": "भइया, मकान नंबर नहीं, कोई निशानी बताओ।",
+    "ro": "Bhaiya, makaan number nahin, koi nishaani batao.",
+    "mood": "tired",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_46_govind",
+   "place": "govind",
+   "lat": 26.45202,
+   "lon": 80.30683,
+   "radius": 45,
+   "coord_src": "osm",
+   "when": "morning",
+   "title": {
+    "hi": "छोले-भटूरे की लाइन",
+    "ro": "Chhole Bhature ki Line"
+   },
+   "text": {
+    "hi": "सुबह सात बजे भी लाइन है। लोग सोते नहीं हैं का?",
+    "ro": "Subah saat baje bhi line hai. Log sote nahin hain ka?"
+   },
+   "see": "Breakfast queue wraps around a parked tempo.",
+   "line": {
+    "id": "egg_46_line",
+    "npc": "customer",
+    "hi": "अबे लाइन में लगो साले, भटूरा सबका है!",
+    "ro": "Abe line mein lago saale, bhatoora sabka hai!",
+    "mood": "angry",
+    "gender": "m",
+    "spice": 1
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "food"
+  },
+  {
+   "id": "egg_47_ramadevi",
+   "place": "ramadevi",
+   "lat": 26.4115,
+   "lon": 80.38675,
+   "radius": 70,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "रामादेवी चौराहा",
+    "ro": "Ramadevi Chauraha"
+   },
+   "text": {
+    "hi": "यहाँ से दिल्ली भी जाती है, लखनऊ भी, और दिमाग भी।",
+    "ro": "Yahaan se Dilli bhi jaati hai, Lucknow bhi, aur dimaag bhi."
+   },
+   "see": "Trucks, buses, tempos and one calm man selling cucumbers in the middle.",
+   "line": {
+    "id": "egg_47_line",
+    "npc": "vendor",
+    "hi": "खीरा खाओ, गुस्सा थूको... सड़क पे नहीं।",
+    "ro": "Kheera khao, gussa thooko... sadak pe nahin.",
+    "mood": "calm",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "jam"
+  },
+  {
+   "id": "egg_48_swadeshi",
+   "place": "swadeshi",
+   "lat": 26.44245,
+   "lon": 80.32921,
+   "radius": 60,
+   "coord_src": "overture",
+   "when": "night",
+   "title": {
+    "hi": "बंद मिल का चौकीदार",
+    "ro": "Band Mill ka Chaukidaar"
+   },
+   "text": {
+    "hi": "मिल बंद है, हाजिरी चालू है।",
+    "ro": "Mill band hai, haaziri chaalu hai."
+   },
+   "see": "An old watchman still rings a brass bell at shift time, for nobody.",
+   "line": {
+    "id": "egg_48_line",
+    "npc": "chaukidaar",
+    "hi": "आदत है बेटा। मशीन रुकी है, हम नहीं।",
+    "ro": "Aadat hai beta. Machine ruki hai, hum nahin.",
+    "mood": "proud",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction",
+   "fact_src": "mills"
+  },
+  {
+   "id": "egg_49_court",
+   "place": "court",
+   "lat": 26.47683,
+   "lon": 80.35374,
+   "radius": 63,
+   "coord_src": "osm",
+   "when": "day",
+   "title": {
+    "hi": "कचहरी की तारीख",
+    "ro": "Kachehri ki Taareekh"
+   },
+   "text": {
+    "hi": "यहाँ तारीख मिलती है, बाकी सब प्रोसेस में है।",
+    "ro": "Yahaan taareekh milti hai, baaki sab process mein hai."
+   },
+   "see": "Rows of typewriters and lawyers' umbrellas; a notary stamps your parking slip.",
+   "line": {
+    "id": "egg_49_line",
+    "npc": "vakeel",
+    "hi": "केस आसान है। बीस साल लगेंगे बस।",
+    "ro": "Case aasaan hai. Bees saal lagenge bas.",
+    "mood": "calm",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_50_rbi",
+   "place": "rbi",
+   "lat": 26.47234,
+   "lon": 80.35629,
+   "radius": 50,
+   "coord_src": "overture",
+   "when": "any",
+   "title": {
+    "hi": "असली खजाना",
+    "ro": "Asli Khazaana"
+   },
+   "text": {
+    "hi": "पैसा अंदर है। चाय बाहर।",
+    "ro": "Paisa andar hai. Chai baahar."
+   },
+   "see": "Stand near the gate for ten seconds and a guard starts whistling at you.",
+   "line": {
+    "id": "egg_50_line",
+    "npc": "guard",
+    "hi": "लेना है तो बताओ, नहीं तो आगे बढ़ो।",
+    "ro": "Lena hai to batao, nahin to aage badho.",
+    "mood": "sarcastic",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_51_phool",
+   "place": "phool",
+   "lat": 26.46723,
+   "lon": 80.36073,
+   "radius": 111,
+   "coord_src": "osm",
+   "when": "evening",
+   "title": {
+    "hi": "फूलबाग की राजनीति",
+    "ro": "Phool Bagh ki Raajneeti"
+   },
+   "text": {
+    "hi": "यहाँ भाषण फ्री है, मूँगफली दस की।",
+    "ro": "Yahaan bhaashan free hai, moongphali das ki."
+   },
+   "see": "A speaker on a stage addresses eleven people and four goats.",
+   "line": {
+    "id": "egg_51_line",
+    "npc": "neta",
+    "hi": "भाइयों, बहनों, और बकरियों!",
+    "ro": "Bhaaiyon, behnon, aur bakriyon!",
+    "mood": "shouting",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "fiction"
+  },
+  {
+   "id": "egg_52_nanabithoor",
+   "place": "nanabithoor",
+   "lat": 26.61146,
+   "lon": 80.2697,
+   "radius": 113,
+   "coord_src": "osm",
+   "when": "any",
+   "title": {
+    "hi": "बिठूर की नाव",
+    "ro": "Bithoor ki Naav"
+   },
+   "text": {
+    "hi": "शहर का शोर यहाँ तक आते-आते थक जाता है।",
+    "ro": "Shehar ka shor yahaan tak aate-aate thak jaata hai."
+   },
+   "see": "Boats, bells, slow river. A boatman offers a ride and refuses to hurry.",
+   "line": {
+    "id": "egg_52_line",
+    "npc": "boatman",
+    "hi": "जल्दी है तो घंटाघर जाओ।",
+    "ro": "Jaldi hai to Ghantaghar jao.",
+    "mood": "calm",
+    "gender": "m",
+    "spice": 0
+   },
+   "bhaukaal": 2,
+   "fact_status": "partly",
+   "fact_src": "bithoor"
+  }
+ ],
+ "collectibles": {
+  "title": {
+   "hi": "पुराने कानपुर का कबाड़",
+   "ro": "Puraane Kanpur ka Kabaad"
+  },
+  "count": 25,
+  "rewards": [
+   {
+    "at": 5,
+    "bhaukaal": 10,
+    "unlock": "horn_shehnai"
+   },
+   {
+    "at": 10,
+    "bhaukaal": 15,
+    "unlock": "bike_sticker_jhaade_raho"
+   },
+   {
+    "at": 15,
+    "bhaukaal": 20,
+    "unlock": "radio_old_songs_link"
+   },
+   {
+    "at": 20,
+    "bhaukaal": 25,
+    "unlock": "cap_lal_imli_red"
+   },
+   {
+    "at": 25,
+    "bhaukaal": 50,
+    "unlock": "title_asli_kanpuriya"
+   }
+  ],
+  "items": [
+   {
+    "id": "kab_01",
+    "place": "bada",
+    "lat": 26.472646,
+    "lon": 80.352382,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "लड्डू वाला डिब्बा",
+     "ro": "Laddu waala Dibba"
+    },
+    "desc_en": "Empty laddu box, still smells of ghee",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_02",
+    "place": "lalimli",
+    "lat": 26.476619,
+    "lon": 80.338245,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "लाल इमली का कंबल टैग",
+     "ro": "Lal Imli Kambal Tag"
+    },
+    "desc_en": "Woven label from an old wool blanket",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_03",
+    "place": "swadeshi",
+    "lat": 26.442486,
+    "lon": 80.329231,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "मिल का हाजिरी टोकन",
+     "ro": "Mill ka Haaziri Token"
+    },
+    "desc_en": "Brass attendance token, number rubbed away",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_04",
+    "place": "green",
+    "lat": 26.481246,
+    "lon": 80.347354,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "स्टूडेंट गैलरी की पर्ची",
+     "ro": "Student Gallery ki Parchi"
+    },
+    "desc_en": "Torn ticket stub, sun-faded",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_05",
+    "place": "heer",
+    "lat": 26.461763,
+    "lon": 80.359655,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "सिनेमा की टॉर्च",
+     "ro": "Cinema ki Torch"
+    },
+    "desc_en": "The usher's torch that ruined every love story",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_06",
+    "place": "panki_h",
+    "lat": 26.469229,
+    "lon": 80.238149,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "बंदर की चुराई टोपी",
+     "ro": "Bandar ki Churaai Topi"
+    },
+    "desc_en": "Cap returned by a monkey, lightly chewed",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_07",
+    "place": "meston",
+    "lat": 26.46963,
+    "lon": 80.349079,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "अधूरी बेल्ट",
+     "ro": "Adhoori Belt"
+    },
+    "desc_en": "Belt with eleven extra holes",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_08",
+    "place": "tannery",
+    "lat": 26.432786,
+    "lon": 80.404335,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "चमड़े का सैंपल कार्ड",
+     "ro": "Chamde ka Sample Card"
+    },
+    "desc_en": "Swatch card in nine browns",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_09",
+    "place": "kakadeo",
+    "lat": 26.476354,
+    "lon": 80.293319,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "चौथे ड्रॉप की डायरी",
+     "ro": "Chauthe Drop ki Diary"
+    },
+    "desc_en": "Pages 1 to 6 full, rest blank",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_10",
+    "place": "rawatpur",
+    "lat": 26.48304,
+    "lon": 80.29808,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "हॉस्टल की चाबी",
+     "ro": "Hostel ki Chaabi"
+    },
+    "desc_en": "Tag says ROOM 13, NO GUESTS, NO HOPE",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_11",
+    "place": "central",
+    "lat": 26.455157,
+    "lon": 80.351319,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "कुली का बिल्ला",
+     "ro": "Kuli ka Billa"
+    },
+    "desc_en": "Old brass porter's badge",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_12",
+    "place": "ghantaghar",
+    "lat": 26.456691,
+    "lon": 80.349638,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "रुकी हुई घड़ी",
+     "ro": "Ruki Hui Ghadi"
+    },
+    "desc_en": "Right twice a day, like the bus",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_13",
+    "place": "sarsaiya",
+    "lat": 26.478627,
+    "lon": 80.358266,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "गंगा मेला की पिचकारी",
+     "ro": "Ganga Mela ki Pichkaari"
+    },
+    "desc_en": "Brass water gun with 40 Holis on it",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_14",
+    "place": "barrage",
+    "lat": 26.507804,
+    "lon": 80.316894,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "मैगी का स्टील काँटा",
+     "ro": "Maggi ka Steel Kaanta"
+    },
+    "desc_en": "Bent fork from the barrage",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_15",
+    "place": "gumti",
+    "lat": 26.469166,
+    "lon": 80.3171,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "गुमटी नंबर चार की चाबी",
+     "ro": "Gumti Number Chaar ki Chaabi"
+    },
+    "desc_en": "Nobody knows what it opens",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_16",
+    "place": "collector",
+    "lat": 26.45902,
+    "lon": 80.349889,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "मंडी की झाड़ू",
+     "ro": "Mandi ki Jhaadu"
+    },
+    "desc_en": "The broom that never stops",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_17",
+    "place": "birhana",
+    "lat": 26.464147,
+    "lon": 80.356842,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "बताशे वाला दोना",
+     "ro": "Bataashe waala Dona"
+    },
+    "desc_en": "Leaf bowl, imli stain, priceless",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_18",
+    "place": "naveen",
+    "lat": 26.474072,
+    "lon": 80.34545,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "फिक्स रेट का बोर्ड",
+     "ro": "Fix Rate ka Board"
+    },
+    "desc_en": "Price was negotiable",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_19",
+    "place": "parmat",
+    "lat": 26.487278,
+    "lon": 80.343134,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "घंटी वाली चुनरी",
+     "ro": "Ghanti waali Chunri"
+    },
+    "desc_en": "Small red cloth with a bell",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_20",
+    "place": "zoo",
+    "lat": 26.502948,
+    "lon": 80.303613,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "चिड़ियाघर का टिकट",
+     "ro": "Chidiyaghar ka Ticket"
+    },
+    "desc_en": "Half ticket, height measured generously",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_21",
+    "place": "iit",
+    "lat": 26.509231,
+    "lon": 80.248343,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "रोबोट का पहिया",
+     "ro": "Robot ka Pahiya"
+    },
+    "desc_en": "Fell off during the demo",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_22",
+    "place": "jhakar",
+    "lat": 26.450978,
+    "lon": 80.340677,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "कंडक्टर की पेंसिल",
+     "ro": "Conductor ki Pencil"
+    },
+    "desc_en": "Lives behind an ear",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_23",
+    "place": "jarib",
+    "lat": 26.461829,
+    "lon": 80.324261,
+    "radius": 6,
+    "coord_src": "overture+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "फाटक वाली मूँगफली",
+     "ro": "Phaatak waali Moongphali"
+    },
+    "desc_en": "One nut left in the cone",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_24",
+    "place": "vijay",
+    "lat": 26.462297,
+    "lon": 80.29397,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "मुन्ना का टेस्टर",
+     "ro": "Munna ka Tester"
+    },
+    "desc_en": "Glows only when Bittan Aunty is near",
+    "bhaukaal": 3
+   },
+   {
+    "id": "kab_25",
+    "place": "nanabithoor",
+    "lat": 26.610755,
+    "lon": 80.269177,
+    "radius": 6,
+    "coord_src": "osm+snapped to road, offset 3-6 m to the kerb in engine",
+    "name": {
+     "hi": "बिठूर की कागज़ की नाव",
+     "ro": "Bithoor ki Kaagaz ki Naav"
+    },
+    "desc_en": "Made from a 1998 newspaper",
+    "bhaukaal": 3
+   }
+  ]
+ }
+}
