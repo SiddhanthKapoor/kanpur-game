@@ -900,7 +900,11 @@
     "hi": "बोर्ड पे कुछ भी लिखो, नाम हैलट ही रहेगा।",
     "ro": "Board pe kuchh bhi likho, naam Hallet hi rahega."
    },
-   "fact_src": "osm"
+   "fact_src": "osm",
+   "aka": [
+    "LLR Hospital",
+    "Lala Lajpat Rai Hospital"
+   ]
   },
   {
    "id": "swaroop",
@@ -1098,7 +1102,11 @@
     "hi": "अंदर रॉकेट, बाहर रिक्शा, बीच में गार्ड।",
     "ro": "Andar rocket, baahar rickshaw, beech mein guard."
    },
-   "fact_src": "osm"
+   "fact_src": "osm",
+   "aka": [
+    "IITK",
+    "Indian Institute of Technology"
+   ]
   },
   {
    "id": "csjmu",
@@ -1116,7 +1124,12 @@
     "hi": "फॉर्म भरो, फीस भरो, फिर उम्मीद भरो।",
     "ro": "Form bharo, fees bharo, phir ummeed bharo."
    },
-   "fact_src": "osm"
+   "fact_src": "osm",
+   "aka": [
+    "CSJMU",
+    "Kanpur University",
+    "Chhatrapati Shahu Ji Maharaj University"
+   ]
   },
   {
    "id": "hbtu",
@@ -1133,6 +1146,52 @@
    "desc": {
     "hi": "इंजीनियर यहाँ बनते हैं, चाय बाहर बनती है।",
     "ro": "Engineer yahaan bante hain, chai baahar banti hai."
+   },
+   "fact_src": null,
+   "aka": [
+    "HBTI",
+    "Harcourt Butler Technical University"
+   ]
+  },
+  {
+   "id": "psit",
+   "cat": "college",
+   "name": {
+    "hi": "पीएसआईटी",
+    "en": "PSIT Kanpur"
+   },
+   "aka": [
+    "Pranveer Singh Institute of Technology"
+   ],
+   "lat": 26.450148,
+   "lon": 80.192042,
+   "coord_src": "overture",
+   "road_lat": 26.449046,
+   "road_lon": 80.192926,
+   "desc": {
+    "hi": "शहर से इतना दूर कि बस में ही आधा सिलेबस हो जाए।",
+    "ro": "Sheher se itna door ki bus mein hi aadha syllabus ho jaaye."
+   },
+   "fact_src": null
+  },
+  {
+   "id": "gsvm",
+   "cat": "college",
+   "name": {
+    "hi": "जीएसवीएम मेडिकल कॉलेज",
+    "en": "GSVM Medical College"
+   },
+   "aka": [
+    "Ganesh Shankar Vidyarthi Medical College"
+   ],
+   "lat": 26.480974,
+   "lon": 80.307502,
+   "coord_src": "overture",
+   "road_lat": 26.480614,
+   "road_lon": 80.307464,
+   "desc": {
+    "hi": "यहाँ सब डॉक्टर बनेंगे, बस नींद पूरी हो जाए।",
+    "ro": "Yahaan sab doctor banenge, bas neend poori ho jaaye."
    },
    "fact_src": null
   },

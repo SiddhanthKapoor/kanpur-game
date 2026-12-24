@@ -322,7 +322,7 @@
     {
      "type": "care",
      "hint": {
-      "en": "Ride smoothly. Hard braking, sharp turns and potholes spill the tea."
+      "en": "Ride as fast as you like. Slamming the brakes, sharp turns and crashes spill the tea."
      },
      "item": "chai",
      "n": 6,
@@ -2913,7 +2913,7 @@
     {
      "type": "care",
      "hint": {
-      "en": "Drive gently. The generator must not bounce."
+      "en": "Do not slam the brakes or throw it into corners. The generator comes loose."
      },
      "item": "generator",
      "n": 5,
