@@ -405,11 +405,11 @@
     "hi": "ठग्गू के लड्डू",
     "en": "Thaggu ke Laddu"
    },
-   "lat": 26.47022,
-   "lon": 80.3521,
-   "coord_src": "overture",
-   "road_lat": 26.470194,
-   "road_lon": 80.352087,
+   "lat": 26.473503,
+   "lon": 80.349711,
+   "coord_src": "shop sign",
+   "road_lat": 26.47348,
+   "road_lon": 80.349705,
    "desc": {
     "hi": "ऐसा कोई सगा नहीं... आगे आपको पता है।",
     "ro": "Aisa koi saga nahin... aage aapko pata hai."
@@ -423,11 +423,11 @@
     "hi": "बदनाम कुल्फी",
     "en": "Badnaam Kulfi"
    },
-   "lat": 26.47343,
-   "lon": 80.34963,
-   "coord_src": "overture",
-   "road_lat": 26.473473,
-   "road_lon": 80.349639,
+   "lat": 26.473515,
+   "lon": 80.349642,
+   "coord_src": "shop sign",
+   "road_lat": 26.473492,
+   "road_lon": 80.349636,
    "desc": {
     "hi": "मेहमान को चखाना नहीं, टिक जाएगा।",
     "ro": "Mehmaan ko chakhaana nahin, tik jaayega."
@@ -1627,6 +1627,123 @@
     "ro": "Chauraha se poochho, raasta wahi batayega."
    },
    "fact_src": null
+  },
+  {
+   "id": "iitk_library",
+   "cat": "college",
+   "name": {
+    "hi": "पी. के. केलकर पुस्तकालय, आईआईटी",
+    "en": "P K Kelkar Library, IIT Kanpur"
+   },
+   "lat": 26.511986,
+   "lon": 80.233899,
+   "coord_src": "osm",
+   "road_lat": 26.512688,
+   "road_lon": 80.23389,
+   "desc": {
+    "hi": "किताबें लाखों, सीट एक भी खाली नहीं, एसी के लिए सब पढ़ाकू।",
+    "ro": "Kitaabein bahut, khaali seat ek bhi nahi. AC ke liye sab padhaku."
+   },
+   "fact_src": "osm",
+   "aka": [
+    "iit library",
+    "library",
+    "kelkar library"
+   ]
+  },
+  {
+   "id": "iitk_lhc",
+   "cat": "college",
+   "name": {
+    "hi": "व्याख्यान कक्ष, आईआईटी",
+    "en": "Lecture Halls, IIT Kanpur"
+   },
+   "lat": 26.511426,
+   "lon": 80.233578,
+   "coord_src": "osm",
+   "road_lat": 26.511025,
+   "road_lon": 80.234473,
+   "desc": {
+    "hi": "L7 ढूँढते-ढूँढते लेक्चर ख़त्म हो जाता है।",
+    "ro": "L7 dhoondhte dhoondhte lecture khatam ho jaata hai."
+   },
+   "fact_src": "osm",
+   "aka": [
+    "lecture hall complex",
+    "LHC",
+    "L7",
+    "tutorial block"
+   ]
+  },
+  {
+   "id": "iitk_cc",
+   "cat": "college",
+   "name": {
+    "hi": "संगणक केंद्र, आईआईटी",
+    "en": "Computer Centre, IIT Kanpur"
+   },
+   "lat": 26.513872,
+   "lon": 80.234439,
+   "coord_src": "osm",
+   "road_lat": 26.513886,
+   "road_lon": 80.23531,
+   "desc": {
+    "hi": "यहाँ बत्ती रात में भी नहीं बुझती, कोड भी नहीं चलता।",
+    "ro": "Yahan raat bhar batti jalti hai. Code phir bhi nahi chalta."
+   },
+   "fact_src": "osm",
+   "aka": [
+    "computer centre",
+    "CC",
+    "KD building",
+    "CSE"
+   ]
+  },
+  {
+   "id": "iitk_hall5",
+   "cat": "mohalla",
+   "name": {
+    "hi": "हॉल 5, आईआईटी",
+    "en": "Hall 5, IIT Kanpur"
+   },
+   "lat": 26.509639,
+   "lon": 80.22865,
+   "coord_src": "osm",
+   "road_lat": 26.50964,
+   "road_lon": 80.228727,
+   "desc": {
+    "hi": "मेस का आलू यहाँ का स्थायी निवासी है।",
+    "ro": "Mess ka aloo yahan ka permanent resident hai."
+   },
+   "fact_src": "osm",
+   "aka": [
+    "hall 5",
+    "hostel",
+    "hall of residence 5"
+   ]
+  },
+  {
+   "id": "iitk_oat",
+   "cat": "college",
+   "name": {
+    "hi": "ओपन एयर थिएटर, आईआईटी",
+    "en": "Open Air Theatre, IIT Kanpur"
+   },
+   "lat": 26.504952,
+   "lon": 80.229411,
+   "coord_src": "osm",
+   "road_lat": 26.5046,
+   "road_lon": 80.229414,
+   "desc": {
+    "hi": "स्टेज खुला है। हिम्मत अपनी लानी है।",
+    "ro": "Stage khula hai. Himmat apni laani hai."
+   },
+   "fact_src": "osm",
+   "aka": [
+    "OAT",
+    "open air theatre",
+    "antaragni"
+   ]
   }
  ]
 }

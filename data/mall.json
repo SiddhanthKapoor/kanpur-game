@@ -1,0 +1,1104 @@
+{
+ "note": "Units of Z Square. Positions and kind of shop follow the mall directory of 2015; every name here is invented. To put a real brand in a unit (only with its written permission): change name, bg, fg, and add logo (picture in public/ui/brands/), offer (one line shown at the door) and link. A unit with kind \"let\" is empty and can be offered.",
+ "banners": [
+  {
+   "at": "west",
+   "top": "SAY IT WITH PRIDE",
+   "big": "Z SQUARE",
+   "small": "Kanpur ka apna AC. Bina kharide bhi thanda.",
+   "bg": "#f3efe6",
+   "fg": "#232323"
+  },
+  {
+   "at": "east",
+   "top": "SALE KA MELA",
+   "big": "50% TAK",
+   "small": "Baaki 50% parking mein lag jaata hai.",
+   "bg": "#c1121f",
+   "fg": "#ffffff"
+  },
+  {
+   "at": "slot1",
+   "top": "",
+   "big": "AAPKA BRAND YAHAN",
+   "small": "Is deewar ko sabse zyada log dekhte hain.",
+   "bg": "#1f6f78",
+   "fg": "#ffffff",
+   "slot": 1
+  },
+  {
+   "at": "cinema",
+   "top": "AAJ KA SHOW",
+   "big": "GANGA PAAR KA GANGSTER",
+   "small": "4 screen. 1 popcorn. Poora khandaan.",
+   "bg": "#14080c",
+   "fg": "#ffc94d"
+  }
+ ],
+ "shops": {
+  "G16": {
+   "name": "Kulhad & Co.",
+   "kind": "cafe",
+   "bg": "#3a2417",
+   "fg": "#f4e3c1",
+   "style": 2
+  },
+  "G17": {
+   "name": "Lal Batti Denim",
+   "kind": "men",
+   "bg": "#14171c",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "G18": {
+   "name": "Babu Sahab",
+   "kind": "men",
+   "bg": "#1d2430",
+   "fg": "#d9c08a",
+   "style": 2
+  },
+  "G19": {
+   "name": "Naari Nakhre",
+   "kind": "ethnic",
+   "bg": "#7d1236",
+   "fg": "#ffe6c9",
+   "style": 3
+  },
+  "G20": {
+   "name": "Double Dupatta",
+   "kind": "ethnic",
+   "bg": "#f4efe6",
+   "fg": "#8c1d40",
+   "style": 1
+  },
+  "G21": {
+   "name": "Madam Ji",
+   "kind": "women",
+   "bg": "#ffffff",
+   "fg": "#111111",
+   "style": 0
+  },
+  "G22": {
+   "name": "Aur Batao",
+   "kind": "women",
+   "bg": "#f7d9dc",
+   "fg": "#5a1530",
+   "style": 1
+  },
+  "G23": {
+   "name": "Phulwari",
+   "kind": "ethnic",
+   "bg": "#1f5c4a",
+   "fg": "#fbe9b7",
+   "style": 3
+  },
+  "G24": {
+   "name": "Kadam Taal",
+   "kind": "shoes",
+   "bg": "#5b3a22",
+   "fg": "#ffffff",
+   "style": 2
+  },
+  "G25": {
+   "name": "Sona Chandi Sarraf",
+   "kind": "jewel",
+   "bg": "#2a0f16",
+   "fg": "#e9c46a",
+   "style": 2
+  },
+  "G26": {
+   "name": "Seb Nahi Hai",
+   "kind": "phones",
+   "bg": "#f5f5f7",
+   "fg": "#1d1d1f",
+   "style": 0
+  },
+  "G27": {
+   "name": "Kaaj Batan",
+   "kind": "men",
+   "bg": "#20303c",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "G29": {
+   "name": "Chamdaa Ghar",
+   "kind": "shoes",
+   "bg": "#3b2314",
+   "fg": "#f0d9a8",
+   "style": 2
+  },
+  "G30": {
+   "name": "Oonchi Heel",
+   "kind": "shoes",
+   "bg": "#ffffff",
+   "fg": "#c2185b",
+   "style": 3
+  },
+  "G31": {
+   "name": "Chaal Dhaal",
+   "kind": "shoes",
+   "bg": "#101010",
+   "fg": "#ffcc33",
+   "style": 0
+  },
+  "G32": {
+   "name": "Naram Talwa",
+   "kind": "shoes",
+   "bg": "#efe7da",
+   "fg": "#3c2a1e",
+   "style": 1
+  },
+  "G33": {
+   "name": "Chappal Nagar",
+   "kind": "shoes",
+   "bg": "#c8102e",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "G34": {
+   "name": "Chhota Packet",
+   "kind": "kids",
+   "bg": "#7ec8e3",
+   "fg": "#ffffff",
+   "style": 4
+  },
+  "GA1": {
+   "name": "Bada Bazaar Fashion",
+   "kind": "dept",
+   "bg": "#1b1b1b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "GA2": {
+   "name": "Memsahab & Sons",
+   "kind": "dept",
+   "bg": "#0e1a14",
+   "fg": "#ffffff",
+   "style": 2
+  },
+  "GA3": {
+   "name": "Pachhim Taraf",
+   "kind": "dept",
+   "bg": "#0f0f10",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "GA4": {
+   "name": "Zindagi Set",
+   "kind": "dept",
+   "bg": "#ffffff",
+   "fg": "#e4572e",
+   "style": 1
+  },
+  "G03": {
+   "name": "Jashn-e-Lehenga",
+   "kind": "ethnic",
+   "bg": "#5e0f2b",
+   "fg": "#f6cf7a",
+   "style": 3
+  },
+  "G04": {
+   "name": "Soch Samajh Ke",
+   "kind": "ethnic",
+   "bg": "#f8f1e5",
+   "fg": "#7a2048",
+   "style": 1
+  },
+  "G05": {
+   "name": "Meena Ki Dukaan",
+   "kind": "ethnic",
+   "bg": "#a4133c",
+   "fg": "#fff0d5",
+   "style": 3
+  },
+  "G06": {
+   "name": "Biwi No. 1",
+   "kind": "ethnic",
+   "bg": "#efb810",
+   "fg": "#5a1040",
+   "style": 1
+  },
+  "G07": {
+   "name": "Kaanch Heera",
+   "kind": "jewel",
+   "bg": "#0b1e3f",
+   "fg": "#dfe9f5",
+   "style": 1
+  },
+  "G08": {
+   "name": "Jack Aur Jai",
+   "kind": "men",
+   "bg": "#0f0f0f",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "G10": {
+   "name": "Naav Wale",
+   "kind": "men",
+   "bg": "#ffffff",
+   "fg": "#12355b",
+   "style": 0
+  },
+  "G12": {
+   "name": "Meena Ki Doosri Dukaan",
+   "kind": "ethnic",
+   "bg": "#a4133c",
+   "fg": "#fff0d5",
+   "style": 3
+  },
+  "G13": {
+   "name": "Jhumka Gira Re",
+   "kind": "jewel",
+   "bg": "#3a0d2c",
+   "fg": "#f2c14e",
+   "style": 3
+  },
+  "G14": {
+   "name": "Lakshmi Libaas",
+   "kind": "ethnic",
+   "bg": "#6a0572",
+   "fg": "#ffe8c2",
+   "style": 2
+  },
+  "G41": {
+   "name": "Tommy Bhaiya",
+   "kind": "men",
+   "bg": "#0a1f44",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "G42": {
+   "name": "Kaza Fashion",
+   "kind": "women",
+   "bg": "#111111",
+   "fg": "#f3d8c7",
+   "style": 1
+  },
+  "G43": {
+   "name": "Chehra Mohra",
+   "kind": "beauty",
+   "bg": "#24523b",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "G44": {
+   "name": "Kelvin Kaka",
+   "kind": "men",
+   "bg": "#ffffff",
+   "fg": "#000000",
+   "style": 0
+  },
+  "G45": {
+   "name": "Tohfa Tohfa",
+   "kind": "gifts",
+   "bg": "#c9184a",
+   "fg": "#ffffff",
+   "style": 4
+  },
+  "G46": {
+   "name": "Diya Baati",
+   "kind": "ethnic",
+   "bg": "#f07f13",
+   "fg": "#ffffff",
+   "style": 3
+  },
+  "G47": {
+   "name": "Seedha Saadha",
+   "kind": "women",
+   "bg": "#e9e4dc",
+   "fg": "#262626",
+   "style": 1
+  },
+  "G48": {
+   "name": "Kainchi Bhai Salon",
+   "kind": "salon",
+   "bg": "#1a1a1a",
+   "fg": "#e8b04b",
+   "style": 2
+  },
+  "G50": {
+   "name": "Chashmuddin Opticals",
+   "kind": "optic",
+   "bg": "#003f5c",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "G51": {
+   "name": "Udan Juta",
+   "kind": "shoes",
+   "bg": "#1c4fa1",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "G52": {
+   "name": "Bhaag Milkha Shoes",
+   "kind": "shoes",
+   "bg": "#ff6b1a",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "G53": {
+   "name": "Dhoop Chaon",
+   "kind": "optic",
+   "bg": "#ffffff",
+   "fg": "#222222",
+   "style": 1
+  },
+  "G54": {
+   "name": "Sab Rang",
+   "kind": "women",
+   "bg": "#0b7a4b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F01": {
+   "name": "Khaddar Bhandar",
+   "kind": "ethnic",
+   "bg": "#7a3b1d",
+   "fg": "#fbe6c2",
+   "style": 2
+  },
+  "FA1": {
+   "name": "Bada Bazaar Fashion",
+   "kind": "dept",
+   "bg": "#1b1b1b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "FA2": {
+   "name": "Memsahab & Sons",
+   "kind": "dept",
+   "bg": "#0e1a14",
+   "fg": "#ffffff",
+   "style": 2
+  },
+  "FA3": {
+   "name": "Pachhim Taraf",
+   "kind": "dept",
+   "bg": "#0f0f10",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "FA4": {
+   "name": "Zindagi Set",
+   "kind": "dept",
+   "bg": "#ffffff",
+   "fg": "#e4572e",
+   "style": 1
+  },
+  "F05": {
+   "name": "Fashion Ka Graha",
+   "kind": "men",
+   "bg": "#202a44",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "F06": {
+   "name": "Lebhis Jeans",
+   "kind": "men",
+   "bg": "#c41230",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F08": {
+   "name": "Wilayati Babu",
+   "kind": "men",
+   "bg": "#1a1a1a",
+   "fg": "#cfae70",
+   "style": 2
+  },
+  "F08A": {
+   "name": "Jaan Player",
+   "kind": "men",
+   "bg": "#7a0019",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "F09": {
+   "name": "Rang Barse",
+   "kind": "men",
+   "bg": "#0077b6",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F09A": {
+   "name": "Spy Car",
+   "kind": "men",
+   "bg": "#2b2b2b",
+   "fg": "#ff4d4d",
+   "style": 0
+  },
+  "F10": {
+   "name": "Park Wali Gali",
+   "kind": "men",
+   "bg": "#15202b",
+   "fg": "#e0e0e0",
+   "style": 2
+  },
+  "F10A": {
+   "name": "Paarson",
+   "kind": "men",
+   "bg": "#2e4057",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "F11": {
+   "name": "Teer Kamaan",
+   "kind": "men",
+   "bg": "#0b132b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F12": {
+   "name": "Alan Bhai Solly",
+   "kind": "men",
+   "bg": "#f2e8cf",
+   "fg": "#1b4332",
+   "style": 1
+  },
+  "F13": {
+   "name": "Wah Hussain",
+   "kind": "men",
+   "bg": "#23395b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F15": {
+   "name": "Itra Wale",
+   "kind": "beauty",
+   "bg": "#3c1642",
+   "fg": "#f7d6e0",
+   "style": 3
+  },
+  "F16": {
+   "name": "Polo Ka Mela",
+   "kind": "men",
+   "bg": "#0a2342",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F17": {
+   "name": "Lucknow Phillips",
+   "kind": "men",
+   "bg": "#101820",
+   "fg": "#d4af37",
+   "style": 2
+  },
+  "F19": {
+   "name": "Dulhe Raja",
+   "kind": "ethnic",
+   "bg": "#6f1d1b",
+   "fg": "#ffe6a7",
+   "style": 3
+  },
+  "F20": {
+   "name": "Sab Kuch",
+   "kind": "men",
+   "bg": "#e63946",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F21": {
+   "name": "Laal Feeta",
+   "kind": "shoes",
+   "bg": "#9b1b1b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F22": {
+   "name": "Jo Bhai Ni",
+   "kind": "men",
+   "bg": "#1f1f1f",
+   "fg": "#ffffff",
+   "style": 2
+  },
+  "F23": {
+   "name": "Head Office",
+   "kind": "men",
+   "bg": "#31393c",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F25": {
+   "name": "Kaala Jamun Suits",
+   "kind": "men",
+   "bg": "#120d16",
+   "fg": "#e7d7c1",
+   "style": 2
+  },
+  "F25A": {
+   "name": "Kaala Jamun Suits",
+   "kind": "men",
+   "bg": "#120d16",
+   "fg": "#e7d7c1",
+   "style": 2
+  },
+  "F27": {
+   "name": "Manish Bhaiya Creations",
+   "kind": "ethnic",
+   "bg": "#8d0801",
+   "fg": "#ffe8b0",
+   "style": 3
+  },
+  "F29": {
+   "name": "Jungle Juta",
+   "kind": "shoes",
+   "bg": "#2f4a24",
+   "fg": "#f2e8c9",
+   "style": 0
+  },
+  "F29A": {
+   "name": "Juton Ka Ped",
+   "kind": "shoes",
+   "bg": "#5a3a1a",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "F30": {
+   "name": "Dilli Metro Juta",
+   "kind": "shoes",
+   "bg": "#a3182b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F31": {
+   "name": "Ribok",
+   "kind": "sport",
+   "bg": "#d90429",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F32": {
+   "name": "Lattoo Sports",
+   "kind": "sport",
+   "bg": "#007f5f",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F33": {
+   "name": "Feela",
+   "kind": "sport",
+   "bg": "#14213d",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F34": {
+   "name": "Batta Shoes",
+   "kind": "shoes",
+   "bg": "#d62828",
+   "fg": "#ffffff",
+   "style": 3
+  },
+  "F35": {
+   "name": "Naike",
+   "kind": "sport",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F42": {
+   "name": "Udti Machine",
+   "kind": "men",
+   "bg": "#1d3557",
+   "fg": "#ffcb3d",
+   "style": 0
+  },
+  "F43": {
+   "name": "Maut Ki Sardi Woollens",
+   "kind": "men",
+   "bg": "#7b2d26",
+   "fg": "#ffffff",
+   "style": 2
+  },
+  "F44": {
+   "name": "Muft Ki Jeans",
+   "kind": "men",
+   "bg": "#ffd100",
+   "fg": "#111111",
+   "style": 0
+  },
+  "F46": {
+   "name": "Lee Jiye",
+   "kind": "men",
+   "bg": "#003049",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "F47": {
+   "name": "Peter Kanpuria",
+   "kind": "men",
+   "bg": "#12263a",
+   "fg": "#e6c79c",
+   "style": 2
+  },
+  "F49": {
+   "name": "Salio",
+   "kind": "men",
+   "bg": "#ffffff",
+   "fg": "#0050a0",
+   "style": 0
+  },
+  "F51": {
+   "name": "Don Aur Julie",
+   "kind": "men",
+   "bg": "#0d0d0d",
+   "fg": "#e0a458",
+   "style": 2
+  },
+  "F53": {
+   "name": "Raees Mand",
+   "kind": "men",
+   "bg": "#5f0f12",
+   "fg": "#f3e3c3",
+   "style": 2
+  },
+  "F55": {
+   "name": "Teen Dhaari Sports",
+   "kind": "sport",
+   "bg": "#0c0c0c",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "SA1": {
+   "name": "Naya Trend",
+   "kind": "dept",
+   "bg": "#b3121d",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "SA2": {
+   "name": "Bijli Ghar",
+   "kind": "tv",
+   "bg": "#0b5fa5",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "SA3": {
+   "name": "Digital Duniya",
+   "kind": "tv",
+   "bg": "#d71920",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "SA4": {
+   "name": "Gharonda Home",
+   "kind": "home",
+   "bg": "#5a3e2b",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "SA5": {
+   "name": "Zindagi Set",
+   "kind": "dept",
+   "bg": "#ffffff",
+   "fg": "#e4572e",
+   "style": 1
+  },
+  "S08": {
+   "name": "Gudda Gudiya",
+   "kind": "kids",
+   "bg": "#ff9f1c",
+   "fg": "#ffffff",
+   "style": 4
+  },
+  "S10": {
+   "name": "Hilti Kursi 7D",
+   "kind": "game",
+   "bg": "#2d0a4e",
+   "fg": "#5ff4ff",
+   "style": 0
+  },
+  "S11": {
+   "name": "Ginni Aur Johnny",
+   "kind": "kids",
+   "bg": "#3a86ff",
+   "fg": "#ffffff",
+   "style": 4
+  },
+  "S12": {
+   "name": "Khilona Ghar",
+   "kind": "kids",
+   "bg": "#e63946",
+   "fg": "#ffe66d",
+   "style": 4
+  },
+  "S13": {
+   "name": "Mummy Aur Main",
+   "kind": "kids",
+   "bg": "#f4acb7",
+   "fg": "#6d213c",
+   "style": 4
+  },
+  "S16": {
+   "name": "Thandi Kulfi",
+   "kind": "icecream",
+   "bg": "#d6eef8",
+   "fg": "#9d174d",
+   "style": 3
+  },
+  "S17": {
+   "name": "Chhuk Chhuk Ride",
+   "kind": "game",
+   "bg": "#0a3d62",
+   "fg": "#ffd32a",
+   "style": 4
+  },
+  "S18": {
+   "name": "Ghadi Babu",
+   "kind": "jewel",
+   "bg": "#101418",
+   "fg": "#e8e8e8",
+   "style": 2
+  },
+  "S19": {
+   "name": "Ghumakkad",
+   "kind": "men",
+   "bg": "#3d5a40",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "S20": {
+   "name": "Sooti Saadi",
+   "kind": "ethnic",
+   "bg": "#f1faee",
+   "fg": "#7f1d1d",
+   "style": 1
+  },
+  "S21": {
+   "name": "Tehzeeb",
+   "kind": "ethnic",
+   "bg": "#1b4332",
+   "fg": "#ffd97d",
+   "style": 3
+  },
+  "S22": {
+   "name": "Safar Nama Bags",
+   "kind": "bags",
+   "bg": "#1b3a57",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S23": {
+   "name": "Dilli Suitcase",
+   "kind": "bags",
+   "bg": "#b00020",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S24": {
+   "name": "VIP Culture Bags",
+   "kind": "bags",
+   "bg": "#141414",
+   "fg": "#e6b800",
+   "style": 2
+  },
+  "S25": {
+   "name": "Moze Banyan",
+   "kind": "men",
+   "bg": "#ffffff",
+   "fg": "#c1121f",
+   "style": 0
+  },
+  "S26": {
+   "name": "Sab Kuch 99",
+   "kind": "gifts",
+   "bg": "#ffd60a",
+   "fg": "#c1121f",
+   "style": 0
+  },
+  "S27": {
+   "name": "Jhola Zone",
+   "kind": "bags",
+   "bg": "#3e2c41",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "S29": {
+   "name": "Jungli Jhola",
+   "kind": "bags",
+   "bg": "#e85d04",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S43": {
+   "name": "Tantra Tee",
+   "kind": "men",
+   "bg": "#111111",
+   "fg": "#f77f00",
+   "style": 3
+  },
+  "S45": {
+   "name": "Kitaab Ghar",
+   "kind": "books",
+   "bg": "#37474f",
+   "fg": "#ffffff",
+   "style": 2
+  },
+  "S46": {
+   "name": "Tantra Mantra Tees",
+   "kind": "men",
+   "bg": "#f77f00",
+   "fg": "#111111",
+   "style": 3
+  },
+  "S47": {
+   "name": "Gaana Bajaana",
+   "kind": "tv",
+   "bg": "#22223b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S48": {
+   "name": "Sun Ni Phones",
+   "kind": "phones",
+   "bg": "#0b0b0c",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S50": {
+   "name": "Sam Sung Dono Phones",
+   "kind": "phones",
+   "bg": "#1428a0",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S52": {
+   "name": "Khinchle Camera",
+   "kind": "phones",
+   "bg": "#c1121f",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S53": {
+   "name": "Mirchi Hot Spot",
+   "kind": "phones",
+   "bg": "#e4002b",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S54": {
+   "name": "Mobile Mandi",
+   "kind": "phones",
+   "bg": "#0a9396",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "S55": {
+   "name": "Sam Sung Dono Plaza",
+   "kind": "phones",
+   "bg": "#1428a0",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "TA1": {
+   "name": "Bun Tikki Raja",
+   "kind": "burger",
+   "bg": "#c8102e",
+   "fg": "#ffc72c",
+   "style": 0
+  },
+  "TA2": {
+   "name": "Gol Gol Donut",
+   "kind": "donut",
+   "bg": "#f06aa6",
+   "fg": "#ffffff",
+   "style": 4
+  },
+  "TA3": {
+   "name": "Tangdi Express",
+   "kind": "burger",
+   "bg": "#a6192e",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "TA4": {
+   "name": "Pitza Hatt",
+   "kind": "pizza",
+   "bg": "#1a1a1a",
+   "fg": "#ee3124",
+   "style": 3
+  },
+  "T12": {
+   "name": "Baraf Gola Bar",
+   "kind": "icecream",
+   "bg": "#90e0ef",
+   "fg": "#023e8a",
+   "style": 4
+  },
+  "TA5": {
+   "name": "Masti City",
+   "kind": "game",
+   "bg": "#5a189a",
+   "fg": "#ffd60a",
+   "style": 4
+  },
+  "TA6": {
+   "name": "Rangmahal Cinema",
+   "kind": "cinema",
+   "bg": "#0b0b14",
+   "fg": "#ffcf40",
+   "style": 2
+  },
+  "R2": {
+   "name": "Dum Hai To Aa Biryani",
+   "kind": "dine",
+   "bg": "#2b1a10",
+   "fg": "#e9b44c",
+   "style": 2
+  },
+  "R3": {
+   "name": "Tandoori Raat",
+   "kind": "dine",
+   "bg": "#4a0e0e",
+   "fg": "#ffd9a0",
+   "style": 3
+  },
+  "R4": {
+   "name": "Coal & Kebab",
+   "kind": "dine",
+   "bg": "#151515",
+   "fg": "#ff8c42",
+   "style": 2
+  },
+  "K1": {
+   "name": "Domino Khel Pizza",
+   "kind": "pizza",
+   "bg": "#0b5fa5",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "K2": {
+   "name": "Madras Mail Dosa",
+   "kind": "dosa",
+   "bg": "#0f5132",
+   "fg": "#ffe08a",
+   "style": 2
+  },
+  "K3": {
+   "name": "Indian Tadka",
+   "kind": "dine",
+   "bg": "#9d0208",
+   "fg": "#ffba08",
+   "style": 3
+  },
+  "K4": {
+   "name": "Cheen Ki Deewar",
+   "kind": "noodle",
+   "bg": "#7f1d1d",
+   "fg": "#ffd166",
+   "style": 3
+  },
+  "K5": {
+   "name": "Yo Dhaba Yo",
+   "kind": "dine",
+   "bg": "#e85d04",
+   "fg": "#ffffff",
+   "style": 0
+  },
+  "K6": {
+   "name": "Noodle Junction",
+   "kind": "noodle",
+   "bg": "#111111",
+   "fg": "#ff5a5f",
+   "style": 0
+  },
+  "K7": {
+   "name": "Tiwari Ji Mithai",
+   "kind": "sweets",
+   "bg": "#7a1e3a",
+   "fg": "#ffe3b3",
+   "style": 3
+  },
+  "K8": {
+   "name": "Tunde Ke Chacha Kebab",
+   "kind": "dine",
+   "bg": "#3b1d0f",
+   "fg": "#f4c06a",
+   "style": 2
+  },
+  "K9": {
+   "name": "Baba Ki Biryani",
+   "kind": "dine",
+   "bg": "#14532d",
+   "fg": "#fff3c4",
+   "style": 3
+  },
+  "K10": {
+   "name": "Nawab Shahi",
+   "kind": "dine",
+   "bg": "#312244",
+   "fg": "#ffd97d",
+   "style": 2
+  },
+  "K11": {
+   "name": "Chaat Pe Charcha",
+   "kind": "chaat",
+   "bg": "#ffb703",
+   "fg": "#7f1d1d",
+   "style": 3
+  },
+  "GK1": {
+   "name": "Gelato Gali",
+   "kind": "icecream",
+   "bg": "#e3f2ef",
+   "fg": "#a01a58",
+   "style": 3
+  },
+  "GK3": {
+   "name": "Jute Ki Baat",
+   "kind": "bags",
+   "bg": "#b08968",
+   "fg": "#ffffff",
+   "style": 1
+  },
+  "GBT": {
+   "name": "Barista Bhaiya",
+   "kind": "cafe",
+   "bg": "#2b1d14",
+   "fg": "#f5a623",
+   "style": 2
+  },
+  "G28": {
+   "name": "",
+   "kind": "let",
+   "bg": "#e9e4d8",
+   "fg": "#7a1020",
+   "style": 1
+  },
+  "F26": {
+   "name": "",
+   "kind": "let",
+   "bg": "#e9e4d8",
+   "fg": "#7a1020",
+   "style": 1
+  },
+  "F36": {
+   "name": "",
+   "kind": "let",
+   "bg": "#e9e4d8",
+   "fg": "#7a1020",
+   "style": 1
+  },
+  "S31": {
+   "name": "",
+   "kind": "let",
+   "bg": "#e9e4d8",
+   "fg": "#7a1020",
+   "style": 1
+  },
+  "S33": {
+   "name": "",
+   "kind": "let",
+   "bg": "#e9e4d8",
+   "fg": "#7a1020",
+   "style": 1
+  },
+  "F45": {
+   "name": "",
+   "kind": "let",
+   "bg": "#e9e4d8",
+   "fg": "#7a1020",
+   "style": 1
+  }
+ }
+}

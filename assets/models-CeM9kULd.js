@@ -1,1 +1,0 @@
-export{t as bake,r as glb}from"./models-CWxtF8NV.js";
