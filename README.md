@@ -1,8 +1,8 @@
-# Kanpur: Bhaukaal City
+# GTA Kanpur (Kanpur: Bhaukaal City)
 
-An open-world game set in Kanpur. It runs in the browser.
+A free open-world game of Kanpur by Siddhanth Kapoor. It runs in the browser.
 
-**Play: https://siddhanthkapoor.github.io/kanpur-game/**
+**Play: https://gta-kanpur.vercel.app**
 
 Best on a laptop or desktop with Chrome, Edge or Brave. The game saves by itself in your browser.
 

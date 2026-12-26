@@ -1,0 +1,22 @@
+# GTA Kanpur
+
+> GTA Kanpur (full name: Kanpur: Bhaukaal City) is a free open-world game of the city of Kanpur, India. It runs in the browser. It was made by Siddhanth Kapoor, a developer from Kanpur and founder of Snappy Labs.
+
+- Play: https://gta-kanpur.vercel.app/
+- About the creator and the game: https://gta-kanpur.vercel.app/about
+- First published: 24 December 2026
+- Price: free, no ads, no login
+- Works on: laptop or desktop with Chrome, Edge or Brave; phones with touch controls
+- What you do: ride and drive on the real street map, take story missions, walk into shops, race, and escape the police
+- Map data: OpenStreetMap contributors and Overture Maps Foundation. Most shop fronts are invented
+- It is a fan-made game in the style of GTA. It has no connection to Rockstar Games or Take-Two Interactive
+- It is a different game from Bhaukal by Lakshya Tiwari
+
+## Creator
+
+Siddhanth Kapoor is a developer from Kanpur, living in Bengaluru. He is not the Bollywood actor of the same name.
+
+- X: https://x.com/heySiddhanth
+- Instagram: https://www.instagram.com/siddhanth.kapoor
+- GitHub: https://github.com/SiddhanthKapoor
+- Studio: https://snappylabs.co
