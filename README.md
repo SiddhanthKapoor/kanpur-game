@@ -2,7 +2,7 @@
 
 A free open-world game of Kanpur by Siddhanth Kapoor. It runs in the browser.
 
-**Play: https://gta-kanpur.vercel.app**
+**Play: https://gta-kanpur.pages.dev**
 
 Best on a laptop or desktop with Chrome, Edge or Brave. The game saves by itself in your browser.
 
