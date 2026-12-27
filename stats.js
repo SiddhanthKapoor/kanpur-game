@@ -1,6 +1,7 @@
-// Visit counting, used by the game and by /about. Vercel counts visitors, pages, countries and devices, without cookies (numbers: the project's Analytics tab).
+// Visit counting, used by the game and by /about. Vercel counts visitors of /about, without cookies (numbers: the project's Analytics tab).
 // Google Analytics adds what players do. ID is its Measurement ID; while it is empty nothing goes to Google.
-if (location.hostname === 'gta-kanpur.vercel.app') { const s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.append(s); }
+if (location.hostname === 'gta-kanpur.vercel.app' && /^\/about/.test(location.pathname)) { // not on the game page: it costs requests there, and Google counts those visits
+  const s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.append(s); }
 (() => {
   const ID = 'G-YCLP1MJCWZ', test = /^(localhost|127\.|192\.168\.)/.test(location.hostname); window.stat = () => {}; if (!/^G-\w+$/.test(ID) || test) return;
   const q = window.dataLayer = window.dataLayer || []; function gtag() { q.push(arguments); } window.stat = (n, p) => gtag('event', n, p);
