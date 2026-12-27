@@ -1198,7 +1198,7 @@
     {
      "type": "fight",
      "hint": {
-      "en": "Wire thieves! Get off and knock them down (left click)."
+      "en": "Wire thieves! Get off and knock them down (P)."
      },
      "lat": 26.450686,
      "lon": 80.306553,
@@ -2453,7 +2453,7 @@
     {
      "type": "fight",
      "hint": {
-      "en": "His friends are waiting round the corner. Get off and knock them down (left click)."
+      "en": "His friends are waiting round the corner. Get off and knock them down (P)."
      },
      "lat": 26.463782,
      "lon": 80.322659,
@@ -2960,7 +2960,7 @@
     {
      "type": "hold",
      "hint": {
-      "en": "Get off and guard the stall. Knock down whoever touches it (left click)."
+      "en": "Get off and guard the stall. Knock down whoever touches it (P)."
      },
      "lat": 26.468069,
      "lon": 80.348189,
@@ -3232,7 +3232,7 @@
     {
      "type": "fight",
      "hint": {
-      "en": "The contractor's men guard the generator. Knock them down (left click)."
+      "en": "The contractor's men guard the generator. Knock them down (P)."
      },
      "lat": 26.46019,
      "lon": 80.352213,
@@ -3525,7 +3525,7 @@
     {
      "type": "hold",
      "hint": {
-      "en": "Guard Guddu's stall. Knock down whoever touches it (left click)."
+      "en": "Guard Guddu's stall. Knock down whoever touches it (P)."
      },
      "lat": 26.47214,
      "lon": 80.321619,
@@ -3715,7 +3715,7 @@
     {
      "type": "fight",
      "hint": {
-      "en": "The godown is in the lane behind Halsey Road. Knock down the two guards (left click)."
+      "en": "The godown is in the lane behind Halsey Road. Knock down the two guards (P)."
      },
      "lat": 26.47056,
      "lon": 80.347546,
@@ -3904,7 +3904,7 @@
     {
      "type": "fight",
      "hint": {
-      "en": "His men are in the lane behind Lal Imli and they have guns. Hide behind the walls and take them one by one (left click)."
+      "en": "His men are in the lane behind Lal Imli and they have guns. Hide behind the walls and take them one by one (P)."
      },
      "lat": 26.477789,
      "lon": 80.337802,
