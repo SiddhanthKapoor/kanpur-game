@@ -1744,6 +1744,30 @@
     "open air theatre",
     "antaragni"
    ]
+  },
+  {
+   "id": "jagran",
+   "cat": "office",
+   "name": {
+    "hi": "दैनिक जागरण",
+    "en": "Dainik Jagran"
+   },
+   "lat": 26.480722,
+   "lon": 80.301185,
+   "coord_src": "google pin",
+   "road_lat": 26.480376,
+   "road_lon": 80.301066,
+   "desc": {
+    "hi": "चाय ठंडी हो जाए, पर अख़बार पहले।",
+    "ro": "Chai thandi ho jaaye, par akhbaar pehle."
+   },
+   "fact_src": "google",
+   "aka": [
+    "Jagran",
+    "newspaper office",
+    "akhbar",
+    "Sarvodaya Nagar"
+   ]
   }
  ]
 }
